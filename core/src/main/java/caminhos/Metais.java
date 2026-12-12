@@ -32,7 +32,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.Block;
 
 /**
- * Molten forms of the extra Modern Foundry metals (the list lives in data/caminhos/metais.json, written by dados.py,
+ * Molten forms of the extra Modern Foundry metals (the list lives in data/caminhos/metais.json, written by data.py,
  * next to the melting, casting and material recipes). One grey texture pair is tinted with each metal's colour.
  */
 public final class Metais {

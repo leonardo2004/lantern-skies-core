@@ -27,7 +27,7 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
  * per level: the slots of every level past the first come back, once. Old tools are caught in the player's inventory,
  * in any container the player opens, and at the table when they are modified. Tools made after 2.5.0 are marked when
  * they leave the table, so a quick second modification can never be refunded.
- * The modifiers that used to cost per level are listed by dados.py in caminhos_reembolso_slots.json.
+ * The modifiers that used to cost per level are listed by data.py in caminhos_reembolso_slots.json.
  */
 final class Slots {
     private static final ResourceLocation FEITO = ResourceLocation.fromNamespaceAndPath("caminhos", "slots_por_modifier");

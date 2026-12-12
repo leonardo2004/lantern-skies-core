@@ -45,7 +45,7 @@ def modelo(dados):
 
 
 AE2 = RAIZ / "thirdparty/appliedenergistics2-19.2.20.jar"
-LISTA = RAIZ / "art/create_style/ae2_incompativeis.json"  # written by `estilo_create.py --verificar` (needs Pillow)
+LISTA = RAIZ / "art/create_style/ae2_incompativeis.json"  # written by `create_style.py --verificar` (needs Pillow)
 
 
 def incompativeis(ce):

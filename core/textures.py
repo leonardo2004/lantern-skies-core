@@ -2,11 +2,11 @@
 """Tool overlays for the Lantern Skies modifiers, and the overlays Modern Foundry's tool models ask for but never shipped
 (Luck and Experienced on the sword, kama, mattock... render as the purple-and-black missing texture).
 
-Needs Pillow:  <venv>/bin/python core/texturas.py
+Needs Pillow:  <venv>/bin/python core/textures.py
 
 Each overlay reuses the shape of an overlay Modern Foundry already draws on that same tool (MIT, from its jar) and
 recolors it: our modifiers with their own color ramp, the missing Modern Foundry ones with the colors that modifier has
-on the tools where it exists. Writes into src/main/resources/assets/modernfoundry (never wiped by dados.py):
+on the tools where it exists. Writes into src/main/resources/assets/modernfoundry (never wiped by data.py):
   textures/item/tool/<tool>/modifiers/caminhos_<id>.png   and the missing modernfoundry_<id>.png
   tinkering/modifier_models/<tool>.json                    Modern Foundry's file plus our entries, minus layers
                                                            whose texture does not exist anywhere

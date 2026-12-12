@@ -119,10 +119,10 @@ grava("data/rocketnautics/tags/fluid/rocket_fuel.json", {"replace": False, "valu
 
 # Modern Foundry (Tinkers) materials for the metals of Cosmonautics. No molten form exists for them, so tools are
 # made with the Part Builder from ingots, nuggets and blocks (the same material recipes the other metals have).
-CORES_REAIS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cores.json")))
+CORES_REAIS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "colors.json")))
 def material(nome, nome_en, tier, cor, paleta, dur, ataque, minerar, nivel, grip, manusear, arco, tenacidade, resist, tracos_padrao, traco_armadura,
              pecas=(2.0, 7.0, 5.0, 2.0), tracos_extra=(), armadura_extra=()):
-    cor, paleta = CORES_REAIS[nome]["color"], CORES_REAIS[nome]["palette"]   # measured from the real ingot texture (cores.py)
+    cor, paleta = CORES_REAIS[nome]["color"], CORES_REAIS[nome]["palette"]   # measured from the real ingot texture (colors.py)
     base = "data/modernfoundry/tinkering/materials/"
     grava(f"{base}definition/{nome}.json", {"craftable": False, "hidden": False, "sortOrder": 10, "tier": tier})
     placa = lambda f: round(dur * f)

@@ -45,7 +45,7 @@ import net.neoforged.neoforge.registries.NeoForgeRegistries;
 /**
  * Electric smeltery heater: a smeltery/foundry tank block that turns Forge Energy (Oritech cables, Create: New Age...)
  * into "electric heat", a fluid that only exists inside it. The smeltery reads its tanks for fuel, finds the heat and
- * burns it through the melting_fuel recipes written by dados.py. How hot depends on the heating coil inside it (never
+ * burns it through the melting_fuel recipes written by data.py. How hot depends on the heating coil inside it (never
  * used up): a heating coil gives 1000 degrees, a blazing heating coil 1500 (as blazing blood). No coil, no heat.
  */
 public final class Aquecedor {

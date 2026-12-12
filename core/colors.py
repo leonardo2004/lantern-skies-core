@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reads each metal's real ingot texture and writes core/cores.json: the metal's colour (mean of the opaque pixels) and a
+"""Reads each metal's real ingot texture and writes core/colors.json: the metal's colour (mean of the opaque pixels) and a
 7-step palette for Modern Foundry's grey_to_color recolour (percentiles of the pixel brightness, darkest to lightest).
 Only numbers come out of the textures, no image data. Run with a Python that has Pillow, then rebuild the core."""
 import io, json, sys, zipfile
@@ -68,7 +68,7 @@ def main():
         paleta["000"] = "FF000000"
         saida[nome] = {"color": "FF%02X%02X%02X" % media, "palette": paleta}
         print(f"{nome:15s} {saida[nome]['color']}  {len(px)} px")
-    (HERE / "cores.json").write_text(json.dumps(saida, indent=1) + "\n")
+    (HERE / "colors.json").write_text(json.dumps(saida, indent=1) + "\n")
 
 
 if __name__ == "__main__":
