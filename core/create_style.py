@@ -48,6 +48,22 @@ AE2 = RAIZ / "thirdparty/appliedenergistics2-19.2.20.jar"
 LISTA = RAIZ / "art/create_style/ae2_incompatible.json"  # written by `create_style.py --verificar` (needs Pillow)
 
 
+def texturas_de_modelos_3d(ae):
+    """Textures used by AE2 models that have their own elements (not a flat generated icon)."""
+    usadas = set()
+    for nome in ae.namelist():
+        if nome.startswith("assets/ae2/models/") and nome.endswith(".json"):
+            try:
+                dados = json.loads(ae.read(nome))
+            except ValueError:
+                continue
+            if "elements" in dados and nome.startswith("assets/ae2/models/item/"):
+                for v in dados.get("textures", {}).values():
+                    if isinstance(v, str) and v.startswith("ae2:"):
+                        usadas.add(f"assets/ae2/textures/{v[4:]}.png")
+    return usadas
+
+
 def incompativeis(ce):
     """CE textures made for an older AE2 whose layout AE2 19 changed (size, transparency mask or animation): they
     would draw broken (cables, charger, inscriber, crafting CPU lights...). Those keep AE2's own texture. Items are
@@ -56,10 +72,13 @@ def incompativeis(ce):
     fora = set()
     with zipfile.ZipFile(AE2) as ae:
         nomes = set(ae.namelist())
+        modelado = texturas_de_modelos_3d(ae)
         for nome in ce.namelist():
             if not nome.startswith("assets/ae2/textures/") or not nome.endswith(".png") or nome not in nomes:
                 continue
-            item = nome.startswith("assets/ae2/textures/item/")
+            # a flat item icon may change silhouette freely; an item drawn by a 3D model (meteorite compass...) samples
+            # fixed UV areas of its texture, so it is judged like a block
+            item = nome.startswith("assets/ae2/textures/item/") and nome not in modelado
             a = Image.open(io.BytesIO(ae.read(nome))).convert("RGBA")
             c = Image.open(io.BytesIO(ce.read(nome))).convert("RGBA")
             if a.size != c.size:
