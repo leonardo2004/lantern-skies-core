@@ -1,6 +1,6 @@
 # Lantern Skies Core
 
-Companion NeoForge 1.21.1 mod of the [Create: Lantern Skies](https://www.curseforge.com/minecraft/modpacks/create-lantern-skies) modpack.
+Companion NeoForge 1.21.1 mod of the Create: Lantern Skies (on CurseForge) modpack.
 Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lantern-skies-core).
 
 What it does: a starry main menu with a ring selector, the quest book theme, extra Modern Foundry (Tinkers' Construct port)
