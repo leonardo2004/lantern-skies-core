@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/scavenger_2",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:storage_blocks/gold"
+  },
+  {
+   "item": "minecraft:rabbit_foot"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:scavenger",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

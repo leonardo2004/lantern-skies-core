@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/trueshot_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "minecraft:target"
+ },
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "needed_per_level": 10,
+ "result": "modernfoundry:trueshot",
+ "tools": {
+  "tag": "modernfoundry:modifiable/ranged"
+ }
+}

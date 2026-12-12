@@ -1,0 +1,13 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/blaze/powder",
+ "ingredient": {
+  "item": "minecraft:blaze_powder"
+ },
+ "result": {
+  "amount": 50,
+  "fluid": "modernfoundry:blazing_blood"
+ },
+ "temperature": 1000,
+ "time": 40
+}

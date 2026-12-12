@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/cast_iron/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/cast_iron"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/cast_iron"
+ },
+ "material": "modernfoundry:cast_iron",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/cast_iron"
+ }
+}

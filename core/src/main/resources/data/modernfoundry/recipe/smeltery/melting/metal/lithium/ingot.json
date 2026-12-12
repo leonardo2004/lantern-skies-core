@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/lithium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 54
+}

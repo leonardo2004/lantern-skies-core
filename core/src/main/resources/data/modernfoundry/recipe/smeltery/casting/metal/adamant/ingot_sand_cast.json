@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/adamant/ingot_sand_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/single_use/ingot"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/adamant"
+  }
+ ],
+ "cooling_time": 54,
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_adamant"
+ },
+ "result": {
+  "tag": "c:ingots/adamant"
+ },
+ "cast_consumed": true
+}

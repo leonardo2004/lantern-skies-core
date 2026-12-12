@@ -1,0 +1,14 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "apothic_enchanting:stable_footing",
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/armor/boots"
+   }
+  }
+ ],
+ "level_display": "modernfoundry:no_levels"
+}

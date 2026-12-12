@@ -1,0 +1,173 @@
+{
+ "modifiers": {
+  "modernfoundry:antiaquatic": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_antiaquatic",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_antiaquatic"
+  },
+  "modernfoundry:bane_of_sssss": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_bane_of_sssss",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_bane_of_sssss"
+  },
+  "modernfoundry:cooling": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_cooling",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_cooling"
+  },
+  "modernfoundry:diamond": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_diamond",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_diamond"
+  },
+  "modernfoundry:emerald": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_emerald",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_emerald"
+  },
+  "modernfoundry:experienced": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_experienced",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_experienced"
+  },
+  "modernfoundry:fiery": {
+   "luminosity": 10,
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_fiery",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_fiery"
+  },
+  "modernfoundry:haste": {
+   "luminosity": 7,
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_haste",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_haste"
+  },
+  "modernfoundry:hydraulic": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_hydraulic",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_hydraulic"
+  },
+  "modernfoundry:knockback": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_knockback",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_knockback"
+  },
+  "modernfoundry:lightspeed": {
+   "luminosity": 15,
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_lightspeed",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_lightspeed"
+  },
+  "modernfoundry:luck": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_luck",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_luck"
+  },
+  "modernfoundry:magnetic": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_magnetic",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_magnetic"
+  },
+  "modernfoundry:netherite": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_netherite",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_netherite"
+  },
+  "modernfoundry:overforced": {
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_overforced"
+  },
+  "modernfoundry:reinforced": {
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_reinforced"
+  },
+  "modernfoundry:sharpness": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_sharpness",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_sharpness"
+  },
+  "modernfoundry:silky": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_silky",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_silky"
+  },
+  "modernfoundry:smite": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/modernfoundry_smite",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_smite"
+  },
+  "modernfoundry:unbreakable": {
+   "luminosity": 2,
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/modernfoundry_unbreakable"
+  },
+  "caminhos:mending": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_mending",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_mending"
+  },
+  "caminhos:life_mending": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_life_mending",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_life_mending"
+  },
+  "caminhos:boon_of_the_earth": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_boon_of_the_earth",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_boon_of_the_earth"
+  },
+  "caminhos:miners_fervor": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_miners_fervor",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_miners_fervor"
+  },
+  "caminhos:chainsaw": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_chainsaw",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_chainsaw"
+  },
+  "caminhos:natures_blessing": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_natures_blessing",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_natures_blessing"
+  },
+  "caminhos:tempting": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_tempting",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_tempting"
+  },
+  "caminhos:knowledge_of_the_ages": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_knowledge_of_the_ages",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_knowledge_of_the_ages"
+  },
+  "caminhos:scavenger": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_scavenger",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_scavenger"
+  },
+  "caminhos:capturing": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_capturing",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_capturing"
+  },
+  "caminhos:arcane_affinity": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_arcane_affinity",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_arcane_affinity"
+  },
+  "caminhos:orb_fire": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_fire",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_fire"
+  },
+  "caminhos:orb_ice": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_ice",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_ice"
+  },
+  "caminhos:orb_lightning": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_lightning",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_lightning"
+  },
+  "caminhos:orb_holy": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_holy",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_holy"
+  },
+  "caminhos:orb_ender": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_ender",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_ender"
+  },
+  "caminhos:orb_blood": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_blood",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_blood"
+  },
+  "caminhos:orb_evocation": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_evocation",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_evocation"
+  },
+  "caminhos:orb_nature": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_nature",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_nature"
+  },
+  "caminhos:orb_mana": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_mana",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_mana"
+  },
+  "caminhos:orb_cooldown": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_cooldown",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_cooldown"
+  },
+  "caminhos:orb_protection": {
+   "texture": "modernfoundry:item/tool/javelin/modifiers/caminhos_orb_protection",
+   "texture_large": "modernfoundry:item/tool/javelin/large/modifiers/caminhos_orb_protection"
+  }
+ }
+}

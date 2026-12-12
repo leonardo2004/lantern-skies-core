@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/titanium",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/titanium"
+  }
+ ],
+ "input": "modernfoundry:titanium",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1300
+}

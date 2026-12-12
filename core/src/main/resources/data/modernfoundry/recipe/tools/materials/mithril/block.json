@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/mithril/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/mithril"
+ },
+ "material": "modernfoundry:mithril",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/mithril"
+ }
+}

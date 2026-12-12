@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/natures_blessing_6",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "tag": "c:storage_blocks/emerald"
+  }
+ ],
+ "level": 6,
+ "result": "caminhos:natures_blessing",
+ "tools": [
+  {
+   "tag": "minecraft:hoes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

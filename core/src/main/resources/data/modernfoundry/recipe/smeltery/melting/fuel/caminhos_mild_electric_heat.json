@@ -1,0 +1,11 @@
+{
+ "type": "modernfoundry:melting_fuel",
+ "id": "modernfoundry:smeltery/melting/fuel/caminhos_mild_electric_heat",
+ "duration": 100,
+ "fluid": {
+  "amount": 10,
+  "fluid": "caminhos:mild_electric_heat"
+ },
+ "rate": 10,
+ "temperature": 1000
+}

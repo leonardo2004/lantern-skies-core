@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/void_metal/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/void_metal"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/void_metal"
+ },
+ "material": "modernfoundry:void_metal",
+ "needed": 9,
+ "value": 1
+}

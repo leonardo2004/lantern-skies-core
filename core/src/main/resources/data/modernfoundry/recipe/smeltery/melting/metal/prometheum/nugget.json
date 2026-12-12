@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/prometheum/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/prometheum"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_prometheum"
+ },
+ "temperature": 950,
+ "time": 18
+}

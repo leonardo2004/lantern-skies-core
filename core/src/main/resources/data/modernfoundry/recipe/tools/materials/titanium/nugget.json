@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/titanium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/titanium"
+ },
+ "material": "modernfoundry:titanium",
+ "needed": 9,
+ "value": 1
+}

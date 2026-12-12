@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/energite/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/energite"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/energite"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_energite"
+ },
+ "temperature": 950,
+ "time": 18
+}

@@ -1,0 +1,16 @@
+{
+ "default": [
+  {
+   "level": 1,
+   "name": "modernfoundry:ductile"
+  }
+ ],
+ "perStat": {
+  "modernfoundry:armor": [
+   {
+    "level": 1,
+    "name": "modernfoundry:recurrent_protection"
+   }
+  ]
+ }
+}

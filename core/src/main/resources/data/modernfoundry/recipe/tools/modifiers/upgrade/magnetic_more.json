@@ -1,0 +1,23 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/magnetic_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:compass"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "result": "modernfoundry:magnetic",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  },
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  }
+ ]
+}

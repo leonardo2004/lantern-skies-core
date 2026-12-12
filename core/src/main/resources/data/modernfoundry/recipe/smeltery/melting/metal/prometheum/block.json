@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/prometheum/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/prometheum"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_prometheum"
+ },
+ "temperature": 950,
+ "time": 161
+}

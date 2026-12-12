@@ -1,0 +1,13 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/obsidian/block",
+ "ingredient": {
+  "tag": "c:obsidians/normal"
+ },
+ "result": {
+  "amount": 1000,
+  "fluid": "modernfoundry:molten_obsidian"
+ },
+ "temperature": 1000,
+ "time": 133
+}

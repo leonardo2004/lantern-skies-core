@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:casting_basin",
+ "id": "modernfoundry:smeltery/casting/metal/nethersteel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/nethersteel"
+  }
+ ],
+ "cooling_time": 161,
+ "fluid": {
+  "amount": 810,
+  "tag": "c:molten_nethersteel"
+ },
+ "result": {
+  "tag": "c:storage_blocks/nethersteel"
+ }
+}

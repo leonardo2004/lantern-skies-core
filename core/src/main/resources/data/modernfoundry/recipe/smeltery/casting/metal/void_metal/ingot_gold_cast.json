@@ -1,0 +1,21 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/void_metal/ingot_gold_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/multi_use/ingot"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/void_metal"
+  }
+ ],
+ "cooling_time": 54,
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_void_metal"
+ },
+ "result": {
+  "tag": "c:ingots/void_metal"
+ }
+}

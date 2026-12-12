@@ -1,0 +1,21 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/void_metal/nugget_gold_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/multi_use/nugget"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/void_metal"
+  }
+ ],
+ "cooling_time": 18,
+ "fluid": {
+  "amount": 10,
+  "tag": "c:molten_void_metal"
+ },
+ "result": {
+  "tag": "c:nuggets/void_metal"
+ }
+}

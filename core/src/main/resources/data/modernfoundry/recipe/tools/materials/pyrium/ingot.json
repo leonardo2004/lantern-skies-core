@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/pyrium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/pyrium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/pyrium"
+ },
+ "material": "modernfoundry:pyrium",
+ "needed": 1,
+ "value": 1
+}

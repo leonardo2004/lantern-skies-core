@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/boon_of_the_earth_4",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:storage_blocks/emerald"
+  },
+  {
+   "tag": "c:gems/diamond"
+  },
+  {
+   "tag": "c:gems/diamond"
+  }
+ ],
+ "level": 4,
+ "result": "caminhos:boon_of_the_earth",
+ "tools": [
+  {
+   "tag": "minecraft:pickaxes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

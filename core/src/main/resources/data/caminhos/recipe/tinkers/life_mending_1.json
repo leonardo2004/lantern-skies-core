@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/life_mending_1",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "minecraft:golden_apple"
+  },
+  {
+   "item": "minecraft:glistering_melon_slice"
+  }
+ ],
+ "level": 1,
+ "result": "caminhos:life_mending",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/durability"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ],
+ "slots": {
+  "upgrades": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/adamant/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/adamant"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/adamant"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_adamant"
+ },
+ "temperature": 1250,
+ "time": 54
+}

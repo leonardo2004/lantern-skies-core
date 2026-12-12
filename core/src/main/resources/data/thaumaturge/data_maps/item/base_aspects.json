@@ -1,0 +1,818 @@
+{
+ "values": {
+  "create:raw_zinc": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "create"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:ordo",
+     "amount": 2
+    }
+   ]
+  },
+  "oritech:raw_nickel": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "oritech"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:potentia",
+     "amount": 2
+    }
+   ]
+  },
+  "oritech:raw_platinum": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "oritech"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:desiderium",
+     "amount": 6
+    },
+    {
+     "aspect": "thaumaturge:ordo",
+     "amount": 4
+    }
+   ]
+  },
+  "oritech:raw_uranium": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "oritech"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 8
+    },
+    {
+     "aspect": "thaumaturge:potentia",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:mortuus",
+     "amount": 4
+    }
+   ]
+  },
+  "oritech:fluxite": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "oritech"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:vitreus",
+     "amount": 8
+    },
+    {
+     "aspect": "thaumaturge:potentia",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 4
+    }
+   ]
+  },
+  "modernfoundry:raw_cobalt": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "modernfoundry"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:ignis",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:instrumentum",
+     "amount": 4
+    }
+   ]
+  },
+  "ars_nouveau:source_gem": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:vitreus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 10
+    }
+   ]
+  },
+  "ars_nouveau:wilden_horn": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:bestia",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:aversio",
+     "amount": 3
+    }
+   ]
+  },
+  "ars_nouveau:wilden_spike": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:bestia",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praemunio",
+     "amount": 3
+    }
+   ]
+  },
+  "ars_nouveau:wilden_wing": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:bestia",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:volatus",
+     "amount": 5
+    }
+   ]
+  },
+  "ars_nouveau:sourceberry_bush": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "ars_nouveau"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 2
+    }
+   ]
+  },
+  "irons_spellbooks:arcane_essence": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 8
+    },
+    {
+     "aspect": "thaumaturge:auram",
+     "amount": 3
+    }
+   ]
+  },
+  "irons_spellbooks:hogskin": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:bestia",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:praemunio",
+     "amount": 4
+    },
+    {
+     "aspect": "thaumaturge:ignis",
+     "amount": 2
+    }
+   ]
+  },
+  "irons_spellbooks:frozen_bone": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:mortuus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:gelum",
+     "amount": 8
+    }
+   ]
+  },
+  "irons_spellbooks:blood_vial": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 8
+    },
+    {
+     "aspect": "thaumaturge:mortuus",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 3
+    }
+   ]
+  },
+  "irons_spellbooks:cinder_essence": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:ignis",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 5
+    }
+   ]
+  },
+  "irons_spellbooks:raw_mithril": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "irons_spellbooks"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:praecantatio",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:vitreus",
+     "amount": 3
+    }
+   ]
+  },
+  "farmersdelight:tomato": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "farmersdelight"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:aqua",
+     "amount": 2
+    }
+   ]
+  },
+  "farmersdelight:onion": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "farmersdelight"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 2
+    }
+   ]
+  },
+  "farmersdelight:cabbage": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "farmersdelight"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:aqua",
+     "amount": 2
+    }
+   ]
+  },
+  "farmersdelight:rice": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "farmersdelight"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 3
+    },
+    {
+     "aspect": "thaumaturge:aqua",
+     "amount": 3
+    }
+   ]
+  },
+  "rocketnautics:raw_titanium": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rocketnautics"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:praemunio",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:volatus",
+     "amount": 2
+    }
+   ]
+  },
+  "createlanterns:oa_flower": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:herba",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:star_shard": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 10
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:potentia",
+     "amount": 8
+    }
+   ]
+  },
+  "rocketnautics:lunar_shattered_regolith": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rocketnautics"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 2
+    }
+   ]
+  },
+  "rocketnautics:lunar_fragmented_rock": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rocketnautics"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 2
+    }
+   ]
+  },
+  "rocketnautics:lunar_loose_regolith": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rocketnautics"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 2
+    }
+   ]
+  },
+  "rocketnautics:lunar_aged_basalt": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "rocketnautics"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:terra",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:alienis",
+     "amount": 2
+    }
+   ]
+  },
+  "createlanterns:green_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:potentia",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:yellow_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:tenebrae",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:red_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:ignis",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:orange_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:desiderium",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:blue_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:victus",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:indigo_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:ordo",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:violet_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:sensus",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:white_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  },
+  "createlanterns:black_liquid_light_bucket": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "createlanterns"
+    }
+   ],
+   "neoforge:value": [
+    {
+     "aspect": "thaumaturge:mortuus",
+     "amount": 15
+    },
+    {
+     "aspect": "thaumaturge:lux",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:spiritus",
+     "amount": 5
+    },
+    {
+     "aspect": "thaumaturge:metallum",
+     "amount": 3
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/thaumium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/thaumium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/thaumium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_thaumium"
+ },
+ "temperature": 900,
+ "time": 54
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/cast_iron/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/cast_iron"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/cast_iron"
+ },
+ "material": "modernfoundry:cast_iron",
+ "needed": 1,
+ "value": 1
+}

@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/sweeping_edge_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "minecraft:chain"
+ },
+ "level": {
+  "min": 2,
+  "max": 4
+ },
+ "needed_per_level": 5,
+ "result": "modernfoundry:sweeping_edge",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee/sword"
+ }
+}

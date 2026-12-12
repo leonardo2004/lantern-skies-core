@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/turtle_scute",
+ "ingredient": {
+  "item": "minecraft:turtle_scute"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "minecraft:turtle_master"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 80
+}

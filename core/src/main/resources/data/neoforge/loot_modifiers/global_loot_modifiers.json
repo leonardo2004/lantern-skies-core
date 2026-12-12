@@ -1,0 +1,26 @@
+{
+ "replace": false,
+ "entries": [
+  "modernfoundry:wither_bone",
+  "modernfoundry:modifier_hook",
+  "modernfoundry:tasty_bacon",
+  "modernfoundry:chrysophilite_modifier",
+  "modernfoundry:lustrous/aluminum",
+  "modernfoundry:lustrous/cadmium",
+  "modernfoundry:lustrous/chromium",
+  "modernfoundry:lustrous/cobalt",
+  "modernfoundry:lustrous/copper",
+  "modernfoundry:lustrous/gold",
+  "modernfoundry:lustrous/iron",
+  "modernfoundry:lustrous/lead",
+  "modernfoundry:lustrous/netherite_scrap",
+  "modernfoundry:lustrous/nickel",
+  "modernfoundry:lustrous/osmium",
+  "modernfoundry:lustrous/platinum",
+  "modernfoundry:lustrous/silver",
+  "modernfoundry:lustrous/tin",
+  "modernfoundry:lustrous/tungsten",
+  "modernfoundry:lustrous/uranium",
+  "modernfoundry:lustrous/zinc"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:modifier_slot",
+   "name": "upgrades",
+   "each_level": 1
+  },
+  {
+   "type": "modernfoundry:modifier_slot",
+   "name": "abilities",
+   "flat": 1,
+   "modifier_level": {
+    "min": 3
+   }
+  }
+ ],
+ "level_display": {
+  "type": "modernfoundry:unique",
+  "first_unique": false,
+  "unique_until": 3
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/icy_thorns_2",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:blue_ice"
+  },
+  {
+   "item": "minecraft:cactus"
+  },
+  {
+   "item": "minecraft:cactus"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:icy_thorns",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

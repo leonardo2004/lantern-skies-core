@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/ghast_tear",
+ "ingredient": {
+  "item": "minecraft:ghast_tear"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "minecraft:regeneration"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 60
+}

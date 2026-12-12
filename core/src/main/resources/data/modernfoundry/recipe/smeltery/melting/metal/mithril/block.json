@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/mithril"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 161
+}

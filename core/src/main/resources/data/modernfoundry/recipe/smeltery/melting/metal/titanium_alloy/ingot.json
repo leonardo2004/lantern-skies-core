@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium_alloy/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/titanium_alloy"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/titanium_alloy"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_titanium_alloy"
+ },
+ "temperature": 1150,
+ "time": 54
+}

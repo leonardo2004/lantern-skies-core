@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createnuclear"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/thorium"
+  }
+ ],
+ "results": [
+  {
+   "id": "createnuclear:raw_thorium",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

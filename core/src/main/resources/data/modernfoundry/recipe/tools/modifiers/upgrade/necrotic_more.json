@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/necrotic_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "modernfoundry:necrotic_bone"
+  },
+  {
+   "item": "modernfoundry:ichor_congealed_slime"
+  },
+  {
+   "item": "minecraft:ghast_tear"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "result": "modernfoundry:necrotic",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/bows"
+  },
+  {
+   "tag": "modernfoundry:modifiable/fishing_rods"
+  }
+ ]
+}

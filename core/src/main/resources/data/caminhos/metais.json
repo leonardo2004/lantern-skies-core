@@ -1,0 +1,77 @@
+[
+ {
+  "name": "cast_iron",
+  "color": "FF414044",
+  "temperature": 800
+ },
+ {
+  "name": "nickel",
+  "color": "FFA7A89F",
+  "temperature": 750
+ },
+ {
+  "name": "titanium",
+  "color": "FF805D86",
+  "temperature": 1000
+ },
+ {
+  "name": "thaumium",
+  "color": "FF4C4170",
+  "temperature": 900
+ },
+ {
+  "name": "biosteel",
+  "color": "FF6A856A",
+  "temperature": 900
+ },
+ {
+  "name": "energite",
+  "color": "FFBB57E3",
+  "temperature": 950
+ },
+ {
+  "name": "prometheum",
+  "color": "FF677D86",
+  "temperature": 950
+ },
+ {
+  "name": "mithril",
+  "color": "FF8DB4BC",
+  "temperature": 950
+ },
+ {
+  "name": "titanium_alloy",
+  "color": "FFA54581",
+  "temperature": 1150
+ },
+ {
+  "name": "duratium",
+  "color": "FF463A57",
+  "temperature": 1100
+ },
+ {
+  "name": "nethersteel",
+  "color": "FF584C4B",
+  "temperature": 1200
+ },
+ {
+  "name": "pyrium",
+  "color": "FF9B733F",
+  "temperature": 1100
+ },
+ {
+  "name": "void_metal",
+  "color": "FF1F1330",
+  "temperature": 1200
+ },
+ {
+  "name": "adamant",
+  "color": "FF5B83A9",
+  "temperature": 1250
+ },
+ {
+  "name": "lithium",
+  "color": "FFA99B8B",
+  "temperature": 400
+ }
+]

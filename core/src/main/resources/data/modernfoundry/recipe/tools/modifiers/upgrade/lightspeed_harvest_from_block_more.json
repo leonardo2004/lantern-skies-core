@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/lightspeed_harvest_from_block_more",
+ "allow_crystal": false,
+ "amount_per_item": 4,
+ "input": {
+  "item": "minecraft:glowstone"
+ },
+ "leftover": "minecraft:glowstone_dust",
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "needed_per_level": 64,
+ "result": "modernfoundry:lightspeed",
+ "tools": {
+  "tag": "modernfoundry:modifiable/harvest"
+ }
+}

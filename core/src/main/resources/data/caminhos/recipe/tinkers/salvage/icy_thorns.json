@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:modifier_salvage",
+ "id": "caminhos:tinkers/salvage/icy_thorns",
+ "modifier": "caminhos:icy_thorns",
+ "level": {
+  "max": 1
+ },
+ "slots": {
+  "defense": 1
+ },
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

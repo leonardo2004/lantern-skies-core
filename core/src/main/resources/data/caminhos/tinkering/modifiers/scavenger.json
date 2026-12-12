@@ -1,0 +1,13 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "apothic_enchanting:scavenger",
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/melee/weapon"
+   }
+  }
+ ]
+}

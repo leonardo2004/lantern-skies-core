@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/ore_singular",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ores/lithium"
+  }
+ ],
+ "ingredient": {
+  "type": "neoforge:difference",
+  "base": {
+   "tag": "c:ores/lithium"
+  },
+  "subtracted": {
+   "tag": "modernfoundry:non_singular_ore_rates"
+  }
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 100
+}

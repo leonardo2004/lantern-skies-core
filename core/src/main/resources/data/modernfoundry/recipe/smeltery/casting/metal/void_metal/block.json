@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:casting_basin",
+ "id": "modernfoundry:smeltery/casting/metal/void_metal/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/void_metal"
+  }
+ ],
+ "cooling_time": 161,
+ "fluid": {
+  "amount": 810,
+  "tag": "c:molten_void_metal"
+ },
+ "result": {
+  "tag": "c:storage_blocks/void_metal"
+ }
+}

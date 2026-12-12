@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/biosteel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/biosteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/biosteel"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_biosteel"
+ },
+ "temperature": 900,
+ "time": 161
+}

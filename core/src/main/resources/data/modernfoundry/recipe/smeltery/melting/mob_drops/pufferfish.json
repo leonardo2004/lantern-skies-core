@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/pufferfish",
+ "ingredient": {
+  "item": "minecraft:pufferfish"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "minecraft:water_breathing"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 60
+}

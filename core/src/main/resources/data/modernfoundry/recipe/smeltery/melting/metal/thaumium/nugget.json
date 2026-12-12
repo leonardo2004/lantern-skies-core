@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/thaumium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/thaumium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/thaumium"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_thaumium"
+ },
+ "temperature": 900,
+ "time": 18
+}

@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/capturing_6",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "item": "minecraft:dragon_breath"
+  },
+  {
+   "item": "minecraft:dragon_breath"
+  },
+  {
+   "tag": "c:gems/diamond"
+  }
+ ],
+ "level": 6,
+ "result": "caminhos:capturing",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_spawners"
+  }
+ ]
+}

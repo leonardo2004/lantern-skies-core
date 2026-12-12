@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/nethersteel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/nethersteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/nethersteel"
+ },
+ "material": "modernfoundry:nethersteel",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/nethersteel"
+ }
+}

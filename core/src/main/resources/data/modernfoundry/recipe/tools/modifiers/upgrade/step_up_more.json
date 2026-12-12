@@ -1,0 +1,30 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/step_up_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:leather"
+  },
+  {
+   "item": "minecraft:golden_carrot"
+  },
+  {
+   "item": "minecraft:leather"
+  },
+  {
+   "item": "minecraft:scaffolding"
+  },
+  {
+   "item": "minecraft:scaffolding"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 2
+ },
+ "result": "modernfoundry:step_up",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/leggings"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/blaze/rod",
+ "ingredient": {
+  "tag": "c:rods/blaze"
+ },
+ "result": {
+  "amount": 100,
+  "fluid": "modernfoundry:blazing_blood"
+ },
+ "temperature": 1000,
+ "time": 80
+}

@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/ability/luck_level_8",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:nether_stars"
+  },
+  {
+   "item": "minecraft:rabbit_foot"
+  },
+  {
+   "tag": "c:ingots/netherite"
+  },
+  {
+   "tag": "c:storage_blocks/diamond"
+  },
+  {
+   "tag": "c:storage_blocks/emerald"
+  }
+ ],
+ "level": 8,
+ "result": "modernfoundry:luck",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  },
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/pyrium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/pyrium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/pyrium"
+ },
+ "material": "modernfoundry:pyrium",
+ "needed": 9,
+ "value": 1
+}

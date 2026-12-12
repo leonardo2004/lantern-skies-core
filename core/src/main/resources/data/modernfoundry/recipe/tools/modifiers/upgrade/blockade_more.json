@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/blockade_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:obsidian_pane"
+ },
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "needed_per_level": 10,
+ "result": "modernfoundry:blockade",
+ "tools": {
+  "type": "neoforge:intersection",
+  "children": [
+   {
+    "tag": "modernfoundry:modifiable/interactable/charge"
+   },
+   {
+    "tag": "modernfoundry:modifiable/durability"
+   }
+  ]
+ }
+}

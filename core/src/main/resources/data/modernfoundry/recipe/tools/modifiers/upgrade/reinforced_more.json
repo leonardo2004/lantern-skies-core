@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/reinforced_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:emerald_reinforcement"
+ },
+ "level": {
+  "min": 2,
+  "max": 8
+ },
+ "needed_per_level": 4,
+ "result": "modernfoundry:reinforced",
+ "tools": {
+  "tag": "modernfoundry:modifiable/durability"
+ }
+}

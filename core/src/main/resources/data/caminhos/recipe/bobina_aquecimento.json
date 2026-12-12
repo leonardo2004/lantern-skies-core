@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CRC",
+  "RIR",
+  "CRC"
+ ],
+ "key": {
+  "C": {
+   "tag": "c:ingots/copper"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  },
+  "I": {
+   "tag": "c:ingots/iron"
+  }
+ },
+ "result": {
+  "id": "caminhos:heating_coil",
+  "count": 1
+ }
+}

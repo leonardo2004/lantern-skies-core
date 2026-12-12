@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/nickel/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/nickel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/nickel"
+ },
+ "material": "modernfoundry:nickel",
+ "needed": 9,
+ "value": 1
+}

@@ -1,0 +1,38 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/vis_attunement_more",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  }
+ ],
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "thaumaturge:salis_mundus"
+  },
+  {
+   "item": "thaumaturge:salis_mundus"
+  },
+  {
+   "tag": "c:ingots/void_metal"
+  },
+  {
+   "tag": "thaumaturge:vis_crystals"
+  },
+  {
+   "tag": "thaumaturge:vis_crystals"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "caminhos:vis_attunement",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/worn"
+  }
+ ]
+}

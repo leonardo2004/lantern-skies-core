@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/duratium/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/duratium"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_duratium"
+ },
+ "temperature": 1100,
+ "time": 161
+}

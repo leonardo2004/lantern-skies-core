@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/experienced_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "result": "modernfoundry:experienced",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor"
+  }
+ ]
+}

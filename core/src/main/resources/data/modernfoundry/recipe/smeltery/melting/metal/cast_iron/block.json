@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/cast_iron/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/cast_iron"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/cast_iron"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_cast_iron"
+ },
+ "temperature": 800,
+ "time": 161
+}

@@ -1,0 +1,33 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/ore_singular",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ores/mithril"
+  }
+ ],
+ "ingredient": {
+  "type": "neoforge:difference",
+  "base": {
+   "tag": "c:ores/mithril"
+  },
+  "subtracted": {
+   "tag": "modernfoundry:non_singular_ore_rates"
+  }
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 162,
+ "byproducts": [
+  {
+   "amount": 50,
+   "rate": "gem",
+   "tag": "modernfoundry:molten_amethyst"
+  }
+ ]
+}

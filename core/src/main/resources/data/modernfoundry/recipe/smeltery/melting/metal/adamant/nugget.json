@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/adamant/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/adamant"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/adamant"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_adamant"
+ },
+ "temperature": 1250,
+ "time": 18
+}

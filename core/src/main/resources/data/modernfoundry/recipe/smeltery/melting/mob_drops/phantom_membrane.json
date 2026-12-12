@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/phantom_membrane",
+ "ingredient": {
+  "item": "minecraft:phantom_membrane"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "minecraft:slow_falling"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 60
+}

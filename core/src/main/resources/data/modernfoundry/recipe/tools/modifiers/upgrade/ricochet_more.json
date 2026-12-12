@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/ricochet_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "modernfoundry:sky_slime"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 2
+ },
+ "result": "modernfoundry:ricochet",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/worn"
+  },
+  {
+   "tag": "modernfoundry:modifiable/shields"
+  }
+ ]
+}

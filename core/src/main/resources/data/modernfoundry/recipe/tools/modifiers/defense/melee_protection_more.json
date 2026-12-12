@@ -1,0 +1,23 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/defense/melee_protection_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:cobalt_reinforcement"
+ },
+ "needed_per_level": 5,
+ "result": "modernfoundry:melee_protection",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor"
+  },
+  {
+   "tag": "modernfoundry:modifiable/held"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 8
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/orb_protection",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "irons_spellbooks:protection_upgrade_orb"
+  }
+ ],
+ "level": {
+  "max": 1
+ },
+ "result": "caminhos:orb_protection",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor"
+  },
+  {
+   "tag": "modernfoundry:modifiable/held"
+  }
+ ],
+ "slots": {
+  "upgrades": 1
+ }
+}

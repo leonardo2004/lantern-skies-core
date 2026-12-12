@@ -1,0 +1,89 @@
+{
+ "caminhos:boon_of_the_earth": [
+  "minecraft:item/raw_gold"
+ ],
+ "caminhos:miners_fervor": [
+  "minecraft:item/golden_pickaxe"
+ ],
+ "caminhos:chainsaw": [
+  "minecraft:item/iron_axe"
+ ],
+ "caminhos:natures_blessing": [
+  "minecraft:item/bone_meal"
+ ],
+ "caminhos:tempting": [
+  "minecraft:item/wheat"
+ ],
+ "caminhos:knowledge_of_the_ages": [
+  "minecraft:item/experience_bottle"
+ ],
+ "caminhos:scavenger": [
+  "minecraft:item/gold_ingot"
+ ],
+ "caminhos:capturing": [
+  "minecraft:item/egg"
+ ],
+ "caminhos:life_mending": [
+  "minecraft:item/golden_apple"
+ ],
+ "caminhos:icy_thorns": [
+  "minecraft:item/snowball"
+ ],
+ "caminhos:berserkers_fury": [
+  "minecraft:item/blaze_powder"
+ ],
+ "caminhos:rebounding": [
+  "minecraft:item/slime_ball"
+ ],
+ "caminhos:mending": [
+  "minecraft:item/enchanted_book"
+ ],
+ "caminhos:stable_footing": [
+  "minecraft:item/feather"
+ ],
+ "caminhos:arcane_affinity": [
+  "apothic_enchanting:items/infused_breath"
+ ],
+ "caminhos:orb_fire": [
+  "irons_spellbooks:item/upgrade_orb_fire"
+ ],
+ "caminhos:orb_ice": [
+  "irons_spellbooks:item/upgrade_orb_ice"
+ ],
+ "caminhos:orb_lightning": [
+  "irons_spellbooks:item/upgrade_orb_lightning"
+ ],
+ "caminhos:orb_holy": [
+  "irons_spellbooks:item/upgrade_orb_holy"
+ ],
+ "caminhos:orb_ender": [
+  "irons_spellbooks:item/upgrade_orb_ender"
+ ],
+ "caminhos:orb_blood": [
+  "irons_spellbooks:item/upgrade_orb_blood"
+ ],
+ "caminhos:orb_evocation": [
+  "irons_spellbooks:item/upgrade_orb_evocation"
+ ],
+ "caminhos:orb_nature": [
+  "irons_spellbooks:item/upgrade_orb_nature"
+ ],
+ "caminhos:orb_mana": [
+  "irons_spellbooks:item/upgrade_orb_mana"
+ ],
+ "caminhos:orb_cooldown": [
+  "irons_spellbooks:item/upgrade_orb_cooldown"
+ ],
+ "caminhos:orb_protection": [
+  "irons_spellbooks:item/upgrade_orb_protection"
+ ],
+ "caminhos:vis_attunement": [
+  "thaumaturge:item/salis_mundus"
+ ],
+ "caminhos:mana_boost": [
+  "ars_nouveau:item/source_gem"
+ ],
+ "caminhos:mana_regen": [
+  "ars_nouveau:item/source_gem"
+ ]
+}

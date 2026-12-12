@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/orb_mana_more",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "irons_spellbooks:mana_upgrade_orb"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "caminhos:orb_mana",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor"
+  },
+  {
+   "tag": "modernfoundry:modifiable/held"
+  }
+ ]
+}

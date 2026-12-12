@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/void_metal/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/void_metal"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/void_metal"
+ },
+ "material": "modernfoundry:void_metal",
+ "needed": 1,
+ "value": 1
+}

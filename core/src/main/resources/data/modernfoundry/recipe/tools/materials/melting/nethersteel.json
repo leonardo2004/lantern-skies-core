@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/nethersteel",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/nethersteel"
+  }
+ ],
+ "input": "modernfoundry:nethersteel",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_nethersteel"
+ },
+ "temperature": 1500
+}

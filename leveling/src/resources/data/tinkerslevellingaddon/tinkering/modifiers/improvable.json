@@ -1,0 +1,8 @@
+{
+  "level_display": "modernfoundry:no_levels",
+  "modules": [
+    {
+      "type": "tinkerslevellingaddon:improvable"
+    }
+  ]
+}

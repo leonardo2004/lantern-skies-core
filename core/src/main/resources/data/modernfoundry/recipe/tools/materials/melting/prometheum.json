@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/prometheum",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/prometheum"
+  }
+ ],
+ "input": "modernfoundry:prometheum",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_prometheum"
+ },
+ "temperature": 1250
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/duratium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/duratium"
+ },
+ "material": "modernfoundry:duratium",
+ "needed": 9,
+ "value": 1
+}

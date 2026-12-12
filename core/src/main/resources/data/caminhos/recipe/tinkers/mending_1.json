@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/mending_1",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "tag": "c:gems/diamond"
+  },
+  {
+   "tag": "c:storage_blocks/lapis"
+  },
+  {
+   "tag": "c:storage_blocks/lapis"
+  }
+ ],
+ "level": 1,
+ "result": "caminhos:mending",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/durability"
+  }
+ ],
+ "slots": {
+  "upgrades": 1
+ }
+}

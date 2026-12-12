@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_fluid",
+ "id": "modernfoundry:tools/materials/casting/titanium_alloy",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/titanium_alloy"
+  }
+ ],
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_titanium_alloy"
+ },
+ "output": "modernfoundry:titanium_alloy",
+ "temperature": 1450
+}

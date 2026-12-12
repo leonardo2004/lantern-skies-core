@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/nethersteel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/nethersteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/nethersteel"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_nethersteel"
+ },
+ "temperature": 1200,
+ "time": 161
+}

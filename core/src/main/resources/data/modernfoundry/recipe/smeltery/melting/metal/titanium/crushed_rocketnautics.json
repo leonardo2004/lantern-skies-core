@@ -1,0 +1,27 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/crushed_rocketnautics",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:item_exists",
+   "item": "rocketnautics:crushed_raw_titanium"
+  }
+ ],
+ "ingredient": {
+  "item": "rocketnautics:crushed_raw_titanium"
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 100,
+ "byproducts": [
+  {
+   "amount": 90,
+   "rate": "metal",
+   "tag": "c:molten_iron"
+  }
+ ]
+}

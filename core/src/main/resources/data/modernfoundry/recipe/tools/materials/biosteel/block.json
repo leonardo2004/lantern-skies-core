@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/biosteel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/biosteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/biosteel"
+ },
+ "material": "modernfoundry:biosteel",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/biosteel"
+ }
+}

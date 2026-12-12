@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/nethersteel/nugget_sand_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/single_use/nugget"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/nethersteel"
+  }
+ ],
+ "cooling_time": 18,
+ "fluid": {
+  "amount": 10,
+  "tag": "c:molten_nethersteel"
+ },
+ "result": {
+  "tag": "c:nuggets/nethersteel"
+ },
+ "cast_consumed": true
+}

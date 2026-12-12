@@ -1,0 +1,88 @@
+{
+ "values": [
+  {
+   "id": "createlanterns:xbox_power_ring",
+   "required": false
+  },
+  {
+   "id": "createlanterns:xbox_power_battery",
+   "required": false
+  },
+  {
+   "id": "createlanterns:xbox_dust",
+   "required": false
+  },
+  {
+   "id": "createlanterns:xbox_liquid_light_bucket",
+   "required": false
+  },
+  {
+   "id": "createlanterns:playstation_power_ring",
+   "required": false
+  },
+  {
+   "id": "createlanterns:playstation_power_battery",
+   "required": false
+  },
+  {
+   "id": "createlanterns:playstation_dust",
+   "required": false
+  },
+  {
+   "id": "createlanterns:playstation_liquid_light_bucket",
+   "required": false
+  },
+  {
+   "id": "createlanterns:steam_power_ring",
+   "required": false
+  },
+  {
+   "id": "createlanterns:steam_power_battery",
+   "required": false
+  },
+  {
+   "id": "createlanterns:steam_dust",
+   "required": false
+  },
+  {
+   "id": "createlanterns:steam_liquid_light_bucket",
+   "required": false
+  },
+  {
+   "id": "createlanterns:whatsapp_power_ring",
+   "required": false
+  },
+  {
+   "id": "createlanterns:whatsapp_power_battery",
+   "required": false
+  },
+  {
+   "id": "createlanterns:whatsapp_dust",
+   "required": false
+  },
+  {
+   "id": "createlanterns:whatsapp_liquid_light_bucket",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_power_ring",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_power_battery",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_dust",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_liquid_light_bucket",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_leek",
+   "required": false
+  }
+ ]
+}

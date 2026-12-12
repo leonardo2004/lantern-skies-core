@@ -1,0 +1,13 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "apothic_enchanting:boon_of_the_earth",
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "minecraft:pickaxes"
+   }
+  }
+ ]
+}

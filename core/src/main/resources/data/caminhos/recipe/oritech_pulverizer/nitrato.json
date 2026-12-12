@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createnuclear"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/nitrate"
+  }
+ ],
+ "results": [
+  {
+   "id": "createnuclear:nitrate",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/nethersteel/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/nethersteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/nethersteel"
+ },
+ "material": "modernfoundry:nethersteel",
+ "needed": 9,
+ "value": 1
+}

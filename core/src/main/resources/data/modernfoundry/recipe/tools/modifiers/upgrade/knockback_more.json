@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/knockback_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "minecraft:slime_block"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "result": "modernfoundry:knockback",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ]
+}

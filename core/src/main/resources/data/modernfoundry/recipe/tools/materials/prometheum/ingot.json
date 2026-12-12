@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/prometheum/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/prometheum"
+ },
+ "material": "modernfoundry:prometheum",
+ "needed": 1,
+ "value": 1
+}

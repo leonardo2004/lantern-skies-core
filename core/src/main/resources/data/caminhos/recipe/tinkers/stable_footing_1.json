@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/stable_footing_1",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "minecraft:phantom_membrane"
+  },
+  {
+   "item": "minecraft:phantom_membrane"
+  },
+  {
+   "tag": "c:feathers"
+  },
+  {
+   "tag": "c:feathers"
+  }
+ ],
+ "level": 1,
+ "result": "caminhos:stable_footing",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/boots"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ],
+ "slots": {
+  "upgrades": 1
+ }
+}

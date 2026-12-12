@@ -1,0 +1,13 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/raw_meat",
+ "ingredient": {
+  "tag": "c:foods/raw_meat"
+ },
+ "result": {
+  "amount": 100,
+  "fluid": "modernfoundry:meat_soup"
+ },
+ "temperature": 100,
+ "time": 40
+}

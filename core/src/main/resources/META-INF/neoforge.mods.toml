@@ -1,0 +1,78 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT; the bundled Tinkers' Levelling Addon is MIT too (see META-INF/licenses)"
+
+[[mixins]]
+config="caminhos.mixins.json"
+
+[[mixins]]
+config="caminhos.cosmos.mixins.json"
+
+[[mods]]
+modId="caminhos"
+version="2.5.1"
+displayName="Lantern Skies Core"
+logoFile="lantern_skies.png"
+logoBlur=false
+description='''
+The companion mod of the Create: Lantern Skies modpack.
+- Custom main menu with a lantern mirror: try on the nine corps rings and suits.
+- Friendly lantern rings charge each other.
+- Liquid light from lunar materials, quest advancements and cross-mod recipes.
+- Quest book theme.
+- Bundles a port of Tinkers' Levelling Addon by Pyre540 (MIT) to Modern Foundry.
+Suits, rings and lantern corps come from Create: Lanterns, which is required.
+'''
+
+[[dependencies.caminhos]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.caminhos]]
+modId="createlanterns"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.caminhos]]
+modId="rocketnautics"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.caminhos]]
+modId="create"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="CLIENT"
+
+[[mods]]
+modId="tinkerslevellingaddon"
+version="1.0.0-lanternskies"
+displayName="Tinkers' Levelling Addon (Modern Foundry port)"
+authors="Pyre540; NeoForge port by HanSiqi2008; Modern Foundry port for Create: Lantern Skies"
+displayURL="https://github.com/Pyre540/tinkers-levelling-addon"
+description='''
+Adds the Improvable modifier: tools and armor earn experience through use and gain modifier slots.
+MIT licensed, see META-INF/licenses/tinkers-levelling-addon-MIT.txt.
+'''
+
+[[dependencies.tinkerslevellingaddon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tinkerslevellingaddon]]
+modId="modernfoundry"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,66 @@
+{
+ "modifiers": {
+  "modernfoundry:antiaquatic": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_antiaquatic",
+  "modernfoundry:bane_of_sssss": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_bane_of_sssss",
+  "modernfoundry:blasting": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_blasting",
+  "modernfoundry:cooling": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_cooling",
+  "modernfoundry:diamond": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_diamond",
+  "modernfoundry:emerald": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_emerald",
+  "modernfoundry:experienced": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_experienced",
+  "modernfoundry:fiery": {
+   "luminosity": 10,
+   "texture": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_fiery"
+  },
+  "modernfoundry:glowing": {
+   "luminosity": 15,
+   "texture": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_glowing"
+  },
+  "modernfoundry:haste": {
+   "luminosity": 7,
+   "texture": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_haste"
+  },
+  "modernfoundry:hydraulic": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_hydraulic",
+  "modernfoundry:knockback": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_knockback",
+  "modernfoundry:lightspeed": {
+   "luminosity": 15,
+   "texture": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_lightspeed"
+  },
+  "modernfoundry:luck": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_luck",
+  "modernfoundry:magnetic": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_magnetic",
+  "modernfoundry:necrotic": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_necrotic",
+  "modernfoundry:netherite": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_netherite",
+  "modernfoundry:overforced": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_overforced",
+  "modernfoundry:reinforced": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_reinforced",
+  "modernfoundry:severing": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_severing",
+  "modernfoundry:sharpness": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_sharpness",
+  "modernfoundry:silky": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_silky",
+  "modernfoundry:smite": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_smite",
+  "modernfoundry:soulbound": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_soulbound",
+  "modernfoundry:unbreakable": {
+   "luminosity": 2,
+   "texture": "modernfoundry:item/tool/pickaxe/modifiers/modernfoundry_unbreakable"
+  },
+  "caminhos:mending": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_mending",
+  "caminhos:life_mending": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_life_mending",
+  "caminhos:boon_of_the_earth": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_boon_of_the_earth",
+  "caminhos:miners_fervor": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_miners_fervor",
+  "caminhos:chainsaw": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_chainsaw",
+  "caminhos:natures_blessing": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_natures_blessing",
+  "caminhos:tempting": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_tempting",
+  "caminhos:knowledge_of_the_ages": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_knowledge_of_the_ages",
+  "caminhos:scavenger": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_scavenger",
+  "caminhos:capturing": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_capturing",
+  "caminhos:arcane_affinity": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_arcane_affinity",
+  "caminhos:orb_fire": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_fire",
+  "caminhos:orb_ice": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_ice",
+  "caminhos:orb_lightning": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_lightning",
+  "caminhos:orb_holy": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_holy",
+  "caminhos:orb_ender": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_ender",
+  "caminhos:orb_blood": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_blood",
+  "caminhos:orb_evocation": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_evocation",
+  "caminhos:orb_nature": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_nature",
+  "caminhos:orb_mana": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_mana",
+  "caminhos:orb_cooldown": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_cooldown",
+  "caminhos:orb_protection": "modernfoundry:item/tool/pickaxe/modifiers/caminhos_orb_protection"
+ }
+}

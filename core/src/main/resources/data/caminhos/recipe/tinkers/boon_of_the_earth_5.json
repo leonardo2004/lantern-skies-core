@@ -1,0 +1,26 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/boon_of_the_earth_5",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:storage_blocks/diamond"
+  },
+  {
+   "item": "minecraft:ancient_debris"
+  }
+ ],
+ "level": 5,
+ "result": "caminhos:boon_of_the_earth",
+ "tools": [
+  {
+   "tag": "minecraft:pickaxes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

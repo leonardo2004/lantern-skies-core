@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/prometheum/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/prometheum"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_prometheum"
+ },
+ "temperature": 950,
+ "time": 54
+}

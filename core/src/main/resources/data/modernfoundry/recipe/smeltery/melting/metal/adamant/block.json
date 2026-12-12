@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/adamant/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/adamant"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/adamant"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_adamant"
+ },
+ "temperature": 1250,
+ "time": 161
+}

@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/sleeves_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "modernfoundry:silky_cloth"
+  },
+  {
+   "tag": "c:ingots/cinderslime"
+  },
+  {
+   "item": "modernfoundry:silky_cloth"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "modernfoundry:sleeves",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/chestplate"
+ }
+}

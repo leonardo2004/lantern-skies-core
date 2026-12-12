@@ -1,0 +1,20 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:attribute",
+   "attribute": "thaumaturge:vis_discount",
+   "each_level": 2.0,
+   "operation": "add_value",
+   "slots": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/armor"
+   }
+  }
+ ]
+}

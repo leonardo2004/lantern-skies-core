@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/lithium"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 18
+}

@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/ability/luck_level_7",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:ingots/netherite"
+  },
+  {
+   "item": "minecraft:rabbit_foot"
+  },
+  {
+   "tag": "c:ingots/netherite"
+  },
+  {
+   "tag": "c:storage_blocks/emerald"
+  },
+  {
+   "item": "minecraft:totem_of_undying"
+  }
+ ],
+ "level": 7,
+ "result": "modernfoundry:luck",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  },
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  }
+ ]
+}

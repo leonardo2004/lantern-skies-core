@@ -1,0 +1,23 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/pierce_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:punji"
+ },
+ "level": {
+  "min": 2,
+  "max": 8
+ },
+ "needed_per_level": 10,
+ "result": "modernfoundry:pierce",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  }
+ ]
+}

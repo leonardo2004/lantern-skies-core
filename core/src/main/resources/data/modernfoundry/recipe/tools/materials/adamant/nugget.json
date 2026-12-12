@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/adamant/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/adamant"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/adamant"
+ },
+ "material": "modernfoundry:adamant",
+ "needed": 9,
+ "value": 1
+}

@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/power_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:ichor_slime_crystal"
+ },
+ "level": {
+  "min": 2,
+  "max": 9
+ },
+ "needed_per_level": 72,
+ "result": "modernfoundry:power",
+ "tools": {
+  "tag": "modernfoundry:modifiable/ranged/power"
+ }
+}

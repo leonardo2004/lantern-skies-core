@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/haste_from_block_more",
+ "allow_crystal": false,
+ "amount_per_item": 9,
+ "input": {
+  "tag": "c:storage_blocks/redstone"
+ },
+ "leftover": "minecraft:redstone",
+ "level": {
+  "min": 2,
+  "max": 9
+ },
+ "needed_per_level": 45,
+ "result": "modernfoundry:haste",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/ore_singular",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ores/titanium"
+  }
+ ],
+ "ingredient": {
+  "type": "neoforge:difference",
+  "base": {
+   "tag": "c:ores/titanium"
+  },
+  "subtracted": {
+   "tag": "modernfoundry:non_singular_ore_rates"
+  }
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 167,
+ "byproducts": [
+  {
+   "amount": 180,
+   "rate": "metal",
+   "tag": "c:molten_iron"
+  }
+ ]
+}

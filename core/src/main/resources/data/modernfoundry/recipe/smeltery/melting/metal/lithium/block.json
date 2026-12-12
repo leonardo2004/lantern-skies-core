@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/lithium"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 161
+}

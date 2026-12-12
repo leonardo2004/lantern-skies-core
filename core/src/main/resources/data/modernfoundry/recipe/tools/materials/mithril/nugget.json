@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/mithril/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/mithril"
+ },
+ "material": "modernfoundry:mithril",
+ "needed": 9,
+ "value": 1
+}

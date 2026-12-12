@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/lightspeed_boots_from_dust_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "tag": "c:dusts/glowstone"
+ },
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "needed_per_level": 64,
+ "result": "modernfoundry:lightspeed",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/boots"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/berserkers_fury_3",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:rods/blaze"
+  },
+  {
+   "tag": "c:rods/blaze"
+  },
+  {
+   "item": "minecraft:magma_cream"
+  },
+  {
+   "item": "minecraft:magma_cream"
+  }
+ ],
+ "level": 3,
+ "result": "caminhos:berserkers_fury",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

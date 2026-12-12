@@ -1,0 +1,16 @@
+{
+ "title": "Electric Heater",
+ "item": {
+  "item": "caminhos:scorched_electric_heater"
+ },
+ "text": [
+  {
+   "text": "A tank block of the structure that turns Forge Energy into heat. How hot depends on the coil inside it, which is never used up: a Heating Coil gives 1000 degrees, a Blazing Heating Coil 1500, enough for every alloy.",
+   "paragraph": true
+  },
+  {
+   "text": "Right-click it with a coil to put it in; sneak with an empty hand to take it out. Power it with any FE cable. It counts as one of the tanks of the structure.",
+   "paragraph": true
+  }
+ ]
+}

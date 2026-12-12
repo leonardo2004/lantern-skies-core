@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/killager_from_dust_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "tag": "c:gems/lapis"
+ },
+ "level": {
+  "min": 2,
+  "max": 10
+ },
+ "needed_per_level": 45,
+ "result": "modernfoundry:killager",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee"
+ }
+}

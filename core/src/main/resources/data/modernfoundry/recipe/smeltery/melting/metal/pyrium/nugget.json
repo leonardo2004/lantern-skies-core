@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/pyrium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/pyrium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/pyrium"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_pyrium"
+ },
+ "temperature": 1100,
+ "time": 18
+}

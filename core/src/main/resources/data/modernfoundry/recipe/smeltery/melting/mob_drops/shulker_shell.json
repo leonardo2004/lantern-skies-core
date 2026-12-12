@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/shulker_shell",
+ "ingredient": {
+  "item": "minecraft:shulker_shell"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "modernfoundry:_levitation"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 80
+}

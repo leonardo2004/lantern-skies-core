@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "CGC",
+  "BRB"
+ ],
+ "key": {
+  "B": {
+   "item": "modernfoundry:scorched_brick"
+  },
+  "C": {
+   "tag": "c:ingots/copper"
+  },
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "R": {
+   "tag": "c:storage_blocks/redstone"
+  }
+ },
+ "result": {
+  "id": "caminhos:scorched_electric_heater",
+  "count": 1
+ }
+}

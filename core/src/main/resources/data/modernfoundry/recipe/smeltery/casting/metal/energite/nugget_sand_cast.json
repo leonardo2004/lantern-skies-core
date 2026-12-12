@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/energite/nugget_sand_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/single_use/nugget"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/energite"
+  }
+ ],
+ "cooling_time": 18,
+ "fluid": {
+  "amount": 10,
+  "tag": "c:molten_energite"
+ },
+ "result": {
+  "tag": "c:nuggets/energite"
+ },
+ "cast_consumed": true
+}

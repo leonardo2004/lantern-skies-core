@@ -1,0 +1,30 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/respiration_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "minecraft:fishes"
+  },
+  {
+   "tag": "c:glass_blocks/colorless"
+  },
+  {
+   "tag": "minecraft:fishes"
+  },
+  {
+   "item": "minecraft:kelp"
+  },
+  {
+   "item": "minecraft:kelp"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 7
+ },
+ "result": "modernfoundry:respiration",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/helmets"
+ }
+}

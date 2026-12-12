@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/nethersteel/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/nethersteel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/nethersteel"
+ },
+ "material": "modernfoundry:nethersteel",
+ "needed": 1,
+ "value": 1
+}

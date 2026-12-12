@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "planetary_expansion"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "item": "planetary_expansion:deep_cerulean_crystal_ore"
+  }
+ ],
+ "results": [
+  {
+   "id": "planetary_expansion:cerulean_crystal",
+   "count": 5
+  },
+  {
+   "id": "planetary_expansion:cerulean_crystal",
+   "count": 1
+  }
+ ],
+ "time": 40
+}

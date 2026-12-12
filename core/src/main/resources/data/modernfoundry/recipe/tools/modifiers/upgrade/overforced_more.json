@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/overforced_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "modernfoundry:slimesteel_reinforcement"
+ },
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "needed_per_level": 4,
+ "result": "modernfoundry:overforced",
+ "tools": {
+  "tag": "modernfoundry:modifiable/durability"
+ }
+}

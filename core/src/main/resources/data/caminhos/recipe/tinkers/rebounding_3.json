@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/rebounding_3",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:slime_block"
+  },
+  {
+   "item": "minecraft:slime_block"
+  },
+  {
+   "item": "minecraft:sticky_piston"
+  },
+  {
+   "tag": "c:ender_pearls"
+  }
+ ],
+ "level": 3,
+ "result": "caminhos:rebounding",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor/leggings"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

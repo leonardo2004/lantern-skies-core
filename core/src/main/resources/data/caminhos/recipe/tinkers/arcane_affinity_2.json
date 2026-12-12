@@ -1,0 +1,33 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/arcane_affinity_2",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ],
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "apothic_enchanting:infused_breath"
+  },
+  {
+   "item": "apothic_enchanting:infused_breath"
+  },
+  {
+   "tag": "c:gems/diamond"
+  },
+  {
+   "tag": "c:gems/diamond"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:arcane_affinity",
+ "tools": {
+  "tag": "modernfoundry:modifiable"
+ }
+}

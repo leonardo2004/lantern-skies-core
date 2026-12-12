@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/void_metal/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/void_metal"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/void_metal"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_void_metal"
+ },
+ "temperature": 1200,
+ "time": 54
+}

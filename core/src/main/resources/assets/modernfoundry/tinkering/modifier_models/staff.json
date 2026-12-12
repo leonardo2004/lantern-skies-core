@@ -1,0 +1,55 @@
+{
+ "modifiers": {
+  "modernfoundry:diamond": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_diamond",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_diamond"
+  },
+  "modernfoundry:emerald": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_emerald",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_emerald"
+  },
+  "modernfoundry:firestarter": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_firestarter",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_firestarter"
+  },
+  "modernfoundry:netherite": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_netherite",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_netherite"
+  },
+  "modernfoundry:overforced": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_overforced",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_overforced"
+  },
+  "modernfoundry:reinforced": {
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_reinforced",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_reinforced"
+  },
+  "modernfoundry:unbreakable": {
+   "luminosity": 2,
+   "texture": "modernfoundry:item/tool/staff/modifiers/modernfoundry_unbreakable",
+   "texture_large": "modernfoundry:item/tool/staff/large_modifiers/modernfoundry_unbreakable"
+  },
+  "caminhos:mending": "modernfoundry:item/tool/staff/modifiers/caminhos_mending",
+  "caminhos:life_mending": "modernfoundry:item/tool/staff/modifiers/caminhos_life_mending",
+  "caminhos:boon_of_the_earth": "modernfoundry:item/tool/staff/modifiers/caminhos_boon_of_the_earth",
+  "caminhos:miners_fervor": "modernfoundry:item/tool/staff/modifiers/caminhos_miners_fervor",
+  "caminhos:chainsaw": "modernfoundry:item/tool/staff/modifiers/caminhos_chainsaw",
+  "caminhos:natures_blessing": "modernfoundry:item/tool/staff/modifiers/caminhos_natures_blessing",
+  "caminhos:tempting": "modernfoundry:item/tool/staff/modifiers/caminhos_tempting",
+  "caminhos:knowledge_of_the_ages": "modernfoundry:item/tool/staff/modifiers/caminhos_knowledge_of_the_ages",
+  "caminhos:scavenger": "modernfoundry:item/tool/staff/modifiers/caminhos_scavenger",
+  "caminhos:capturing": "modernfoundry:item/tool/staff/modifiers/caminhos_capturing",
+  "caminhos:arcane_affinity": "modernfoundry:item/tool/staff/modifiers/caminhos_arcane_affinity",
+  "caminhos:orb_fire": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_fire",
+  "caminhos:orb_ice": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_ice",
+  "caminhos:orb_lightning": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_lightning",
+  "caminhos:orb_holy": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_holy",
+  "caminhos:orb_ender": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_ender",
+  "caminhos:orb_blood": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_blood",
+  "caminhos:orb_evocation": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_evocation",
+  "caminhos:orb_nature": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_nature",
+  "caminhos:orb_mana": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_mana",
+  "caminhos:orb_cooldown": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_cooldown",
+  "caminhos:orb_protection": "modernfoundry:item/tool/staff/modifiers/caminhos_orb_protection"
+ }
+}

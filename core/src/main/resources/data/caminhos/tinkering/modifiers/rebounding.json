@@ -1,0 +1,22 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "apothic_enchanting:rebounding",
+   "tool": {
+    "type": "hilt:or",
+    "predicates": [
+     {
+      "type": "hilt:tag",
+      "tag": "modernfoundry:modifiable/armor/chestplate"
+     },
+     {
+      "type": "hilt:tag",
+      "tag": "modernfoundry:modifiable/armor/leggings"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/natures_blessing_1",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:moss_block"
+  }
+ ],
+ "level": 1,
+ "result": "caminhos:natures_blessing",
+ "tools": [
+  {
+   "tag": "minecraft:hoes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ],
+ "slots": {
+  "abilities": 1
+ }
+}

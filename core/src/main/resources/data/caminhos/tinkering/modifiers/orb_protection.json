@@ -1,0 +1,34 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:attribute",
+   "attribute": "irons_spellbooks:spell_resist",
+   "each_level": 0.05,
+   "operation": "add_multiplied_base",
+   "slots": [
+    "head",
+    "chest",
+    "legs",
+    "feet"
+   ],
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/armor"
+   }
+  },
+  {
+   "type": "modernfoundry:attribute",
+   "attribute": "irons_spellbooks:spell_resist",
+   "each_level": 0.05,
+   "operation": "add_multiplied_base",
+   "slots": [
+    "mainhand"
+   ],
+   "tool": {
+    "type": "hilt:inverted",
+    "inverted_type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/armor"
+   }
+  }
+ ]
+}

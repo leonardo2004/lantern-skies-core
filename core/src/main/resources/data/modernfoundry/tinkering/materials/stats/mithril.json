@@ -1,0 +1,53 @@
+{
+ "stats": {
+  "modernfoundry:binding": {},
+  "modernfoundry:maille": {},
+  "modernfoundry:grip": {
+   "accuracy": 0.1,
+   "durability": 0.05,
+   "melee_damage": 2.5
+  },
+  "modernfoundry:handle": {
+   "durability": 0.0,
+   "melee_damage": 0.0,
+   "melee_speed": 0.1,
+   "mining_speed": 0.1
+  },
+  "modernfoundry:head": {
+   "durability": 700,
+   "melee_attack": 2.5,
+   "mining_speed": 8.5,
+   "mining_tier": "minecraft:diamond"
+  },
+  "modernfoundry:limb": {
+   "accuracy": 0.1,
+   "draw_speed": 0.1,
+   "durability": 700,
+   "velocity": 0.1
+  },
+  "modernfoundry:plating_boots": {
+   "armor": 2.0,
+   "durability": 340,
+   "toughness": 2.0
+  },
+  "modernfoundry:plating_chestplate": {
+   "armor": 6.0,
+   "durability": 419,
+   "toughness": 2.0
+  },
+  "modernfoundry:plating_helmet": {
+   "armor": 2.0,
+   "durability": 288,
+   "toughness": 2.0
+  },
+  "modernfoundry:plating_leggings": {
+   "armor": 5.0,
+   "durability": 393,
+   "toughness": 2.0
+  },
+  "modernfoundry:plating_shield": {
+   "durability": 472,
+   "toughness": 2.0
+  }
+ }
+}

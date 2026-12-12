@@ -1,0 +1,21 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/biosteel/ingot_gold_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/multi_use/ingot"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/biosteel"
+  }
+ ],
+ "cooling_time": 54,
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_biosteel"
+ },
+ "result": {
+  "tag": "c:ingots/biosteel"
+ }
+}

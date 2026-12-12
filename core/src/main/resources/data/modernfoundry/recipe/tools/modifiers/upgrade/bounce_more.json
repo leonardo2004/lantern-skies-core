@@ -1,0 +1,21 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/bounce_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "modernfoundry:ichor_slime"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "modernfoundry:bounce",
+ "tools": {
+  "tag": "modernfoundry:modifiable/ranged/bounce"
+ }
+}

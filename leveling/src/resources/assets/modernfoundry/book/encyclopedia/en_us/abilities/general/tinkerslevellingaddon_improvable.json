@@ -1,0 +1,17 @@
+{
+  "modifier_id": "tinkerslevellingaddon:improvable",
+  "text": [
+    {
+      "text": "Built into every tool, armor piece and shield. Experience is earned by doing the item's job: mining, harvesting, fighting and so on."
+    },
+    {
+      "text": "Each level rewards a modifier slot and a stat bonus.",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Built in",
+    "Uses no slot"
+  ]
+}

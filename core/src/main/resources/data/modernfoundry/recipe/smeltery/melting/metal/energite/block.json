@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/energite/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/energite"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/energite"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_energite"
+ },
+ "temperature": 950,
+ "time": 161
+}

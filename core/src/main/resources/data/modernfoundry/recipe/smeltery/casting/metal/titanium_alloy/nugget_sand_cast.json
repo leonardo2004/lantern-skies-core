@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/titanium_alloy/nugget_sand_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/single_use/nugget"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/titanium_alloy"
+  }
+ ],
+ "cooling_time": 18,
+ "fluid": {
+  "amount": 10,
+  "tag": "c:molten_titanium_alloy"
+ },
+ "result": {
+  "tag": "c:nuggets/titanium_alloy"
+ },
+ "cast_consumed": true
+}

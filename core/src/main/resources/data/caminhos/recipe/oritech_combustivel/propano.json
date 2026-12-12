@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "tfmg"
+  }
+ ],
+ "type": "oritech:fuel_generator",
+ "fluidInput": {
+  "amount": 100,
+  "fluid": "tfmg:propane"
+ },
+ "ingredients": [],
+ "results": [],
+ "time": 50
+}

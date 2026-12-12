@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/duratium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/duratium"
+ },
+ "material": "modernfoundry:duratium",
+ "needed": 1,
+ "value": 1
+}

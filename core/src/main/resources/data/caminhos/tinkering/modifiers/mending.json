@@ -1,0 +1,14 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "minecraft:mending",
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "modernfoundry:modifiable/durability"
+   }
+  }
+ ],
+ "level_display": "modernfoundry:no_levels"
+}

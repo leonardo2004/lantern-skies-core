@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/padded_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:leather"
+  },
+  {
+   "tag": "minecraft:wool"
+  },
+  {
+   "item": "minecraft:leather"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "modernfoundry:padded",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee"
+ }
+}

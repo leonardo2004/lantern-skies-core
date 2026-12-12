@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/impaling_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:pointed_dripstone"
+  },
+  {
+   "item": "minecraft:pointed_dripstone"
+  },
+  {
+   "item": "minecraft:pointed_dripstone"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 8
+ },
+ "result": "modernfoundry:impaling",
+ "tools": {
+  "tag": "modernfoundry:modifiable/ranged/crossbows"
+ }
+}

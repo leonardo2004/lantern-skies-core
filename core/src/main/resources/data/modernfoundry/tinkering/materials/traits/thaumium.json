@@ -1,0 +1,16 @@
+{
+ "default": [
+  {
+   "level": 1,
+   "name": "modernfoundry:enhanced"
+  }
+ ],
+ "perStat": {
+  "modernfoundry:armor": [
+   {
+    "level": 1,
+    "name": "modernfoundry:magic_protection"
+   }
+  ]
+ }
+}

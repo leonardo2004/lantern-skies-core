@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BGB",
+  "GHG",
+  "BGB"
+ ],
+ "key": {
+  "B": {
+   "tag": "c:rods/blaze"
+  },
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "H": {
+   "item": "caminhos:heating_coil"
+  }
+ },
+ "result": {
+  "id": "caminhos:blazing_heating_coil",
+  "count": 1
+ }
+}

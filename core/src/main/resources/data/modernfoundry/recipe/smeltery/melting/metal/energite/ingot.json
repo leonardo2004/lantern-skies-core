@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/energite/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/energite"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/energite"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_energite"
+ },
+ "temperature": 950,
+ "time": 54
+}

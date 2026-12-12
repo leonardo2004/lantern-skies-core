@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_fluid",
+ "id": "modernfoundry:tools/materials/casting/void_metal",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/void_metal"
+  }
+ ],
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_void_metal"
+ },
+ "output": "modernfoundry:void_metal",
+ "temperature": 1500
+}

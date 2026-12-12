@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/ability/luck_level_5",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:storage_blocks/rose_gold"
+  },
+  {
+   "item": "minecraft:rabbit_foot"
+  },
+  {
+   "tag": "c:storage_blocks/rose_gold"
+  },
+  {
+   "tag": "c:gems/diamond"
+  },
+  {
+   "tag": "c:storage_blocks/emerald"
+  }
+ ],
+ "level": 5,
+ "result": "modernfoundry:luck",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  },
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  }
+ ]
+}

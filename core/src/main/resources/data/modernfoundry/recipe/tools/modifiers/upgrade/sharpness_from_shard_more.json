@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/sharpness_from_shard_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "tag": "c:gems/quartz"
+ },
+ "level": {
+  "min": 2,
+  "max": 9
+ },
+ "needed_per_level": 36,
+ "result": "modernfoundry:sharpness",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee"
+ }
+}

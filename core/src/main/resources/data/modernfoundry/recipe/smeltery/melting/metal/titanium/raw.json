@@ -1,0 +1,27 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/raw",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:raw_materials/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:raw_materials/titanium"
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 100,
+ "byproducts": [
+  {
+   "amount": 90,
+   "rate": "metal",
+   "tag": "c:molten_iron"
+  }
+ ]
+}

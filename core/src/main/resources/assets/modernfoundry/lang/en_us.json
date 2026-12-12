@@ -1,0 +1,21 @@
+{
+ "material.modernfoundry.titanium": "Titanium",
+ "material.modernfoundry.titanium_alloy": "Titanium Alloy",
+ "material.modernfoundry.cast_iron": "Cast Iron",
+ "material.modernfoundry.nickel": "Nickel",
+ "material.modernfoundry.thaumium": "Thaumium",
+ "material.modernfoundry.biosteel": "Biosteel",
+ "material.modernfoundry.energite": "Energite",
+ "material.modernfoundry.mithril": "Mithril",
+ "material.modernfoundry.adamant": "Adamant",
+ "material.modernfoundry.duratium": "Duratium",
+ "material.modernfoundry.nethersteel": "Nethersteel",
+ "material.modernfoundry.pyrium": "Pyrium",
+ "material.modernfoundry.void_metal": "Void Metal",
+ "material.modernfoundry.prometheum": "Prometheum",
+ "modifier.modernfoundry.luck.4": "Fortunate",
+ "modifier.modernfoundry.luck.5": "Blessed by Fortune",
+ "modifier.modernfoundry.luck.6": "Charmed",
+ "modifier.modernfoundry.luck.7": "Fortune's Favorite",
+ "modifier.modernfoundry.luck.8": "Jackpot"
+}

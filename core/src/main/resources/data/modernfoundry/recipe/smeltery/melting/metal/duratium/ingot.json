@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/duratium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/duratium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_duratium"
+ },
+ "temperature": 1100,
+ "time": 54
+}

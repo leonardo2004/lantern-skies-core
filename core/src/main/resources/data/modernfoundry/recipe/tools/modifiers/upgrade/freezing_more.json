@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/freezing_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:powder_snow_bucket"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "modernfoundry:freezing",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/bows"
+  },
+  {
+   "tag": "modernfoundry:modifiable/fishing_rods"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor/worn"
+  },
+  {
+   "tag": "modernfoundry:modifiable/shields"
+  }
+ ]
+}

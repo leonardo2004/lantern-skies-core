@@ -1,0 +1,21 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/lithium/ingot_gold_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/multi_use/ingot"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/lithium"
+  }
+ ],
+ "cooling_time": 54,
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_lithium"
+ },
+ "result": {
+  "tag": "c:ingots/lithium"
+ }
+}

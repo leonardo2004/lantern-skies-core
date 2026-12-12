@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/severing_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:wither_bones"
+  },
+  {
+   "item": "minecraft:lightning_rod"
+  },
+  {
+   "tag": "c:wither_bones"
+  },
+  {
+   "item": "minecraft:tnt"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "result": "modernfoundry:severing",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee"
+  },
+  {
+   "tag": "modernfoundry:modifiable/ranged/launcher"
+  }
+ ]
+}

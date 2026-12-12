@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "tfmg"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "c:ores/lithium"
+  }
+ ],
+ "results": [
+  {
+   "id": "tfmg:raw_lithium",
+   "count": 2
+  },
+  {
+   "id": "tfmg:crushed_raw_lithium",
+   "count": 1
+  }
+ ],
+ "time": 40
+}

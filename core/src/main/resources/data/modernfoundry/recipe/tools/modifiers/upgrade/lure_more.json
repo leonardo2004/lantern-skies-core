@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/lure_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "modernfoundry:cheese_ingot"
+  },
+  {
+   "item": "modernfoundry:cheese_ingot"
+  },
+  {
+   "item": "modernfoundry:cheese_ingot"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 8
+ },
+ "result": "modernfoundry:lure",
+ "tools": {
+  "tag": "modernfoundry:modifiable/fishing_rods"
+ }
+}

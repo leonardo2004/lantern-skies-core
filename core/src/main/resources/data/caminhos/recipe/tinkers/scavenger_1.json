@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/scavenger_1",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "tag": "c:ingots/gold"
+  },
+  {
+   "tag": "c:ingots/gold"
+  },
+  {
+   "tag": "c:leathers"
+  }
+ ],
+ "level": 1,
+ "result": "caminhos:scavenger",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ],
+ "slots": {
+  "abilities": 1
+ }
+}

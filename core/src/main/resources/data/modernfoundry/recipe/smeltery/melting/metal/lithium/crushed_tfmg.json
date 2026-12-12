@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/crushed_tfmg",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:item_exists",
+   "item": "tfmg:crushed_raw_lithium"
+  }
+ ],
+ "ingredient": {
+  "item": "tfmg:crushed_raw_lithium"
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 60
+}

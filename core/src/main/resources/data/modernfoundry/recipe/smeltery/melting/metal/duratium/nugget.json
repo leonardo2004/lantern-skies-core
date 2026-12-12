@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/duratium/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/duratium"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_duratium"
+ },
+ "temperature": 1100,
+ "time": 18
+}

@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/life_mending_2",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:golden_apple"
+  },
+  {
+   "item": "minecraft:golden_apple"
+  },
+  {
+   "item": "minecraft:ghast_tear"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:life_mending",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/durability"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/knowledge_of_the_ages_2",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:book"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:knowledge_of_the_ages",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/melee/weapon"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

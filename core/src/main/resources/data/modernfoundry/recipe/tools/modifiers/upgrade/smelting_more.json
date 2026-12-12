@@ -1,0 +1,23 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/smelting_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:campfire"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 4
+ },
+ "result": "modernfoundry:smelting",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/interactable"
+  },
+  {
+   "tag": "modernfoundry:modifiable/armor/worn"
+  }
+ ]
+}

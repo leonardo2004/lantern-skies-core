@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "modernfoundry:titanium_alloy",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:adamant",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:duratium",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:nethersteel",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:pyrium",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:void_metal",
+   "required": false
+  },
+  {
+   "id": "modernfoundry:prometheum",
+   "required": false
+  }
+ ]
+}

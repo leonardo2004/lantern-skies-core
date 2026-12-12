@@ -1,0 +1,14 @@
+{
+ "modules": [
+  {
+   "type": "modernfoundry:constant_enchantment",
+   "level": 1,
+   "name": "apothic_enchanting:chainsaw",
+   "tool": {
+    "type": "hilt:tag",
+    "tag": "minecraft:axes"
+   }
+  }
+ ],
+ "level_display": "modernfoundry:no_levels"
+}

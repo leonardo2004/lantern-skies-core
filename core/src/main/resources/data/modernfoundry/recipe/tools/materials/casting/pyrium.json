@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_fluid",
+ "id": "modernfoundry:tools/materials/casting/pyrium",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/pyrium"
+  }
+ ],
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_pyrium"
+ },
+ "output": "modernfoundry:pyrium",
+ "temperature": 1400
+}

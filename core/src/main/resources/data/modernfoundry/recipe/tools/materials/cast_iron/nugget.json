@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/cast_iron/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/cast_iron"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/cast_iron"
+ },
+ "material": "modernfoundry:cast_iron",
+ "needed": 9,
+ "value": 1
+}

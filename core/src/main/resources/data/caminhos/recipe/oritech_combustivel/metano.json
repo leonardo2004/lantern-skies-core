@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "planetary_expansion"
+  }
+ ],
+ "type": "oritech:fuel_generator",
+ "fluidInput": {
+  "amount": 100,
+  "fluid": "planetary_expansion:methane"
+ },
+ "ingredients": [],
+ "results": [],
+ "time": 40
+}

@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/cooling_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "minecraft:prismarine_crystals"
+ },
+ "level": {
+  "min": 2,
+  "max": 10
+ },
+ "needed_per_level": 25,
+ "result": "modernfoundry:cooling",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee"
+ }
+}

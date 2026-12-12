@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/titanium/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/titanium"
+ },
+ "material": "modernfoundry:titanium",
+ "needed": 1,
+ "value": 1
+}

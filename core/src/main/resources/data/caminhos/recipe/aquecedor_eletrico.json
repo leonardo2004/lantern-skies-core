@@ -1,0 +1,37 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "CMC",
+  "BRB"
+ ],
+ "key": {
+  "B": {
+   "item": "modernfoundry:seared_brick"
+  },
+  "C": {
+   "item": "oritech:magnetic_coil"
+  },
+  "M": {
+   "item": "oritech:motor"
+  },
+  "R": {
+   "tag": "c:storage_blocks/redstone"
+  }
+ },
+ "result": {
+  "id": "caminhos:electric_heater",
+  "count": 1
+ }
+}

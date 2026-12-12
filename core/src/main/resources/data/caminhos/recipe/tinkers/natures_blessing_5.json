@@ -1,0 +1,35 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/natures_blessing_5",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:flowering_azalea"
+  },
+  {
+   "item": "minecraft:golden_carrot"
+  }
+ ],
+ "level": 5,
+ "result": "caminhos:natures_blessing",
+ "tools": [
+  {
+   "tag": "minecraft:hoes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

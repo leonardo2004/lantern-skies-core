@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/void_metal/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/void_metal"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/void_metal"
+ },
+ "result": {
+  "amount": 810,
+  "tag": "c:molten_void_metal"
+ },
+ "temperature": 1200,
+ "time": 161
+}

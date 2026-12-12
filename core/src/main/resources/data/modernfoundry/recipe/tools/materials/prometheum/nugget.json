@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/prometheum/nugget",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:nuggets/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/prometheum"
+ },
+ "material": "modernfoundry:prometheum",
+ "needed": 9,
+ "value": 1
+}

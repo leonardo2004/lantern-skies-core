@@ -1,0 +1,32 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/natures_blessing_3",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "item": "minecraft:bone_block"
+  },
+  {
+   "tag": "c:gems/emerald"
+  },
+  {
+   "item": "minecraft:flowering_azalea"
+  }
+ ],
+ "level": 3,
+ "result": "caminhos:natures_blessing",
+ "tools": [
+  {
+   "tag": "minecraft:hoes"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

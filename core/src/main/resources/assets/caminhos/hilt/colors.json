@@ -1,0 +1,33 @@
+{
+ "modifier.caminhos": {
+  "boon_of_the_earth": "#7FBF5F",
+  "miners_fervor": "#E0B040",
+  "chainsaw": "#B05A2A",
+  "natures_blessing": "#5FD35F",
+  "tempting": "#F0D070",
+  "knowledge_of_the_ages": "#7FFF5F",
+  "scavenger": "#D0A040",
+  "capturing": "#F0F0A0",
+  "life_mending": "#FF6F8F",
+  "icy_thorns": "#8FD8FF",
+  "berserkers_fury": "#E04030",
+  "rebounding": "#7FE07F",
+  "mending": "#7FD0FF",
+  "stable_footing": "#C0C0C0",
+  "arcane_affinity": "#B38CFF",
+  "orb_fire": "#FF6A2A",
+  "orb_ice": "#9FE3FF",
+  "orb_lightning": "#7FB8FF",
+  "orb_holy": "#FFE58A",
+  "orb_ender": "#B05CFF",
+  "orb_blood": "#C0202A",
+  "orb_evocation": "#8FD8B0",
+  "orb_nature": "#6FCF4A",
+  "orb_mana": "#4FA0FF",
+  "orb_cooldown": "#C9C9C9",
+  "orb_protection": "#E0E0FF",
+  "vis_attunement": "#C77DFF",
+  "mana_boost": "#7B4FD6",
+  "mana_regen": "#4FA8D6"
+ }
+}

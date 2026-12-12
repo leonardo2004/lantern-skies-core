@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "in_structure=false": {
+   "model": "caminhos:block/electric_heater"
+  },
+  "in_structure=true": {
+   "model": "caminhos:block/electric_heater"
+  }
+ }
+}

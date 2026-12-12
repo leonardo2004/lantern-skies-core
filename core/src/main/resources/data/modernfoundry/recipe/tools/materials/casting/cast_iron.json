@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_fluid",
+ "id": "modernfoundry:tools/materials/casting/cast_iron",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/cast_iron"
+  }
+ ],
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_cast_iron"
+ },
+ "output": "modernfoundry:cast_iron",
+ "temperature": 1100
+}

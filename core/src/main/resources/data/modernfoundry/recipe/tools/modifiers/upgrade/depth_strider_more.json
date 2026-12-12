@@ -1,0 +1,24 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/depth_strider_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "minecraft:fishes"
+  },
+  {
+   "item": "minecraft:prismarine_bricks"
+  },
+  {
+   "tag": "minecraft:fishes"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 7
+ },
+ "result": "modernfoundry:depth_strider",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/boots"
+ }
+}

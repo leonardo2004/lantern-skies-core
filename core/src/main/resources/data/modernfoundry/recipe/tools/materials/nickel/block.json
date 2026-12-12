@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/nickel/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/nickel"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/nickel"
+ },
+ "material": "modernfoundry:nickel",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/nickel"
+ }
+}

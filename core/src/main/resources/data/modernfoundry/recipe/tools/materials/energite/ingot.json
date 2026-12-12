@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/energite/ingot",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/energite"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:ingots/energite"
+ },
+ "material": "modernfoundry:energite",
+ "needed": 1,
+ "value": 1
+}

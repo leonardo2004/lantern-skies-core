@@ -1,0 +1,56 @@
+// Lantern Skies quest book: layered over the FTB Quests default theme.
+[*]
+background: caminhos:textures/gui/quests/night.png; color=#F8FFFFFF; tile_size=256
+key_reference_background: caminhos:textures/gui/quests/night.png; color=#F8FFFFFF; tile_size=256
+selected_chapter_highlight_1: #70F5C95A
+selected_chapter_highlight_2: #20F5C95A
+
+text_color:          #F4E9D0
+hover_text_color:    #FFD86B
+disabled_text_color: #8C86A0
+
+widget_border:     #8A6A2E
+widget_background: #50100C1E
+symbol_in:         #FFD86B
+symbol_out:        #B8862F
+
+tasks_text_color:                   #6FE7FF
+rewards_text_color:                 #FFB84D
+quest_view_title:                   #FFD86B
+quest_completed_color:              #E65CFF8A
+quest_started_color:                #E66FD8FF
+quest_not_started_color:            #D8F4E9D0
+quest_locked_color:                 #FF6A6680
+dependency_line_completed_color:    #D25CFF8A
+dependency_line_uncompleted_color:  #D2D9A441
+dependency_line_unavailable_color:  #705E5878
+dependency_line_requires_color:     #FF6FE7FF
+dependency_line_required_for_color: #FFFFD86B
+dependency_line_thickness:          0.2
+
+[#light_green]
+quest_not_started_color: #FF3EDE68
+
+[#light_yellow]
+quest_not_started_color: #FFFFD63A
+
+[#light_red]
+quest_not_started_color: #FFE83E3A
+
+[#light_orange]
+quest_not_started_color: #FFFF8620
+
+[#light_blue]
+quest_not_started_color: #FF48ACFF
+
+[#light_indigo]
+quest_not_started_color: #FF706CE8
+
+[#light_violet]
+quest_not_started_color: #FFEC60CC
+
+[#light_white]
+quest_not_started_color: #FFECF4FF
+
+[#light_black]
+quest_not_started_color: #FF8474A8

@@ -1,0 +1,22 @@
+{
+ "type": "modernfoundry:casting_table",
+ "id": "modernfoundry:smeltery/casting/metal/nickel/ingot_sand_cast",
+ "cast": {
+  "tag": "modernfoundry:casts/single_use/ingot"
+ },
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/nickel"
+  }
+ ],
+ "cooling_time": 54,
+ "fluid": {
+  "amount": 90,
+  "tag": "c:molten_nickel"
+ },
+ "result": {
+  "tag": "c:ingots/nickel"
+ },
+ "cast_consumed": true
+}

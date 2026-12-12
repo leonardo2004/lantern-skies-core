@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/speedy_from_dust_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "tag": "c:dusts/redstone"
+ },
+ "level": {
+  "min": 2,
+  "max": 3
+ },
+ "needed_per_level": 45,
+ "result": "modernfoundry:speedy",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/leggings"
+ }
+}

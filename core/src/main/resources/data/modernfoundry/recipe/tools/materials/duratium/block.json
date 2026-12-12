@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/duratium/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/duratium"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/duratium"
+ },
+ "material": "modernfoundry:duratium",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/duratium"
+ }
+}

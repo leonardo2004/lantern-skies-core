@@ -1,0 +1,41 @@
+{
+ "color": "FF1F1330",
+ "fallbacks": [
+  "metal"
+ ],
+ "generator": {
+  "supported_stats": [
+   "modernfoundry:head",
+   "modernfoundry:handle",
+   "modernfoundry:binding",
+   "modernfoundry:repair_kit",
+   "modernfoundry:limb",
+   "modernfoundry:grip",
+   "modernfoundry:armor_plating",
+   "modernfoundry:plating_helmet",
+   "modernfoundry:plating_chestplate",
+   "modernfoundry:plating_leggings",
+   "modernfoundry:plating_boots",
+   "modernfoundry:plating_shield",
+   "modernfoundry:maille",
+   "modernfoundry:armor_maille",
+   "modernfoundry:arrow_head",
+   "modernfoundry:shell"
+  ],
+  "transformer": {
+   "type": "modernfoundry:recolor_sprite",
+   "color_mapping": {
+    "type": "modernfoundry:grey_to_color",
+    "palette": {
+     "000": "FF000000",
+     "063": "FF140921",
+     "102": "FF141414",
+     "140": "FF1B132B",
+     "178": "FF1F1830",
+     "216": "FF30174F",
+     "255": "FF432469"
+    }
+   }
+  }
+ }
+}

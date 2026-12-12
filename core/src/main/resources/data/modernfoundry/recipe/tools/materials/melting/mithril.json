@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/mithril",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/mithril"
+  }
+ ],
+ "input": "modernfoundry:mithril",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 1250
+}

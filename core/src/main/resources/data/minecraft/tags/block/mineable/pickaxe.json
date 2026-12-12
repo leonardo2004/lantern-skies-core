@@ -1,0 +1,7 @@
+{
+ "replace": false,
+ "values": [
+  "caminhos:electric_heater",
+  "caminhos:scorched_electric_heater"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/glow_ink_sac",
+ "ingredient": {
+  "item": "minecraft:glow_ink_sac"
+ },
+ "result": {
+  "amount": 250,
+  "nbt": {
+   "Potion": "minecraft:night_vision"
+  },
+  "tag": "c:potion"
+ },
+ "temperature": 100,
+ "time": 60
+}

@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/biosteel",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/biosteel"
+  }
+ ],
+ "input": "modernfoundry:biosteel",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_biosteel"
+ },
+ "temperature": 1200
+}

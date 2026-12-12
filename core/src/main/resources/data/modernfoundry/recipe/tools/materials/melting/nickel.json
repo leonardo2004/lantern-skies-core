@@ -1,0 +1,16 @@
+{
+ "type": "modernfoundry:material_melting",
+ "id": "modernfoundry:tools/materials/melting/nickel",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:ingots/nickel"
+  }
+ ],
+ "input": "modernfoundry:nickel",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_nickel"
+ },
+ "temperature": 1050
+}

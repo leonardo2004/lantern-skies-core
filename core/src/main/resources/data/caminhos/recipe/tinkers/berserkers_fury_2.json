@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/berserkers_fury_2",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:rods/blaze"
+  },
+  {
+   "tag": "c:rods/blaze"
+  },
+  {
+   "item": "minecraft:nether_wart"
+  }
+ ],
+ "level": 2,
+ "result": "caminhos:berserkers_fury",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

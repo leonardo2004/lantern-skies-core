@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/swift_sneak_more",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "item": "minecraft:sculk_sensor"
+  }
+ ],
+ "level": {
+  "min": 2,
+  "max": 5
+ },
+ "result": "modernfoundry:swift_sneak",
+ "tools": {
+  "tag": "modernfoundry:modifiable/armor/leggings"
+ }
+}

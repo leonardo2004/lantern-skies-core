@@ -1,0 +1,18 @@
+{
+ "type": "modernfoundry:incremental_modifier",
+ "id": "modernfoundry:tools/modifiers/upgrade/smite_more",
+ "allow_crystal": false,
+ "amount_per_item": 1,
+ "input": {
+  "item": "minecraft:glistering_melon_slice"
+ },
+ "level": {
+  "min": 2,
+  "max": 10
+ },
+ "needed_per_level": 5,
+ "result": "modernfoundry:smite",
+ "tools": {
+  "tag": "modernfoundry:modifiable/melee"
+ }
+}

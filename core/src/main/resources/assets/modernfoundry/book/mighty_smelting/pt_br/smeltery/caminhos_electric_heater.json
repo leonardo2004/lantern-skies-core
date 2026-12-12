@@ -1,0 +1,16 @@
+{
+ "title": "Aquecedor Elétrico",
+ "item": {
+  "item": "caminhos:electric_heater"
+ },
+ "text": [
+  {
+   "text": "Um bloco de tanque da estrutura que transforma energia (FE) em calor. A temperatura depende da bobina dentro dele, que nunca é gasta: a Bobina de Aquecimento dá 1000 graus, a Ardente 1500, o bastante para todas as ligas.",
+   "paragraph": true
+  },
+  {
+   "text": "Clique com a bobina para colocá-la; agachado e de mão vazia, para tirar. Ligue em qualquer cabo de FE. Ele conta como um dos tanques da estrutura.",
+   "paragraph": true
+  }
+ ]
+}

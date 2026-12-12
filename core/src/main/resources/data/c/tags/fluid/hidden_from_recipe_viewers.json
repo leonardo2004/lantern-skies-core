@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "createlanterns:xbox_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:flowing_xbox_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:playstation_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:flowing_playstation_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:steam_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:flowing_steam_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:whatsapp_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:flowing_whatsapp_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:miku_liquid_light",
+   "required": false
+  },
+  {
+   "id": "createlanterns:flowing_miku_liquid_light",
+   "required": false
+  }
+ ]
+}

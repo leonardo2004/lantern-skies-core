@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/prometheum/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/prometheum"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/prometheum"
+ },
+ "material": "modernfoundry:prometheum",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/prometheum"
+ }
+}

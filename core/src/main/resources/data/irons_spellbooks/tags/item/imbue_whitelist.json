@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "#modernfoundry:modifiable/held",
+   "required": false
+  },
+  {
+   "id": "#modernfoundry:modifiable/armor",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/mob_drops/rotten_flesh",
+ "ingredient": {
+  "item": "minecraft:rotten_flesh"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_iron"
+ },
+ "temperature": 100,
+ "time": 40
+}

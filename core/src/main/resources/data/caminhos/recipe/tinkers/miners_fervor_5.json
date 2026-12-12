@@ -1,0 +1,29 @@
+{
+ "type": "modernfoundry:modifier",
+ "id": "caminhos:tinkers/miners_fervor_5",
+ "allow_crystal": false,
+ "inputs": [
+  {
+   "tag": "c:storage_blocks/redstone"
+  },
+  {
+   "item": "minecraft:glowstone"
+  },
+  {
+   "tag": "c:gems/emerald"
+  }
+ ],
+ "level": 5,
+ "result": "caminhos:miners_fervor",
+ "tools": [
+  {
+   "tag": "modernfoundry:modifiable/harvest"
+  }
+ ],
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "apothic_enchanting"
+  }
+ ]
+}

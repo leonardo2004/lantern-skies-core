@@ -1,0 +1,27 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/raw",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:raw_materials/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:raw_materials/mithril"
+ },
+ "rate": "metal",
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 97,
+ "byproducts": [
+  {
+   "amount": 25,
+   "rate": "gem",
+   "tag": "modernfoundry:molten_amethyst"
+  }
+ ]
+}

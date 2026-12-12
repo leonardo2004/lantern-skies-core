@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:material",
+ "id": "modernfoundry:tools/materials/titanium_alloy/block",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:storage_blocks/titanium_alloy"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:storage_blocks/titanium_alloy"
+ },
+ "material": "modernfoundry:titanium_alloy",
+ "needed": 1,
+ "value": 9,
+ "leftover": {
+  "count": 1,
+  "tag": "c:ingots/titanium_alloy"
+ }
+}
