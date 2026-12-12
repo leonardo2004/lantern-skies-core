@@ -17,7 +17,7 @@ import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 /** Charge sharing between friendly ring colours, plus the advancements the quest book checks. Runs once a second. */
-final class Aneis {
+final class Rings {
     private static final Set<UUID> CARREGANDO = new HashSet<>();
 
     static void esquecer(UUID id) {

@@ -35,7 +35,7 @@ import net.minecraft.world.level.block.Block;
  * Molten forms of the extra Modern Foundry metals (the list lives in data/caminhos/metais.json, written by data.py,
  * next to the melting, casting and material recipes). One grey texture pair is tinted with each metal's colour.
  */
-public final class Metais {
+public final class Metals {
     private static final String ID = "caminhos";
     private static final ResourceLocation STILL = ResourceLocation.fromNamespaceAndPath(ID, "fluid/molten_still");
     private static final ResourceLocation FLOWING = ResourceLocation.fromNamespaceAndPath(ID, "fluid/molten_flowing");
@@ -58,7 +58,7 @@ public final class Metais {
 
     public static void registrar(IEventBus bus) {
         JsonArray lista;
-        try (var in = Metais.class.getResourceAsStream("/data/caminhos/metais.json")) {
+        try (var in = Metals.class.getResourceAsStream("/data/caminhos/metais.json")) {
             lista = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonArray();
         } catch (Exception e) {
             throw new IllegalStateException("data/caminhos/metais.json is missing from the jar", e);
@@ -100,5 +100,5 @@ public final class Metais {
         REGISTRADOS.add(metal);
     }
 
-    private Metais() {}
+    private Metals() {}
 }

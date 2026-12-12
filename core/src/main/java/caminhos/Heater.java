@@ -48,7 +48,7 @@ import net.neoforged.neoforge.registries.NeoForgeRegistries;
  * burns it through the melting_fuel recipes written by data.py. How hot depends on the heating coil inside it (never
  * used up): a heating coil gives 1000 degrees, a blazing heating coil 1500 (as blazing blood). No coil, no heat.
  */
-public final class Aquecedor {
+public final class Heater {
     private static final String ID = "caminhos";
     /** Forge Energy behind each millibucket of heat. The fuel recipe burns 10 mB per 100 ticks: 200 FE/t. */
     public static final int FE_POR_MB = 2000;
@@ -123,7 +123,7 @@ public final class Aquecedor {
         BLOCOS.register(bus);
         ITENS.register(bus);
         TIPOS_BE.register(bus);
-        bus.addListener(RegisterCapabilitiesEvent.class, Aquecedor::capacidades);
+        bus.addListener(RegisterCapabilitiesEvent.class, Heater::capacidades);
     }
 
     private static void capacidades(RegisterCapabilitiesEvent event) {
@@ -333,5 +333,5 @@ public final class Aquecedor {
         }
     }
 
-    private Aquecedor() {}
+    private Heater() {}
 }

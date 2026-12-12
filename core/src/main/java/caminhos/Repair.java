@@ -20,12 +20,12 @@ import net.neoforged.neoforge.event.entity.player.PlayerXpEvent;
  * adds is never seen there. Here the orb's experience repairs a damaged piece with the modifier before it reaches the
  * player, at vanilla's rate: 2 durability per point.
  */
-final class Reparo {
+final class Repair {
     private static final ModifierId MENDING = new ModifierId(ResourceLocation.fromNamespaceAndPath("caminhos", "mending"));
     /** players picking up an orb this tick: only orb experience mends, like vanilla */
     private static final Map<UUID, Integer> COLETANDO = new ConcurrentHashMap<>();
 
-    private Reparo() {}
+    private Repair() {}
 
     static void coletar(PlayerXpEvent.PickupXp event) {
         if (event.getEntity() instanceof ServerPlayer player) {

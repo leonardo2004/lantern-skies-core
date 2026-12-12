@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * recharges lanterns on specific worlds. This option allows it everywhere. Rings were never restricted.
  */
 @Mixin(value = CentralBattery.class, remap = false)
-public abstract class RecargaLanternasMixin {
+public abstract class LanternRechargeMixin {
     @Inject(method = "rechargesLanterns", at = @At("HEAD"), cancellable = true)
     private static void caminhos$emQualquerLugar(Level nivel, CentralBattery.Light luz, CallbackInfoReturnable<Boolean> retorno) {
         if (Config.recargaLivre()) retorno.setReturnValue(true);
