@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 build/
 .gradle/
+# links to the shared workspace (see README)
+/dist
+/thirdparty
+/art
+/tools
