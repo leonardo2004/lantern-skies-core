@@ -21,16 +21,26 @@ public final class LanternSkiesCore {
                 return;
             }
             for (String nome : new String[] {"ae2", "tinkers", "oritech"}) {
-                java.nio.file.Path zip = net.neoforged.fml.loading.FMLPaths.GAMEDIR.get().resolve("resourcepacks/lantern-skies-" + nome + "-style.zip");
-                if (!java.nio.file.Files.isRegularFile(zip)) {
+                // the file keeps the name it was uploaded with, so it may carry a version: lantern-skies-<name>-style-1.0.0.zip
+                java.nio.file.Path zip = null;
+                try (var lista = java.nio.file.Files.list(net.neoforged.fml.loading.FMLPaths.GAMEDIR.get().resolve("resourcepacks"))) {
+                    zip = lista.filter(f -> {
+                        String n = f.getFileName().toString();
+                        return n.startsWith("lantern-skies-" + nome + "-style") && n.endsWith(".zip") && java.nio.file.Files.isRegularFile(f);
+                    }).max(java.util.Comparator.comparing(f -> f.getFileName().toString())).orElse(null);
+                } catch (java.io.IOException ignored) {
+                    // no resourcepacks folder: nothing to load
+                }
+                if (zip == null) {
                     continue;
                 }
+                final java.nio.file.Path arquivo = zip;
                 e.addRepositorySource(adder -> {
                     var info = new net.minecraft.server.packs.PackLocationInfo("caminhos_" + nome + "_style",
                             net.minecraft.network.chat.Component.literal("Lantern Skies: " + nome.toUpperCase().charAt(0) + nome.substring(1) + " Create Style"),
                             net.minecraft.server.packs.repository.PackSource.BUILT_IN, java.util.Optional.empty());
                     var pack = net.minecraft.server.packs.repository.Pack.readMetaAndCreate(info,
-                            new net.minecraft.server.packs.FilePackResources.FileResourcesSupplier(zip),
+                            new net.minecraft.server.packs.FilePackResources.FileResourcesSupplier(arquivo),
                             net.minecraft.server.packs.PackType.CLIENT_RESOURCES,
                             new net.minecraft.server.packs.PackSelectionConfig(true, net.minecraft.server.packs.repository.Pack.Position.TOP, false));
                     if (pack != null) {
