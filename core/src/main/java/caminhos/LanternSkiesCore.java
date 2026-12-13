@@ -14,35 +14,30 @@ public final class LanternSkiesCore {
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
         Metals.registrar(bus);
         Heater.registrar(bus);
-        // "Lantern Skies: Create Style": AE2 (Create Energistics, MIT), Tinkers and Oritech in Create's look; always on
-        bus.addListener(net.neoforged.neoforge.event.AddPackFindersEvent.class, e -> e.addPackFinders(
-                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("caminhos", "resourcepacks/create_style"),
-                net.minecraft.server.packs.PackType.CLIENT_RESOURCES,
-                net.minecraft.network.chat.Component.literal("Lantern Skies: Create Style"),
-                net.minecraft.server.packs.repository.PackSource.BUILT_IN, true,
-                net.minecraft.server.packs.repository.Pack.Position.TOP));
-        // Optional separate pack with the recoloured Applied Energistics 2 art (CC BY-NC-SA, so it is not bundled here):
-        // if resourcepacks/lantern-skies-ae2-style.zip exists, it is always on. Nothing happens when it is absent.
+        // Optional "Lantern Skies: Create Style" resource packs (AE2, Tinkers, Oritech), kept out of this MIT jar because their art has
+        // other licences. Each one found as resourcepacks/lantern-skies-<name>-style.zip is always on; absent ones do nothing.
         bus.addListener(net.neoforged.neoforge.event.AddPackFindersEvent.class, e -> {
             if (e.getPackType() != net.minecraft.server.packs.PackType.CLIENT_RESOURCES) {
                 return;
             }
-            java.nio.file.Path zip = net.neoforged.fml.loading.FMLPaths.GAMEDIR.get().resolve("resourcepacks/lantern-skies-ae2-style.zip");
-            if (!java.nio.file.Files.isRegularFile(zip)) {
-                return;
-            }
-            e.addRepositorySource(adder -> {
-                var info = new net.minecraft.server.packs.PackLocationInfo("caminhos_ae2_style",
-                        net.minecraft.network.chat.Component.literal("Lantern Skies: AE2 Create Style"),
-                        net.minecraft.server.packs.repository.PackSource.BUILT_IN, java.util.Optional.empty());
-                var pack = net.minecraft.server.packs.repository.Pack.readMetaAndCreate(info,
-                        new net.minecraft.server.packs.FilePackResources.FileResourcesSupplier(zip),
-                        net.minecraft.server.packs.PackType.CLIENT_RESOURCES,
-                        new net.minecraft.server.packs.PackSelectionConfig(true, net.minecraft.server.packs.repository.Pack.Position.TOP, false));
-                if (pack != null) {
-                    adder.accept(pack);
+            for (String nome : new String[] {"ae2", "tinkers", "oritech"}) {
+                java.nio.file.Path zip = net.neoforged.fml.loading.FMLPaths.GAMEDIR.get().resolve("resourcepacks/lantern-skies-" + nome + "-style.zip");
+                if (!java.nio.file.Files.isRegularFile(zip)) {
+                    continue;
                 }
-            });
+                e.addRepositorySource(adder -> {
+                    var info = new net.minecraft.server.packs.PackLocationInfo("caminhos_" + nome + "_style",
+                            net.minecraft.network.chat.Component.literal("Lantern Skies: " + nome.toUpperCase().charAt(0) + nome.substring(1) + " Create Style"),
+                            net.minecraft.server.packs.repository.PackSource.BUILT_IN, java.util.Optional.empty());
+                    var pack = net.minecraft.server.packs.repository.Pack.readMetaAndCreate(info,
+                            new net.minecraft.server.packs.FilePackResources.FileResourcesSupplier(zip),
+                            net.minecraft.server.packs.PackType.CLIENT_RESOURCES,
+                            new net.minecraft.server.packs.PackSelectionConfig(true, net.minecraft.server.packs.repository.Pack.Position.TOP, false));
+                    if (pack != null) {
+                        adder.accept(pack);
+                    }
+                });
+            }
         });
         bus.addListener(net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent.class, e -> {
             if (e.getTabKey().location().toString().equals("minecraft:functional_blocks")) {

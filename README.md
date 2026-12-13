@@ -12,7 +12,7 @@ only when its mod is installed.
 
 | Folder | What |
 |---|---|
-| `core/` | the mod: Java sources, a Python data generator (`data.py`, `colors.py`, `create_style.py`) and `build.py` |
+| `core/` | the mod: Java sources, a Python data generator (`data.py`, `colors.py`) and `build.py` |
 | `leveling/` | port of Pyre540's Tinkers' Levelling Addon (MIT), bundled into the jar |
 | `testharness/` | test-only mod: `/lsbancada` runs every Tinkers upgrade through a real anvil on a test server |
 
@@ -26,5 +26,5 @@ generator, not the output.
 ## Credits and licences
 
 MIT (see `LICENSE`). Includes the MIT-licensed Tinkers' Levelling Addon by Pyre540 (port base by HanSiqi2008) and builds on
-Create: Lanterns and Modern Foundry. The built-in "Create Style" resource pack uses textures from Create Energistics by Halex (MIT).
+Create: Lanterns and Modern Foundry. The Core no longer bundles any third-party art: the optional "Create Style" resource packs (AE2, Tinkers, Oritech) live in the separate lantern-skies-create-style repository, each with its own licence, and the Core switches them on when their zips are in `resourcepacks/`.
 Nothing from Create's own assets is copied.

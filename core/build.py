@@ -73,7 +73,6 @@ def tinkers(build):
 
 def main():
     subprocess.run([sys.executable, str(HERE / "data.py")], check=True)
-    subprocess.run([sys.executable, str(HERE / "create_style.py")], check=True)
     version = re.search(r'^version="([^"]+)"', (HERE / "src/main/resources/META-INF/neoforge.mods.toml").read_text(), re.M)[1]
     build = HERE / "build"
     shutil.rmtree(build, ignore_errors=True)
