@@ -10,7 +10,7 @@ config="caminhos.cosmos.mixins.json"
 
 [[mods]]
 modId="caminhos"
-version="2.5.3"
+version="2.5.4"
 displayName="Lantern Skies Core"
 logoFile="lantern_skies.png"
 logoBlur=false
