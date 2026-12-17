@@ -1,0 +1,116 @@
+# Changelog
+
+All notable changes to Lantern Skies Core. Newest first. Versions before 2.4.0 were only released inside the Create: Lantern Skies modpack; see its changelog.
+
+## 2.5.4
+
+**The Create Style resource packs can be switched off again.**
+
+- The three optional packs (AE2, Tinkers, Oritech Create Style) are now loaded as ordinary resource packs. Before, the Core added a forced copy of each, so they showed up twice in Options > Resource Packs and could not be turned off.
+- The Core switches each pack on once, the first time it finds it in `resourcepacks/`, and remembers that in `config/lantern-skies-style-packs.txt`. After that your choice in Options is respected.
+- Server and players: update together with the modpack (1.0.10 or later).
+
+## 2.5.3
+
+- Fixes the Meteorite Compass in Applied Energistics 2 (it was drawn with scrambled textures).
+- **The Create Style art is no longer inside this jar.** It moved to three separate, optional resource packs (AE2, Tinkers, Oritech),
+  each with its own licence and credits. Put their zips in `resourcepacks/` and the Core turns them on by itself; without them the
+  mods look like their originals. The Core is now MIT-only, with no third-party art.
+
+## 2.5.2
+
+- The mod is now **MIT licensed** (it was All Rights Reserved), and its source is open.
+- Internal cleanup only: classes renamed to English. Nothing changes in the game, and worlds, tools and configs from 2.5.1 work as they are. Updating is optional.
+
+## 2.5.1
+
+**Fixes upgrades that could not be added to Tinkers tools and armor.**
+
+- Since 2.5.0 (one slot per upgrade), the Tinker Station could pick the "next level" recipe for a tool that did not have the upgrade yet, and answer "requires the tool to have at least ... I". It could also ask for a new slot when levelling an upgrade up. All upgrades now pick the recipe that matches the tool's level.
+- Miner's Fervor: levels that share the same items now apply in order.
+- Hydraulic (the small recipe) now takes Prismarine Shards. It was asking for Prismarine Crystals, which collided with Cooling.
+
+Tools you already upgraded are not changed. Server and players should both update.
+
+## 2.5.0
+
+### Tinkers slots work like Apotheosis
+- Every upgrade and defense modifier takes its slot only at level 1. The next levels cost materials only.
+- Removing a modifier gives the slot back when its last level goes.
+- Tools and armor made before this update get the slots of their extra levels back, once: as soon as they are in your inventory, in a chest or backpack you open, or on the table when you modify them.
+
+### Defense follows Apothic Enchanting
+- Defense modifiers stop where Apothic stops the enchantment they copy: Melee and Magic Protection, Dragonborn, Shulking and Turtle Shell at 8, Fire and Blast Protection at 9, Projectile Protection at 11, Revitalizing at 5.
+- Each protection point now protects 2.5%, like Apothic's protection (was 4%). The total cap is still 80%.
+
+- Item Frame, Minimap, Shield Strap and Tank have no level cap, so they still take one slot per level (they add capacity).
+
+### Metal rebalance
+Every metal this pack adds now has its own handle, bow and armor profile, and the strength follows what it costs to make:
+- **Duratium** (platinum + netherite) is on par with Manyullyn: same 1250 durability, but a mining metal (8.5 speed, +20% mining handle) where Manyullyn is a weapon metal.
+- **Prometheum** (atomic forge: Heisenberg compensator + 2 overcharged crystals) is far above everything else: 9000 durability, 9 attack, 20 mining speed, and a handle with +45% attack speed. Its Tinkers tools beat Oritech's promethium tools in durability, mining speed, damage per hit and damage per second.
+- **Adamant** (nickel + diamond, no netherite) is a little below Manyullyn: 1150 durability, 3.25 attack, sturdy armor with 10% knockback resistance.
+- Nethersteel (heavy hitter), Pyrium (quick strikes, fast bows) and Void Metal (glass cannon: 3.5 attack, 900 durability) now differ in handle, bow and armor.
+- Cast Iron, Nickel, Thaumium, Biosteel, Energite and Mithril got their own handle, bow and armor profiles too.
+
+### Tinkers books
+- Netherite-tier metals of this pack (Titanium Alloy, Adamant, Duratium, Nethersteel, Pyrium, Void Metal, Prometheum) now show in Fantastic Foundry. The others already showed by tier.
+- New pages for the Electric Heater (Mighty Smelting and Fantastic Foundry) and for the metals this pack adds to the smeltery.
+
+### Fixes
+- **Mending on Tinkers tools works again.** Experience orbs now repair a damaged Tinkers tool or armor piece with Mending, 2 durability per point, like vanilla.
+- **Broken textures:** Luck and Experienced (and some other modifiers) showed a purple and black square on swords, hand axes, kamas, mattocks, pickadzes and other tools. Every modifier now has its texture.
+- **Experienced** now works on all armor pieces (helmet, chestplate, leggings and boots), not only leggings.
+- The enchantment modifiers (Mending, Life Mending, Miner's Fervor, Capturing and the rest) no longer give the enchantment glint. Each one draws its own mark on the tool instead.
+
+### Iron's Spells 'n Spellbooks
+- The 11 upgrade orbs are Tinkers modifiers: Fire, Ice, Lightning, Holy, Ender, Blood, Evocation, Nature, Mana, Cooldown and Protection. Each level gives the same bonus as at the arcane anvil (+5% spell power of the school; Mana: +50 max mana), up to 3. Armor while worn, tools while held.
+- The arcane anvil imbues spells into any Tinkers tool or armor piece.
+
+### Ars Nouveau
+- New armor modifiers **Mana Boost** (+25 max mana per level) and **Mana Regen** (+2 mana regen per level), up to 7 like the enchantments with Apothic Enchanting. Level 1 takes an upgrade slot.
+
+### Thaumaturge
+- New modifier **Vis Attunement** for Tinkers armor: 2% vis discount per level, up to 3 per piece.
+- Goggles of Revealing go onto a Tinkers helmet at the infusion matrix.
+- Runic shielding works on Tinkers armor.
+
+### Electric Heater: heating coils
+- The Electric Heater now needs a **heating coil** inside, never used up. **Heating Coil** (copper, redstone, iron): 1000 degrees. **Blazing Heating Coil** (a Heating Coil wrapped in blaze rods and gold): 1500 degrees, as before.
+- Right-click the heater with a coil to put it in (swaps out the old one); sneak with an empty hand to take it out. Breaking the heater drops the coil.
+- **Existing heaters have no coil after the update and stop heating until you put one in.**
+
+### Performance
+- Tool levelling: the per-tick check of every inventory no longer copies each Tinkers tool's data twice per tick; it reads it in place and only does work when a tool needs Improvable or has a level up to show.
+- Slot refund, ring charging and the Electric Heater spread their periodic work across ticks, the ring charge rules are parsed once instead of every second, and the refund check reads the tool's mark without copying its data.
+
+### Create Style resource pack (built in, always on)
+- **Applied Energistics 2** in Create's look, with the textures of Create Energistics 1.1.2 by Halex (MIT). The pieces made for an older AE2 that would draw broken on AE2 19 (covered, smart and dense cables, charger, inscriber, crafting CPU lights and a few more) keep AE2's own look.
+- **Tinkers smeltery and foundry** in Create's style: the original grain and detail on warmer tones, bevelled bricks and casings, riveted copper fittings on the smeltery and brass on the foundry.
+- **Oritech machines** recoloured to Create's brass (copper for the heat machines: foundry, powered furnace, generators, steam engine, atomic forge), dark wood and andesite, including the machine paint colours (softened).
+- It loads on top of other resource packs and shows as "Lantern Skies: Create Style" in the resource pack list.
+
+## 2.4.0
+
+### Tinkers modifiers reach Apothic Enchanting's levels
+Modern Foundry modifiers that mirror a vanilla enchantment now go as high as Apothic Enchanting takes that enchantment (its default config). Same recipes as before; only the level cap is higher, and each level still costs its slot and materials.
+
+| Modifier | Was | Now | Enchantment |
+|---|---|---|---|
+| Sharpness | 5 | 9 | Sharpness |
+| Smite, Bane of Sssss | 5 | 10 | Smite, Bane of Arthropods |
+| Antiaquatic, Killager, Cooling | 5 | 10 | Impaling (and the same damage-vs-mob family) |
+| Haste | 5 | 9 | Efficiency |
+| Power | 5 | 9 | Power |
+| Reinforced | 5 | 8 | Unbreaking (90% at level 8) |
+| Armor Pierce | 3 | 8 | Breach |
+| Arrow Pierce | 4 | 8 | Piercing |
+| Lure | 3 | 8 | Lure |
+| Depth Strider, Respiration, Soulspeed | 3 | 7 | Depth Strider, Respiration, Soul Speed |
+| Knockback, Punch, Thorns | 3 | 5 | Knockback, Punch, Thorns |
+| Quick Charge | 4 | 5 | Quick Charge |
+| Sweeping Edge | 3 | 4 | Sweeping Edge (at 4 the sweep already deals the full hit) |
+| Luck | 5 | 8 | Fortune and Looting |
+
+- Luck levels 6 to 8 take a rabbit's foot with diamond and emerald blocks, netherite, a totem of undying and a nether star. Only level 1 takes a slot, as before.
+- The enchantment modifiers follow their Apothic levels too: Capturing and Nature's Blessing go to 7, Icy Thorns and Rebounding to 5.
