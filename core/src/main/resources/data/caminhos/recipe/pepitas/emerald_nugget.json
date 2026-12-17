@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:gems/emerald"
+  }
+ ],
+ "result": {
+  "id": "caminhos:emerald_nugget",
+  "count": 9
+ }
+}

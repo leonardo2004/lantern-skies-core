@@ -366,7 +366,7 @@ LUSTROUS = sorted(n[len(PREFIXO_LUSTROUS):-5] for n in zipfile.ZipFile(TINKERS_J
                   if n.startswith(PREFIXO_LUSTROUS) and n.endswith(".json"))
 grava("data/neoforge/loot_modifiers/global_loot_modifiers.json", {"replace": False, "entries":
     ["modernfoundry:wither_bone", "modernfoundry:modifier_hook", "modernfoundry:tasty_bacon", "modernfoundry:chrysophilite_modifier"]
-    + [f"modernfoundry:lustrous/{m}" for m in LUSTROUS]})
+    + [f"modernfoundry:lustrous/{m}" for m in LUSTROUS] + ["caminhos:mob_nuggets"]})  # ours last: after anything that adds drops
 
 # Tinkers modifiers for the enchantments of Apothic Enchanting / Apothic Spawners: each one puts the enchantment on the
 # tool at the modifier's level (the same module the Luck modifier uses for Fortune).
@@ -833,3 +833,24 @@ with zipfile.ZipFile(TINKERS_JAR) as jar:
                   {"title": titulo, "text": [{"text": x, "paragraph": True} for x in linhas]})
 grava("caminhos_reembolso_slots.json", REEMBOLSO)
 grava("assets/modernfoundry/lang/en_us.json", LANG_MATERIAIS)
+
+# Mobs never drop a whole ore, raw ore, ingot or gem: caminhos.Drops turns each one into 1-3 nuggets of the same material
+# (spawner farms are a side source, not the main one). Diamond and emerald get nuggets for it: 9 make a gem, and a nugget
+# melts into a ninth of a gem, rounded down (Modern Foundry: 100 mB per gem).
+grava("data/caminhos/loot_modifiers/mob_nuggets.json", {"type": "caminhos:mob_nuggets", "conditions": [], "min": 1, "max": 3})
+grava("data/c/tags/item/nuggets.json", {"replace": False, "values": ["#c:nuggets/diamond", "#c:nuggets/emerald"]})
+for gema, temperatura, tempo, en, pt in (("diamond", 1450, 26, "Diamond Nugget", "Pepita de Diamante"),
+                                         ("emerald", 934, 21, "Emerald Nugget", "Pepita de Esmeralda")):
+    grava(f"data/c/tags/item/nuggets/{gema}.json", {"values": [f"caminhos:{gema}_nugget"]})
+    grava(f"data/caminhos/recipe/pepitas/{gema}_from_nuggets.json", {"type": "minecraft:crafting_shaped", "category": "misc",
+          "pattern": ["###", "###", "###"], "key": {"#": {"tag": f"c:nuggets/{gema}"}}, "result": {"id": f"minecraft:{gema}", "count": 1}})
+    grava(f"data/caminhos/recipe/pepitas/{gema}_nugget.json", {"type": "minecraft:crafting_shapeless", "category": "misc",
+          "ingredients": [{"tag": f"c:gems/{gema}"}], "result": {"id": f"caminhos:{gema}_nugget", "count": 9}})
+    grava(f"data/modernfoundry/recipe/smeltery/melting/{gema}/caminhos_nugget.json", {
+        "type": "modernfoundry:melting", "id": f"modernfoundry:smeltery/melting/{gema}/caminhos_nugget",
+        "neoforge:conditions": cond("modernfoundry"), "ingredient": {"tag": f"c:nuggets/{gema}"},
+        "result": {"amount": 11, "fluid": f"modernfoundry:molten_{gema}"}, "temperature": temperatura, "time": tempo})
+    grava(f"assets/caminhos/models/item/{gema}_nugget.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"caminhos:item/{gema}_nugget"}})
+    for idioma, nome in (("en_us", en), ("pt_br", pt)):
+        arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
+        atual = json.load(open(arquivo)); atual[f"item.caminhos.{gema}_nugget"] = nome; grava(f"assets/caminhos/lang/{idioma}.json", atual)

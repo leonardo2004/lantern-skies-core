@@ -14,6 +14,7 @@ public final class LanternSkiesCore {
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
         Metals.registrar(bus);
         Heater.registrar(bus);
+        Drops.registrar(bus);
         // Optional "Lantern Skies: Create Style" resource packs (AE2, Tinkers, Oritech): plain files in resourcepacks/, switched on once
         if (net.neoforged.fml.loading.FMLEnvironment.dist == net.neoforged.api.distmarker.Dist.CLIENT) {
             StylePacks.register(bus);

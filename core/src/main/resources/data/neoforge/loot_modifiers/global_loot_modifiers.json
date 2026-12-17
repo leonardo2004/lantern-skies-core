@@ -21,6 +21,7 @@
   "modernfoundry:lustrous/tin",
   "modernfoundry:lustrous/tungsten",
   "modernfoundry:lustrous/uranium",
-  "modernfoundry:lustrous/zinc"
+  "modernfoundry:lustrous/zinc",
+  "caminhos:mob_nuggets"
  ]
 }

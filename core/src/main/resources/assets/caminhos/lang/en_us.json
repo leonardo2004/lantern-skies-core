@@ -161,5 +161,7 @@
  "item.caminhos.heating_coil": "Heating Coil",
  "item.caminhos.blazing_heating_coil": "Blazing Heating Coil",
  "caminhos.aquecedor.bobina": "%s inside: %s degrees",
- "caminhos.aquecedor.sem_bobina": "No heating coil: put one in to heat the smeltery"
+ "caminhos.aquecedor.sem_bobina": "No heating coil: put one in to heat the smeltery",
+ "item.caminhos.diamond_nugget": "Diamond Nugget",
+ "item.caminhos.emerald_nugget": "Emerald Nugget"
 }

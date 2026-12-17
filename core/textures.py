@@ -162,3 +162,10 @@ for caminho in sorted(n for n in NOMES if n.startswith("assets/modernfoundry/tin
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     json.dump({**dados, "modifiers": novo}, open(destino, "w"), indent=1)
 print(f"{feitos} overlays of our modifiers, {faltantes} missing Modern Foundry overlays drawn, {removidos} broken layers dropped")
+
+# Diamond and emerald nuggets (caminhos:diamond_nugget, caminhos:emerald_nugget; what mobs drop instead of whole gems):
+# Modern Foundry's cobalt shard recolored with each gem's colors. Written into assets/caminhos/textures/item.
+for gema, cor in (("diamond", "#4AEDD9"), ("emerald", "#17DD62")):
+    destino = os.path.join(AQUI, f"src/main/resources/assets/caminhos/textures/item/{gema}_nugget.png")
+    recolorir(png(TEX + "item/materials/cobalt_shard.png"), rampa_de_cor(cor)).save(destino)
+print("diamond and emerald nugget textures written")

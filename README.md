@@ -4,7 +4,8 @@ Companion NeoForge 1.21.1 mod of the Create: Lantern Skies (on CurseForge) modpa
 Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lantern-skies-core).
 
 What it does: a starry main menu with a ring selector, the quest book theme, extra Modern Foundry (Tinkers' Construct port)
-metals, modifiers that work like Apothic enchantments, an electric smeltery heater, tool levelling, and fixes and
+metals, modifiers that work like Apothic enchantments, an electric smeltery heater, tool levelling, mob drops as nuggets
+(with diamond and emerald nuggets), and fixes and
 integrations for Applied Energistics 2, Iron's Spells, Ars Nouveau, Thaumaturge and Oritech. Every integration turns on
 only when its mod is installed.
 

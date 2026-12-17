@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:gems/diamond"
+  }
+ ],
+ "result": {
+  "id": "caminhos:diamond_nugget",
+  "count": 9
+ }
+}

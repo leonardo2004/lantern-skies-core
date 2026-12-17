@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/diamond/caminhos_nugget",
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:nuggets/diamond"
+ },
+ "result": {
+  "amount": 11,
+  "fluid": "modernfoundry:molten_diamond"
+ },
+ "temperature": 1450,
+ "time": 26
+}

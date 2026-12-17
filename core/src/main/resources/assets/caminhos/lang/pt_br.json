@@ -161,5 +161,7 @@
  "item.caminhos.heating_coil": "Bobina de Aquecimento",
  "item.caminhos.blazing_heating_coil": "Bobina de Aquecimento Ardente",
  "caminhos.aquecedor.bobina": "%s dentro: %s graus",
- "caminhos.aquecedor.sem_bobina": "Sem bobina de aquecimento: coloque uma para aquecer a fundição"
+ "caminhos.aquecedor.sem_bobina": "Sem bobina de aquecimento: coloque uma para aquecer a fundição",
+ "item.caminhos.diamond_nugget": "Pepita de Diamante",
+ "item.caminhos.emerald_nugget": "Pepita de Esmeralda"
 }
