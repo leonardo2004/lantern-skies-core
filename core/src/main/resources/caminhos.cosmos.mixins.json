@@ -3,6 +3,13 @@
  "minVersion": "0.8",
  "package": "caminhos.mixin",
  "compatibilityLevel": "JAVA_21",
- "mixins": ["CosmosFuelMixin"],
- "injectors": {"defaultRequire": 1}
+ "mixins": [
+  "CosmosFuelMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ },
+ "client": [
+  "CosmosSkyPlasmaMixin"
+ ]
 }

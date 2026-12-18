@@ -1,0 +1,8 @@
+{
+ "required": false,
+ "minVersion": "0.8",
+ "package": "caminhos.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": ["XaeroVramQueryMixin"],
+ "injectors": {"defaultRequire": 1}
+}
