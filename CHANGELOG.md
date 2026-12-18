@@ -21,6 +21,7 @@ All notable changes to Lantern Skies Core. Newest first. Versions before 2.4.0 w
   - Overworld: zinc 3 : lead 2 (1 in 380 chunks), lithium 2 : titanium 1 (1 in 450), thorium 2 : Oritech's uranium 1 (1 in 500), cinnabar 2 : mithril 1 (1 in 600).
   - Nether bedrock floor, under magma blocks: quartz 4 : Oritech's gold 3 : cobalt 2 (1 in 60), under a boulder of blackstone with nether quartz ore, gilded blackstone and the new cobalt ore in blackstone; and ancient debris alone (1 in 1500), under a basalt boulder with a few debris. The extractor mines ancient debris four times slower.
 - New block: cobalt ore in blackstone. It has the same tags, drops and recipes as Modern Foundry's cobalt ore.
+- The extractor gives the raw ore that Almost Unified keeps for each metal. Nodes only generate in new chunks.
 
 **Ore Processing in EMI.** A page for each metal, after GregTech's: a tree from the raw ore through every step to ingots, with the yield of each step. Hover a machine for its numbers; click any slot for its real recipes. It only shows the steps the metal has.
 
@@ -29,8 +30,8 @@ All notable changes to Lantern Skies Core. Newest first. Versions before 2.4.0 w
 **Quest book shortcuts.** The apostrophe key (change it in Controls) and a book button beside the inventory open the FTB Quests book.
 
 **Starting Akashic Tome.** With Akashic Tome installed, every player gets once a tome that already holds the quest book, Materials and You and the Tattered Tome.
-- The extractor gives the raw ore that Almost Unified keeps for each metal. Nodes only generate in new chunks.
-- Server and players: update together with the modpack (1.1.0 or later).
+
+Server and players: update together with the modpack (1.1.0 or later).
 
 ## 2.6.0
 
