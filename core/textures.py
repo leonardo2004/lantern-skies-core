@@ -182,7 +182,8 @@ for i, p in enumerate(no_ferro.get_flattened_data()):
     if saturado(p):
         mascara.putpixel((i % no_ferro.width, i // no_ferro.width), p)
 for metal, cor in (("zinc", "#A9C9B4"), ("lead", "#6A7499"), ("titanium", "#C8C0DA"), ("lithium", "#E8D3D8"),
-                   ("thorium", "#5E7A4E"), ("mithril", "#8FD3EE"), ("cobalt", "#2F6FE0")):
+                   ("thorium", "#5E7A4E"), ("mithril", "#8FD3EE"), ("cobalt", "#2F6FE0"),
+                   ("cinnabar", "#C8323C"), ("quartz", "#EDE6DA"), ("ancient_debris", "#7A4E3A")):
     pintado = recolorir(mascara, rampa_de_cor(cor))
     no = no_ferro.copy()
     no.alpha_composite(pintado)

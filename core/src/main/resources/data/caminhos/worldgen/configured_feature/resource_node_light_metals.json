@@ -8,18 +8,17 @@
  "type": "oritech:resource_node",
  "config": {
   "nodeSize": 6,
-  "nodeOreChance": 0.2,
+  "nodeOreChance": 0.25,
   "boulderRadius": 3,
   "nodeOres": [
-   "caminhos:resource_node_titanium",
-   "caminhos:resource_node_titanium",
-   "caminhos:resource_node_thorium",
-   "caminhos:resource_node_mithril"
+   "caminhos:resource_node_lithium",
+   "caminhos:resource_node_lithium",
+   "caminhos:resource_node_titanium"
   ],
   "boulderOres": [
+   "tfmg:deepslate_lithium_ore",
+   "tfmg:deepslate_lithium_ore",
    "rocketnautics:deepslate_titanium_ore",
-   "createnuclear:deepslate_thorium_ore",
-   "irons_spellbooks:deepslate_mithril_ore",
    "minecraft:deepslate",
    "minecraft:deepslate",
    "minecraft:deepslate",

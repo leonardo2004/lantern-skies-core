@@ -6,7 +6,7 @@
   }
  ],
  "type": "neoforge:add_features",
- "biomes": "#minecraft:is_nether",
- "features": "caminhos:resource_node_cobalt",
+ "biomes": "#minecraft:is_overworld",
+ "features": "caminhos:resource_node_arcane",
  "step": "top_layer_modification"
 }

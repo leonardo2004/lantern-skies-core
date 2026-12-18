@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createoreexcavation"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  }
+ ],
+ "type": "createoreexcavation:drilling",
+ "drill": {
+  "tag": "createoreexcavation:drills"
+ },
+ "output": [
+  {
+   "id": "thaumaturge:raw_cinnabar"
+  },
+  {
+   "id": "irons_spellbooks:raw_mithril",
+   "chance": 0.5
+  }
+ ],
+ "priority": 0,
+ "stress": 512,
+ "ticks": 1200,
+ "veinId": "caminhos:coe/vein_cinnabar"
+}

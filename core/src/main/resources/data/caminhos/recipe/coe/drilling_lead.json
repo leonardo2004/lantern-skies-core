@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createnuclear"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createoreexcavation"
+  }
+ ],
+ "type": "createoreexcavation:drilling",
+ "drill": {
+  "tag": "createoreexcavation:drills"
+ },
+ "output": [
+  {
+   "id": "createnuclear:raw_lead"
+  },
+  {
+   "id": "create:raw_zinc",
+   "chance": 0.5
+  }
+ ],
+ "priority": 0,
+ "stress": 256,
+ "ticks": 900,
+ "veinId": "caminhos:coe/vein_lead"
+}

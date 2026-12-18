@@ -920,12 +920,15 @@ NOS = {"zinc": ("create:raw_zinc", "create:deepslate_zinc_ore", "Zinc", "Zinco")
        "lithium": ("tfmg:raw_lithium", "tfmg:deepslate_lithium_ore", "Lithium", "Lítio"),
        "thorium": ("createnuclear:raw_thorium", "createnuclear:deepslate_thorium_ore", "Thorium", "Tório"),
        "mithril": ("irons_spellbooks:raw_mithril", "irons_spellbooks:deepslate_mithril_ore", "Mithril", "Mithril"),
-       "cobalt": ("modernfoundry:raw_cobalt", "modernfoundry:cobalt_ore", "Cobalt", "Cobalto")}
+       "cobalt": ("modernfoundry:raw_cobalt", "modernfoundry:cobalt_ore", "Cobalt", "Cobalto"),
+       "cinnabar": ("thaumaturge:raw_cinnabar", "thaumaturge:deepslate_ore_cinnabar", "Cinnabar", "Cinábrio"),
+       "quartz": ("minecraft:quartz", "minecraft:nether_quartz_ore", "Quartz", "Quartzo"),
+       "ancient_debris": ("minecraft:ancient_debris", "minecraft:ancient_debris", "Ancient Debris", "Detritos Ancestrais")}
 grava("data/oritech/tags/block/resource_nodes.json", {"replace": False, "values": [f"caminhos:resource_node_{m}" for m in NOS]})
 LANG_NOS = {"en_us": {}, "pt_br": {}}
 for metal, (bruto, minerio, en, pt) in NOS.items():
     receita(f"deep_drill/{metal}", "oritech:deep_drill", ["oritech", bruto.split(":")[0]],
-            ingredients=[{"item": f"caminhos:resource_node_{metal}"}], results=[it(bruto)], time=1)
+            ingredients=[{"item": f"caminhos:resource_node_{metal}"}], results=[it(bruto)], time=4 if metal == "ancient_debris" else 1)
     grava(f"assets/caminhos/blockstates/resource_node_{metal}.json", {"variants": {"": {"model": f"caminhos:block/resource_node_{metal}"}}})
     grava(f"assets/caminhos/models/block/resource_node_{metal}.json", {"parent": "minecraft:block/cube_all",
           "textures": {"all": f"caminhos:block/resource_node_{metal}"}})
@@ -935,34 +938,49 @@ for metal, (bruto, minerio, en, pt) in NOS.items():
 for idioma, extra in LANG_NOS.items():
     arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
     atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)
-def no(nome, nos, rochas, recheio, chance_no, sobreposto, colocacao, biomas):
-    """nos: metals of ours or full block ids; rochas: ore blocks of the boulder, mixed with 3 filler blocks per ore"""
+def no(nome, nos, rochas, recheio, chance_no, sobreposto, colocacao, biomas, recheio_por=3):
+    """nos: metals of ours or full block ids, repeated by weight; rochas: ore blocks of the boulder, repeated by weight
+    and mixed with recheio_por filler blocks per ore"""
     bloco_no = lambda m: m if ":" in m else f"caminhos:resource_node_{m}"
     bloco_rocha = lambda m: m if ":" in m else NOS[m][1]
     grava(f"data/caminhos/worldgen/configured_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "type": "oritech:resource_node", "config": {
         "nodeSize": 6, "nodeOreChance": chance_no, "boulderRadius": 3, "nodeOres": [bloco_no(m) for m in nos],
-        "boulderOres": [bloco_rocha(m) for m in rochas] + [recheio] * 3 * len(rochas), "overlayBlock": sobreposto, "overlayHeight": 5}})
+        "boulderOres": [bloco_rocha(m) for m in rochas] + [recheio] * recheio_por * len(rochas), "overlayBlock": sobreposto, "overlayHeight": 5}})
     grava(f"data/caminhos/worldgen/placed_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "feature": f"caminhos:{nome}", "placement": colocacao})
     grava(f"data/caminhos/neoforge/biome_modifier/{nome}.json", {"neoforge:conditions": cond("oritech"),
           "type": "neoforge:add_features", "biomes": biomas, "features": f"caminhos:{nome}", "step": "top_layer_modification"})
 SUPERFICIE = [{"type": "minecraft:in_square"}, {"type": "minecraft:heightmap", "heightmap": "WORLD_SURFACE_WG"}]
-# overworld, as often as Oritech's "other" (1 in 380 chunks) and rare (1 in 500) groups; oil over the node, like Oritech's
-no("resource_node_metals", ["zinc"] * 3 + ["lead"] * 3 + ["lithium"] * 2, ["zinc", "lead", "lithium"], "minecraft:deepslate", 0.3,
-   "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 380}] + SUPERFICIE, "#minecraft:is_overworld")
-no("resource_node_rare_metals", ["titanium"] * 2 + ["thorium", "mithril"], ["titanium", "thorium", "mithril"], "minecraft:deepslate", 0.2,
-   "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 500}] + SUPERFICIE, "#minecraft:is_overworld")
+# Groups of ores that belong together, each node's share of a group following how rare the ore is, and the rarer the
+# group, the rarer its nodes and the fewer node blocks hold ore. Overworld (oil over the node, like Oritech's; Oritech's own
+# groups are 1 in 380 and 1 in 500 chunks): base metals zinc 3 : lead 2 (they occur together in nature), light metals
+# lithium 2 : titanium 1, nuclear fuels thorium 2 : Oritech's uranium 1, arcane cinnabar 2 : mithril 1.
+OW = lambda raridade: [{"type": "minecraft:rarity_filter", "chance": raridade}] + SUPERFICIE
+no("resource_node_base_metals", ["zinc"] * 3 + ["lead"] * 2, ["zinc"] * 3 + ["lead"] * 2, "minecraft:deepslate", 0.3,
+   "oritech:still_oil_block", OW(380), "#minecraft:is_overworld")
+no("resource_node_light_metals", ["lithium"] * 2 + ["titanium"], ["lithium"] * 2 + ["titanium"], "minecraft:deepslate", 0.25,
+   "oritech:still_oil_block", OW(450), "#minecraft:is_overworld")
+no("resource_node_nuclear", ["thorium"] * 2 + ["oritech:resource_node_uranium"],
+   ["thorium"] * 2 + ["createnuclear:deepslate_uranium_ore"], "minecraft:deepslate", 0.2,
+   "oritech:still_oil_block", OW(500), "#minecraft:is_overworld")
+no("resource_node_arcane", ["cinnabar"] * 2 + ["mithril"], ["cinnabar"] * 2 + ["mithril"], "minecraft:deepslate", 0.2,
+   "oritech:still_oil_block", OW(600), "#minecraft:is_overworld")
 # Nether: the feature walks down from its start to the first bedrock and draws the boulder at its start, so it starts on a
 # floor inside the Nether (from a point in the air between y 32 and 100, straight down to the first solid block; starts in
-# rock or over lava place nothing), not on top of the bedrock roof. The node (cobalt and Oritech's gold, 2:1) lies on the
-# bedrock floor under magma blocks; the boulder is blackstone with cobalt ore in blackstone and gilded blackstone.
-no("resource_node_cobalt", ["cobalt", "cobalt", "oritech:resource_node_gold"],
-   ["caminhos:blackstone_cobalt_ore", "caminhos:blackstone_cobalt_ore", "minecraft:gilded_blackstone"], "minecraft:blackstone", 0.3, "minecraft:magma_block",
-   [{"type": "minecraft:rarity_filter", "chance": 60}, {"type": "minecraft:in_square"},
+# rock or over lava place nothing), not on top of the bedrock roof. Nodes lie on the bedrock floor under magma blocks:
+# quartz 4 : Oritech's gold 3 : cobalt 2 under a blackstone boulder (nether quartz ore, gilded blackstone, cobalt ore in
+# blackstone), and, very rarely, ancient debris alone under a basalt boulder with a few debris in it. Only about 1 start in
+# 5 finds a floor (the rest are in rock or over the lava seas), so 1 in 12 and 1 in 300 starts are about 1 node in 60
+# and 1 in 1500 chunks.
+NETHER = lambda raridade: [{"type": "minecraft:rarity_filter", "chance": raridade}, {"type": "minecraft:in_square"},
     {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 32}, "max_inclusive": {"absolute": 100}}},
     {"type": "minecraft:environment_scan", "direction_of_search": "down", "max_steps": 32, "target_condition": {"type": "minecraft:solid"},
      "allowed_search_condition": {"type": "minecraft:matching_blocks", "blocks": "minecraft:air"}},
-    {"type": "minecraft:random_offset", "xz_spread": 0, "y_spread": 1}],
-   "#minecraft:is_nether")
+    {"type": "minecraft:random_offset", "xz_spread": 0, "y_spread": 1}]
+no("resource_node_nether", ["quartz"] * 4 + ["oritech:resource_node_gold"] * 3 + ["cobalt"] * 2,
+   ["minecraft:nether_quartz_ore"] * 4 + ["minecraft:gilded_blackstone"] * 3 + ["caminhos:blackstone_cobalt_ore"] * 2,
+   "minecraft:blackstone", 0.3, "minecraft:magma_block", NETHER(12), "#minecraft:is_nether")
+no("resource_node_ancient_debris", ["ancient_debris"], ["minecraft:ancient_debris"], "minecraft:basalt", 0.1,
+   "minecraft:magma_block", NETHER(300), "#minecraft:is_nether", recheio_por=15)
 
 # Thaumaturge's clusters as a step of their own (crucible: a raw ore and 10 essentia -> 1 cluster, which smelts into 2
 # ingots). A cluster crushes into 2.5 crushed ores on average (a raw ore: 1) and goes in the grinder as 2 raw ores, so
@@ -1045,3 +1063,31 @@ grava("assets/caminhos/models/item/blackstone_cobalt_ore.json", {"parent": "cami
 for idioma, nome in (("en_us", "Blackstone Cobalt Ore"), ("pt_br", "Minério de Cobalto em Pedra-negra")):
     arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
     atual = json.load(open(arquivo)); atual["block.caminhos.blackstone_cobalt_ore"] = nome; grava(f"assets/caminhos/lang/{idioma}.json", atual)
+
+# Create Ore Excavation veins for the metals it lacks, in the same groups as the Oritech nodes. Balance: the Deep Drill is
+# the late-game source (rare nodes, about an ore a second); the drilling machine is the mid-game one, anywhere but slow:
+# these veins are slower than its own iron (600 ticks), common groups 900 ticks and 256 stress, rare ones 1200 ticks and
+# 512 stress and spread like its diamond veins. The pack also allows only 2 drilling machines per vein. The second ore of
+# a group comes half the time. name: (vein of a group, [(output, chance)], ticks, stress, spacing, separation, biomes)
+VEIOS = {
+    "lead": ("Lead and Zinc", "Chumbo e Zinco", [("createnuclear:raw_lead", 1.0), ("create:raw_zinc", 0.5)], 900, 256, 128, 8, "minecraft:is_overworld"),
+    "lithium": ("Lithium and Titanium", "Lítio e Titânio", [("tfmg:raw_lithium", 1.0), ("rocketnautics:raw_titanium", 0.5)], 900, 256, 160, 16, "minecraft:is_overworld"),
+    "thorium": ("Thorium and Uranium", "Tório e Urânio", [("createnuclear:raw_thorium", 1.0), ("oritech:raw_uranium", 0.5)], 1200, 512, 256, 64, "minecraft:is_overworld"),
+    "cinnabar": ("Cinnabar and Mithril", "Cinábrio e Mithril", [("thaumaturge:raw_cinnabar", 1.0), ("irons_spellbooks:raw_mithril", 0.5)], 1200, 512, 256, 64, "minecraft:is_overworld"),
+    "cobalt": ("Cobalt and Quartz", "Cobalto e Quartzo", [("modernfoundry:raw_cobalt", 1.0), ("minecraft:quartz", 0.5)], 1200, 512, 256, 64, "minecraft:is_nether"),
+}
+LANG_VEIOS = {"en_us": {}, "pt_br": {}}
+for i, (veio, (en, pt, saidas, ticks, stress, espaco, separacao, biomas)) in enumerate(VEIOS.items()):
+    mods = sorted({"createoreexcavation"} | {s.split(":")[0] for s, _ in saidas} - {"minecraft"})
+    receita(f"coe/vein_{veio}", "createoreexcavation:vein", mods, amountMultiplierMin=8.0, amountMultiplierMax=24.0,
+            biomeWhitelist=biomas, finite="default", icon=it(saidas[0][0]),
+            name=json.dumps({"translate": f"vein.caminhos.{veio}"}),
+            placement={"salt": 731904417 + 104729 * i, "separation": separacao, "spacing": espaco}, priority=0)
+    receita(f"coe/drilling_{veio}", "createoreexcavation:drilling", mods, drill={"tag": "createoreexcavation:drills"},
+            output=[{"id": s} if c == 1.0 else {"id": s, "chance": c} for s, c in saidas], priority=0,
+            stress=stress, ticks=ticks, veinId=f"caminhos:coe/vein_{veio}")
+    LANG_VEIOS["en_us"][f"vein.caminhos.{veio}"] = en
+    LANG_VEIOS["pt_br"][f"vein.caminhos.{veio}"] = pt
+for idioma, extra in LANG_VEIOS.items():
+    arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
+    atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)

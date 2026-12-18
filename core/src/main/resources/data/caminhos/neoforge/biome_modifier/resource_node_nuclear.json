@@ -7,6 +7,6 @@
  ],
  "type": "neoforge:add_features",
  "biomes": "#minecraft:is_overworld",
- "features": "caminhos:resource_node_metals",
+ "features": "caminhos:resource_node_nuclear",
  "step": "top_layer_modification"
 }

@@ -1,0 +1,65 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:resource_node",
+ "config": {
+  "nodeSize": 6,
+  "nodeOreChance": 0.3,
+  "boulderRadius": 3,
+  "nodeOres": [
+   "caminhos:resource_node_quartz",
+   "caminhos:resource_node_quartz",
+   "caminhos:resource_node_quartz",
+   "caminhos:resource_node_quartz",
+   "oritech:resource_node_gold",
+   "oritech:resource_node_gold",
+   "oritech:resource_node_gold",
+   "caminhos:resource_node_cobalt",
+   "caminhos:resource_node_cobalt"
+  ],
+  "boulderOres": [
+   "minecraft:nether_quartz_ore",
+   "minecraft:nether_quartz_ore",
+   "minecraft:nether_quartz_ore",
+   "minecraft:nether_quartz_ore",
+   "minecraft:gilded_blackstone",
+   "minecraft:gilded_blackstone",
+   "minecraft:gilded_blackstone",
+   "caminhos:blackstone_cobalt_ore",
+   "caminhos:blackstone_cobalt_ore",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone"
+  ],
+  "overlayBlock": "minecraft:magma_block",
+  "overlayHeight": 5
+ }
+}

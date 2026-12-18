@@ -5,11 +5,11 @@
    "modid": "oritech"
   }
  ],
- "feature": "caminhos:resource_node_rare_metals",
+ "feature": "caminhos:resource_node_base_metals",
  "placement": [
   {
    "type": "minecraft:rarity_filter",
-   "chance": 500
+   "chance": 380
   },
   {
    "type": "minecraft:in_square"

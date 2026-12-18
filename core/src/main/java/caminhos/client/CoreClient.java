@@ -21,6 +21,7 @@ public final class CoreClient {
         container.registerConfig(ModConfig.Type.CLIENT, ClientConfig.SPEC);
         container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOW, false, ScreenEvent.Opening.class, CoreClient::swapTitleScreen);
+        QuestShortcuts.registrar(bus);
     }
 
     /** Only the plain vanilla title screen is replaced; screens that other mods substitute are left alone. */

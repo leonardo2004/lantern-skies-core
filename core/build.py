@@ -49,6 +49,10 @@ def classpath():
     if not thaumaturge:
         sys.exit("Thaumaturge jar not found in a Prism instance")
     jars.append(thaumaturge[-1])
+    emi = sorted(PRISM.glob("instances/*/minecraft/mods/emi-*neoforge.jar"))  # the Ore Processing page, optional at runtime
+    if not emi:
+        sys.exit("EMI jar not found in a Prism instance")
+    jars.append(emi[-1])
     missing = [str(j) for j in jars if not j.exists()]
     if missing:
         sys.exit("missing: " + ", ".join(missing))

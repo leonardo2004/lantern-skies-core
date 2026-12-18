@@ -7,6 +7,9 @@
   "caminhos:resource_node_lithium",
   "caminhos:resource_node_thorium",
   "caminhos:resource_node_mithril",
-  "caminhos:resource_node_cobalt"
+  "caminhos:resource_node_cobalt",
+  "caminhos:resource_node_cinnabar",
+  "caminhos:resource_node_quartz",
+  "caminhos:resource_node_ancient_debris"
  ]
 }

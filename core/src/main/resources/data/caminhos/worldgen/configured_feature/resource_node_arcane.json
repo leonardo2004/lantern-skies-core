@@ -1,0 +1,35 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:resource_node",
+ "config": {
+  "nodeSize": 6,
+  "nodeOreChance": 0.2,
+  "boulderRadius": 3,
+  "nodeOres": [
+   "caminhos:resource_node_cinnabar",
+   "caminhos:resource_node_cinnabar",
+   "caminhos:resource_node_mithril"
+  ],
+  "boulderOres": [
+   "thaumaturge:deepslate_ore_cinnabar",
+   "thaumaturge:deepslate_ore_cinnabar",
+   "irons_spellbooks:deepslate_mithril_ore",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate",
+   "minecraft:deepslate"
+  ],
+  "overlayBlock": "oritech:still_oil_block",
+  "overlayHeight": 5
+ }
+}

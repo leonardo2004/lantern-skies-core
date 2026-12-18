@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createoreexcavation"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  }
+ ],
+ "type": "createoreexcavation:drilling",
+ "drill": {
+  "tag": "createoreexcavation:drills"
+ },
+ "output": [
+  {
+   "id": "modernfoundry:raw_cobalt"
+  },
+  {
+   "id": "minecraft:quartz",
+   "chance": 0.5
+  }
+ ],
+ "priority": 0,
+ "stress": 512,
+ "ticks": 1200,
+ "veinId": "caminhos:coe/vein_cobalt"
+}

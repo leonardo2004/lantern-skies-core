@@ -5,11 +5,11 @@
    "modid": "oritech"
   }
  ],
- "feature": "caminhos:resource_node_cobalt",
+ "feature": "caminhos:resource_node_nether",
  "placement": [
   {
    "type": "minecraft:rarity_filter",
-   "chance": 60
+   "chance": 12
   },
   {
    "type": "minecraft:in_square"

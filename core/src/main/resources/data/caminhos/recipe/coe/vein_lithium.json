@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createoreexcavation"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "rocketnautics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "tfmg"
+  }
+ ],
+ "type": "createoreexcavation:vein",
+ "amountMultiplierMin": 8.0,
+ "amountMultiplierMax": 24.0,
+ "biomeWhitelist": "minecraft:is_overworld",
+ "finite": "default",
+ "icon": {
+  "id": "tfmg:raw_lithium",
+  "count": 1
+ },
+ "name": "{\"translate\": \"vein.caminhos.lithium\"}",
+ "placement": {
+  "salt": 732009146,
+  "separation": 16,
+  "spacing": 160
+ },
+ "priority": 0
+}

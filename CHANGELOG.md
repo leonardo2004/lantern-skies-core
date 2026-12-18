@@ -17,9 +17,18 @@ All notable changes to Lantern Skies Core. Newest first. Versions before 2.4.0 w
 
 **New Oritech resource nodes for the bedrock extractor.**
 
-- Zinc, lead and lithium in a common patch; titanium, thorium and mithril in a rare one. They generate in the overworld with Oritech's own node feature: a node patch on the bedrock and a boulder of the ores above.
-- Cobalt nodes, mixed with Oritech's gold nodes, lie on the Nether's bedrock floor under magma blocks. A boulder of blackstone, gilded blackstone and the new cobalt ore in blackstone sits on a Nether floor above them.
+- Nodes come in groups of ores that belong together, and the rarer the ore, the smaller its share of the group and the rarer the group. They generate with Oritech's own node feature: a node patch on the bedrock and a boulder of the group's ores above.
+  - Overworld: zinc 3 : lead 2 (1 in 380 chunks), lithium 2 : titanium 1 (1 in 450), thorium 2 : Oritech's uranium 1 (1 in 500), cinnabar 2 : mithril 1 (1 in 600).
+  - Nether bedrock floor, under magma blocks: quartz 4 : Oritech's gold 3 : cobalt 2 (1 in 60), under a boulder of blackstone with nether quartz ore, gilded blackstone and the new cobalt ore in blackstone; and ancient debris alone (1 in 1500), under a basalt boulder with a few debris. The extractor mines ancient debris four times slower.
 - New block: cobalt ore in blackstone. It has the same tags, drops and recipes as Modern Foundry's cobalt ore.
+
+**Ore Processing in EMI.** A page for each metal, after GregTech's: a tree from the raw ore through every step to ingots, with the yield of each step. Hover a machine for its numbers; click any slot for its real recipes. It only shows the steps the metal has.
+
+**Create Ore Excavation veins** for the metals it lacks, in the node groups: lead and zinc, lithium and titanium (900 ticks, 256 stress), thorium and uranium, cinnabar and mithril, and cobalt and quartz in the Nether (1200 ticks, 512 stress, spread like its diamond veins). The second ore of a vein comes half the time. They are slower than the mod's own iron (600 ticks), so the Deep Drill on a node stays the fast late-game source.
+
+**Quest book shortcuts.** The apostrophe key (change it in Controls) and a book button beside the inventory open the FTB Quests book.
+
+**Starting Akashic Tome.** With Akashic Tome installed, every player gets once a tome that already holds the quest book, Materials and You and the Tattered Tome.
 - The extractor gives the raw ore that Almost Unified keeps for each metal. Nodes only generate in new chunks.
 - Server and players: update together with the modpack (1.1.0 or later).
 

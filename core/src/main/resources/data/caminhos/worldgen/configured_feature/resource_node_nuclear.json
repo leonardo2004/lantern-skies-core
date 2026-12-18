@@ -8,22 +8,17 @@
  "type": "oritech:resource_node",
  "config": {
   "nodeSize": 6,
-  "nodeOreChance": 0.3,
+  "nodeOreChance": 0.2,
   "boulderRadius": 3,
   "nodeOres": [
-   "caminhos:resource_node_zinc",
-   "caminhos:resource_node_zinc",
-   "caminhos:resource_node_zinc",
-   "caminhos:resource_node_lead",
-   "caminhos:resource_node_lead",
-   "caminhos:resource_node_lead",
-   "caminhos:resource_node_lithium",
-   "caminhos:resource_node_lithium"
+   "caminhos:resource_node_thorium",
+   "caminhos:resource_node_thorium",
+   "oritech:resource_node_uranium"
   ],
   "boulderOres": [
-   "create:deepslate_zinc_ore",
-   "createnuclear:deepslate_lead_ore",
-   "tfmg:deepslate_lithium_ore",
+   "createnuclear:deepslate_thorium_ore",
+   "createnuclear:deepslate_thorium_ore",
+   "createnuclear:deepslate_uranium_ore",
    "minecraft:deepslate",
    "minecraft:deepslate",
    "minecraft:deepslate",
