@@ -1,7 +1,6 @@
 {
  "replace": false,
  "values": [
-  "caminhos:electric_heater",
-  "caminhos:scorched_electric_heater"
+  "caminhos:blackstone_cobalt_ore"
  ]
 }

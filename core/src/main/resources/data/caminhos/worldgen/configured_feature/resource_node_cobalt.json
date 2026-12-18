@@ -11,13 +11,23 @@
   "nodeOreChance": 0.3,
   "boulderRadius": 3,
   "nodeOres": [
-   "caminhos:resource_node_cobalt"
+   "caminhos:resource_node_cobalt",
+   "caminhos:resource_node_cobalt",
+   "oritech:resource_node_gold"
   ],
   "boulderOres": [
-   "modernfoundry:cobalt_ore",
-   "minecraft:netherrack",
-   "minecraft:netherrack",
-   "minecraft:netherrack"
+   "caminhos:blackstone_cobalt_ore",
+   "caminhos:blackstone_cobalt_ore",
+   "minecraft:gilded_blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone",
+   "minecraft:blackstone"
   ],
   "overlayBlock": "minecraft:magma_block",
   "overlayHeight": 5

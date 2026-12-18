@@ -170,5 +170,6 @@
  "block.caminhos.resource_node_lithium": "Lithium Resource Node",
  "block.caminhos.resource_node_thorium": "Thorium Resource Node",
  "block.caminhos.resource_node_mithril": "Mithril Resource Node",
- "block.caminhos.resource_node_cobalt": "Cobalt Resource Node"
+ "block.caminhos.resource_node_cobalt": "Cobalt Resource Node",
+ "block.caminhos.blackstone_cobalt_ore": "Blackstone Cobalt Ore"
 }

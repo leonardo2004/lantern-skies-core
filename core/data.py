@@ -936,9 +936,12 @@ for idioma, extra in LANG_NOS.items():
     arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
     atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)
 def no(nome, nos, rochas, recheio, chance_no, sobreposto, colocacao, biomas):
+    """nos: metals of ours or full block ids; rochas: ore blocks of the boulder, mixed with 3 filler blocks per ore"""
+    bloco_no = lambda m: m if ":" in m else f"caminhos:resource_node_{m}"
+    bloco_rocha = lambda m: m if ":" in m else NOS[m][1]
     grava(f"data/caminhos/worldgen/configured_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "type": "oritech:resource_node", "config": {
-        "nodeSize": 6, "nodeOreChance": chance_no, "boulderRadius": 3, "nodeOres": [f"caminhos:resource_node_{m}" for m in nos],
-        "boulderOres": [NOS[m][1] for m in rochas] + [recheio] * 3 * len(rochas), "overlayBlock": sobreposto, "overlayHeight": 5}})
+        "nodeSize": 6, "nodeOreChance": chance_no, "boulderRadius": 3, "nodeOres": [bloco_no(m) for m in nos],
+        "boulderOres": [bloco_rocha(m) for m in rochas] + [recheio] * 3 * len(rochas), "overlayBlock": sobreposto, "overlayHeight": 5}})
     grava(f"data/caminhos/worldgen/placed_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "feature": f"caminhos:{nome}", "placement": colocacao})
     grava(f"data/caminhos/neoforge/biome_modifier/{nome}.json", {"neoforge:conditions": cond("oritech"),
           "type": "neoforge:add_features", "biomes": biomas, "features": f"caminhos:{nome}", "step": "top_layer_modification"})
@@ -948,11 +951,17 @@ no("resource_node_metals", ["zinc"] * 3 + ["lead"] * 3 + ["lithium"] * 2, ["zinc
    "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 380}] + SUPERFICIE, "#minecraft:is_overworld")
 no("resource_node_rare_metals", ["titanium"] * 2 + ["thorium", "mithril"], ["titanium", "thorium", "mithril"], "minecraft:deepslate", 0.2,
    "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 500}] + SUPERFICIE, "#minecraft:is_overworld")
-# Nether: the feature walks down from its start to the first bedrock, so it starts inside the Nether (y 40 to 100), not on
-# top of the bedrock roof; the node lies on the bedrock floor under magma blocks. The Nether is smaller to explore: 1 in 200.
-no("resource_node_cobalt", ["cobalt"], ["cobalt"], "minecraft:netherrack", 0.3, "minecraft:magma_block",
-   [{"type": "minecraft:rarity_filter", "chance": 200}, {"type": "minecraft:in_square"},
-    {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 40}, "max_inclusive": {"absolute": 100}}}],
+# Nether: the feature walks down from its start to the first bedrock and draws the boulder at its start, so it starts on a
+# floor inside the Nether (from a point in the air between y 32 and 100, straight down to the first solid block; starts in
+# rock or over lava place nothing), not on top of the bedrock roof. The node (cobalt and Oritech's gold, 2:1) lies on the
+# bedrock floor under magma blocks; the boulder is blackstone with cobalt ore in blackstone and gilded blackstone.
+no("resource_node_cobalt", ["cobalt", "cobalt", "oritech:resource_node_gold"],
+   ["caminhos:blackstone_cobalt_ore", "caminhos:blackstone_cobalt_ore", "minecraft:gilded_blackstone"], "minecraft:blackstone", 0.3, "minecraft:magma_block",
+   [{"type": "minecraft:rarity_filter", "chance": 60}, {"type": "minecraft:in_square"},
+    {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 32}, "max_inclusive": {"absolute": 100}}},
+    {"type": "minecraft:environment_scan", "direction_of_search": "down", "max_steps": 32, "target_condition": {"type": "minecraft:solid"},
+     "allowed_search_condition": {"type": "minecraft:matching_blocks", "blocks": "minecraft:air"}},
+    {"type": "minecraft:random_offset", "xz_spread": 0, "y_spread": 1}],
    "#minecraft:is_nether")
 
 # Thaumaturge's clusters as a step of their own (crucible: a raw ore and 10 essentia -> 1 cluster, which smelts into 2
@@ -1007,3 +1016,32 @@ for metal, (_, _, lingote) in CLUSTERS.items():
     for forno, tipo, tempo in (("smelting", "minecraft:smelting", 200), ("blasting", "minecraft:blasting", 100)):
         grava(f"data/caminhos/recipe/clump/{metal}_{forno}.json", {"neoforge:conditions": cond("oritech", lingote.split(":")[0]) + [{"type": "hilt:tag_filled", "tag": tag}],
               "type": tipo, "category": "misc", "cookingtime": tempo, "experience": 0.7, "ingredient": {"tag": tag}, "result": it(lingote)})
+
+# Cobalt ore in blackstone (caminhos.Nodes): the same tags and drops as Modern Foundry's cobalt ore, so every recipe that
+# takes c:ores/cobalt (smeltery, JAOPCA's Oritech and Create chains, the Core's grinder, and Modern Foundry's blasting once
+# Almost Unified turns its ingredient into the tag) takes it too. Its model
+# draws Minecraft's own blackstone with Modern Foundry's cobalt specks on top (textures.py).
+MINERIO = "caminhos:blackstone_cobalt_ore"
+for tipo in ("block", "item"):
+    for tag in ("ores/cobalt", "ore_rates/singular", "ores_in_ground/blackstone"):
+        grava(f"data/c/tags/{tipo}/{tag}.json", {"replace": False, "values": [MINERIO]})
+for tag in ("mineable/pickaxe", "needs_diamond_tool"):
+    grava(f"data/minecraft/tags/block/{tag}.json", {"replace": False, "values": [MINERIO]})
+grava("data/caminhos/loot_table/blocks/blackstone_cobalt_ore.json", {"type": "minecraft:block", "random_sequence": "caminhos:blocks/blackstone_cobalt_ore",
+      "pools": [{"rolls": 1.0, "bonus_rolls": 0.0, "entries": [{"type": "minecraft:alternatives", "children": [
+          {"type": "minecraft:item", "name": MINERIO, "conditions": [{"condition": "minecraft:match_tool",
+           "predicate": {"enchantments": [{"enchantment": "minecraft:silk_touch", "levels": {"min": 1}}]}}]},
+          {"type": "minecraft:item", "name": "modernfoundry:raw_cobalt", "functions": [
+              {"function": "minecraft:apply_bonus", "enchantment": "minecraft:fortune", "formula": "minecraft:ore_drops"},
+              {"function": "minecraft:explosion_decay"}]}]}]}]})
+grava("assets/caminhos/blockstates/blackstone_cobalt_ore.json", {"variants": {"": {"model": "caminhos:block/blackstone_cobalt_ore"}}})
+face = lambda tex: {d: {"texture": tex, "cullface": d} for d in ("down", "up", "north", "south", "west", "east")}
+grava("assets/caminhos/models/block/blackstone_cobalt_ore.json", {"parent": "minecraft:block/block", "render_type": "minecraft:cutout",
+      "textures": {"particle": "minecraft:block/blackstone", "base": "minecraft:block/blackstone", "top": "minecraft:block/blackstone_top",
+                   "overlay": "caminhos:block/blackstone_cobalt_ore_overlay"},
+      "elements": [{"from": [0, 0, 0], "to": [16, 16, 16], "faces": {**face("#base"), "up": {"texture": "#top", "cullface": "up"}, "down": {"texture": "#top", "cullface": "down"}}},
+                   {"from": [0, 0, 0], "to": [16, 16, 16], "faces": face("#overlay")}]})
+grava("assets/caminhos/models/item/blackstone_cobalt_ore.json", {"parent": "caminhos:block/blackstone_cobalt_ore"})
+for idioma, nome in (("en_us", "Blackstone Cobalt Ore"), ("pt_br", "Minério de Cobalto em Pedra-negra")):
+    arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
+    atual = json.load(open(arquivo)); atual["block.caminhos.blackstone_cobalt_ore"] = nome; grava(f"assets/caminhos/lang/{idioma}.json", atual)

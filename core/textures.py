@@ -190,3 +190,12 @@ for metal, cor in (("zinc", "#A9C9B4"), ("lead", "#6A7499"), ("titanium", "#C8C0
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     no.save(destino)
 print("resource node textures written")
+
+# Cobalt ore in blackstone: only Modern Foundry's cobalt specks (its blue pixels); the model draws them over Minecraft's blackstone
+cobalto = png(TEX + "block/cobalt_ore.png")
+pintas = Image.new("RGBA", cobalto.size)
+for i, p in enumerate(cobalto.get_flattened_data()):
+    if p[2] > p[0] + 10:
+        pintas.putpixel((i % cobalto.width, i // cobalto.width), p)
+pintas.save(os.path.join(AQUI, "src/main/resources/assets/caminhos/textures/block/blackstone_cobalt_ore_overlay.png"))
+print("blackstone cobalt ore overlay written")

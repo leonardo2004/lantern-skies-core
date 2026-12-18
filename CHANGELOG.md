@@ -18,7 +18,8 @@ All notable changes to Lantern Skies Core. Newest first. Versions before 2.4.0 w
 **New Oritech resource nodes for the bedrock extractor.**
 
 - Zinc, lead and lithium in a common patch; titanium, thorium and mithril in a rare one. They generate in the overworld with Oritech's own node feature: a node patch on the bedrock and a boulder of the ores above.
-- Cobalt nodes lie on the Nether's bedrock floor, under magma blocks.
+- Cobalt nodes, mixed with Oritech's gold nodes, lie on the Nether's bedrock floor under magma blocks. A boulder of blackstone, gilded blackstone and the new cobalt ore in blackstone sits on a Nether floor above them.
+- New block: cobalt ore in blackstone. It has the same tags, drops and recipes as Modern Foundry's cobalt ore.
 - The extractor gives the raw ore that Almost Unified keeps for each metal. Nodes only generate in new chunks.
 - Server and players: update together with the modpack (1.1.0 or later).
 

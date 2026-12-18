@@ -170,5 +170,6 @@
  "block.caminhos.resource_node_lithium": "Nó de Recurso de Lítio",
  "block.caminhos.resource_node_thorium": "Nó de Recurso de Tório",
  "block.caminhos.resource_node_mithril": "Nó de Recurso de Mithril",
- "block.caminhos.resource_node_cobalt": "Nó de Recurso de Cobalto"
+ "block.caminhos.resource_node_cobalt": "Nó de Recurso de Cobalto",
+ "block.caminhos.blackstone_cobalt_ore": "Minério de Cobalto em Pedra-negra"
 }
