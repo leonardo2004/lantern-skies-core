@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/lead/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/lead"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/lead"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_lead"
+ },
+ "temperature": 330,
+ "time": 64,
+ "rate": "metal"
+}

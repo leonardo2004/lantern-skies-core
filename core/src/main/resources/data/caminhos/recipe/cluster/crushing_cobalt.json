@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/cobalt"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/cobalt"
+  }
+ ],
+ "processing_time": 400,
+ "results": [
+  {
+   "id": "jaopca:create_crushed.cobalt",
+   "count": 2
+  },
+  {
+   "id": "jaopca:create_crushed.cobalt",
+   "chance": 0.5
+  }
+ ]
+}

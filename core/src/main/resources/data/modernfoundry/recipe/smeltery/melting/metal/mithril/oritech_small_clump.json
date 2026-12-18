@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/oritech_small_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:small_clumps/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:small_clumps/mithril"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 18,
+ "rate": "metal"
+}

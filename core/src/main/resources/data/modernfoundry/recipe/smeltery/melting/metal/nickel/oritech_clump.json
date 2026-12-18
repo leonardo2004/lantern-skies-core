@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/nickel/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/nickel"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/nickel"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_nickel"
+ },
+ "temperature": 950,
+ "time": 97,
+ "rate": "metal"
+}

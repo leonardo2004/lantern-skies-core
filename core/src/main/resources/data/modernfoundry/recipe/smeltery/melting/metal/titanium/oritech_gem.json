@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/titanium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 54
+}

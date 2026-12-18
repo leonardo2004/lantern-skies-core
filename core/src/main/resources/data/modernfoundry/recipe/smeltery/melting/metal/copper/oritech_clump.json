@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/copper/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/copper"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/copper"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_copper"
+ },
+ "temperature": 500,
+ "time": 75,
+ "rate": "metal"
+}

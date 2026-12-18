@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:resource_node",
+ "config": {
+  "nodeSize": 6,
+  "nodeOreChance": 0.3,
+  "boulderRadius": 3,
+  "nodeOres": [
+   "caminhos:resource_node_cobalt"
+  ],
+  "boulderOres": [
+   "modernfoundry:cobalt_ore",
+   "minecraft:netherrack",
+   "minecraft:netherrack",
+   "minecraft:netherrack"
+  ],
+  "overlayBlock": "minecraft:magma_block",
+  "overlayHeight": 5
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/mithril"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 108
+}

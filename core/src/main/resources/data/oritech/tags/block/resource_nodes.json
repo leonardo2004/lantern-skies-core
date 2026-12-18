@@ -1,0 +1,12 @@
+{
+ "replace": false,
+ "values": [
+  "caminhos:resource_node_zinc",
+  "caminhos:resource_node_lead",
+  "caminhos:resource_node_titanium",
+  "caminhos:resource_node_lithium",
+  "caminhos:resource_node_thorium",
+  "caminhos:resource_node_mithril",
+  "caminhos:resource_node_cobalt"
+ ]
+}

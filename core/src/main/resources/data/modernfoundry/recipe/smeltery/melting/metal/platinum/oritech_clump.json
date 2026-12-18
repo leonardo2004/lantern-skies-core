@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/platinum/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/platinum"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/platinum"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_platinum"
+ },
+ "temperature": 970,
+ "time": 97,
+ "rate": "metal"
+}

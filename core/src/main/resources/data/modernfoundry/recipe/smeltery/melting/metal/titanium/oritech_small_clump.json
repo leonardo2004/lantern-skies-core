@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/oritech_small_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:small_clumps/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:small_clumps/titanium"
+ },
+ "result": {
+  "amount": 10,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 18,
+ "rate": "metal"
+}

@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/mithril"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/mithril"
+  }
+ ],
+ "processing_time": 400,
+ "results": [
+  {
+   "id": "jaopca:create_crushed.mithril",
+   "count": 2
+  },
+  {
+   "id": "jaopca:create_crushed.mithril",
+   "chance": 0.5
+  }
+ ]
+}

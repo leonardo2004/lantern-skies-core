@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/copper/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/copper"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/copper"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_copper"
+ },
+ "temperature": 500,
+ "time": 50
+}

@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/zinc"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/zinc"
+  }
+ ],
+ "results": [
+  {
+   "id": "jaopca:oritech_clumps.zinc",
+   "count": 2
+  },
+  {
+   "id": "jaopca:oritech_small_clumps.zinc",
+   "count": 6
+  }
+ ],
+ "time": 60
+}

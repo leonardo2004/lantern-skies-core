@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "type": "oritech:deep_drill",
+ "ingredients": [
+  {
+   "item": "caminhos:resource_node_mithril"
+  }
+ ],
+ "results": [
+  {
+   "id": "irons_spellbooks:raw_mithril",
+   "count": 1
+  }
+ ],
+ "time": 1
+}

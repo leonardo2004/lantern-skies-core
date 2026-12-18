@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecraft"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/gold"
+  }
+ ],
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.7,
+ "ingredient": {
+  "tag": "oritech:clumps/gold"
+ },
+ "result": {
+  "id": "minecraft:gold_ingot",
+  "count": 1
+ }
+}

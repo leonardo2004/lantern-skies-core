@@ -163,5 +163,12 @@
  "caminhos.aquecedor.bobina": "%s dentro: %s graus",
  "caminhos.aquecedor.sem_bobina": "Sem bobina de aquecimento: coloque uma para aquecer a fundição",
  "item.caminhos.diamond_nugget": "Pepita de Diamante",
- "item.caminhos.emerald_nugget": "Pepita de Esmeralda"
+ "item.caminhos.emerald_nugget": "Pepita de Esmeralda",
+ "block.caminhos.resource_node_zinc": "Nó de Recurso de Zinco",
+ "block.caminhos.resource_node_lead": "Nó de Recurso de Chumbo",
+ "block.caminhos.resource_node_titanium": "Nó de Recurso de Titânio",
+ "block.caminhos.resource_node_lithium": "Nó de Recurso de Lítio",
+ "block.caminhos.resource_node_thorium": "Nó de Recurso de Tório",
+ "block.caminhos.resource_node_mithril": "Nó de Recurso de Mithril",
+ "block.caminhos.resource_node_cobalt": "Nó de Recurso de Cobalto"
 }

@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "": {
+   "model": "caminhos:block/resource_node_lead"
+  }
+ }
+}

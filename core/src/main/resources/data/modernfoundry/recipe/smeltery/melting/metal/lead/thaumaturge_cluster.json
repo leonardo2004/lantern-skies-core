@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lead/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/lead"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/lead"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_lead"
+ },
+ "temperature": 330,
+ "time": 86
+}

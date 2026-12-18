@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/thorium"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/thorium"
+  }
+ ],
+ "processing_time": 400,
+ "results": [
+  {
+   "id": "createnuclear:thorium_dust",
+   "count": 2
+  },
+  {
+   "id": "createnuclear:thorium_dust",
+   "chance": 0.5
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "oritech:deep_drill",
+ "ingredients": [
+  {
+   "item": "caminhos:resource_node_zinc"
+  }
+ ],
+ "results": [
+  {
+   "id": "create:raw_zinc",
+   "count": 1
+  }
+ ],
+ "time": 1
+}

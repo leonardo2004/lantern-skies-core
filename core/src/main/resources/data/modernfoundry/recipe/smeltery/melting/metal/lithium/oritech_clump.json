@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/lithium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 81,
+ "rate": "metal"
+}

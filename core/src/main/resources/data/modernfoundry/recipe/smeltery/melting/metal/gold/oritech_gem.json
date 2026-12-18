@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/gold/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/gold"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/gold"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_gold"
+ },
+ "temperature": 700,
+ "time": 57
+}

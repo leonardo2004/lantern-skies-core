@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/thorium"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/thorium"
+  }
+ ],
+ "results": [
+  {
+   "id": "jaopca:oritech_clumps.thorium",
+   "count": 2
+  },
+  {
+   "id": "jaopca:oritech_small_clumps.thorium",
+   "count": 6
+  }
+ ],
+ "time": 60
+}

@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/lithium"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 54
+}

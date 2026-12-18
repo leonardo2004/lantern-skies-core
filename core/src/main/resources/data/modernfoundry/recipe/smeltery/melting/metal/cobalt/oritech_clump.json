@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/cobalt/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/cobalt"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/cobalt"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_cobalt"
+ },
+ "temperature": 950,
+ "time": 97,
+ "rate": "metal"
+}

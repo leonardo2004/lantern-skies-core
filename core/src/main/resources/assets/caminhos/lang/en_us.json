@@ -163,5 +163,12 @@
  "caminhos.aquecedor.bobina": "%s inside: %s degrees",
  "caminhos.aquecedor.sem_bobina": "No heating coil: put one in to heat the smeltery",
  "item.caminhos.diamond_nugget": "Diamond Nugget",
- "item.caminhos.emerald_nugget": "Emerald Nugget"
+ "item.caminhos.emerald_nugget": "Emerald Nugget",
+ "block.caminhos.resource_node_zinc": "Zinc Resource Node",
+ "block.caminhos.resource_node_lead": "Lead Resource Node",
+ "block.caminhos.resource_node_titanium": "Titanium Resource Node",
+ "block.caminhos.resource_node_lithium": "Lithium Resource Node",
+ "block.caminhos.resource_node_thorium": "Thorium Resource Node",
+ "block.caminhos.resource_node_mithril": "Mithril Resource Node",
+ "block.caminhos.resource_node_cobalt": "Cobalt Resource Node"
 }

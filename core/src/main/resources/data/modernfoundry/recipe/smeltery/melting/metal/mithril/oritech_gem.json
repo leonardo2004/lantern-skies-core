@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/mithril"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 54
+}

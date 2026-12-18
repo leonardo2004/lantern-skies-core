@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/lithium"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/lithium"
+  }
+ ],
+ "processing_time": 400,
+ "results": [
+  {
+   "id": "tfmg:crushed_raw_lithium",
+   "count": 2
+  },
+  {
+   "id": "tfmg:crushed_raw_lithium",
+   "chance": 0.5
+  }
+ ]
+}

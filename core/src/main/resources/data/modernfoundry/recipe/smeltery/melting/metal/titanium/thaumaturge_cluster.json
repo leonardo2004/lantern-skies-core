@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/titanium/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/titanium"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/titanium"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_titanium"
+ },
+ "temperature": 1000,
+ "time": 108
+}

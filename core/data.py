@@ -8,8 +8,9 @@ def grava(rel, dado):
     json.dump(dado, open(p, "w"), indent=1, ensure_ascii=False)
 grava("pack.mcmeta", {"pack": {"pack_format": 34, "description": "Lantern Skies Core"}})
 def cond(*mods): return [{"type": "neoforge:mod_loaded", "modid": m} for m in mods]
-def receita(nome, tipo, mods, **campos):
-    grava(f"data/caminhos/recipe/{nome}.json", {"neoforge:conditions": cond(*mods), "type": tipo, **campos})
+def sem(*mods): return [{"type": "neoforge:not", "value": c} for c in cond(*mods)]
+def receita(nome, tipo, mods, ausentes=(), **campos):  # ausentes: mods whose presence turns the recipe off
+    grava(f"data/caminhos/recipe/{nome}.json", {"neoforge:conditions": cond(*mods) + sem(*ausentes), "type": tipo, **campos})
 
 # Liquid light: lunar block + colour item + glowstone dust + water in a heated Create mixer
 LUZ = {  # colour: (common Cosmonautics lunar block, colour item)
@@ -82,11 +83,12 @@ grava("data/thaumaturge/data_maps/item/base_aspects.json",
       {"values": {i: {"neoforge:conditions": cond(i.split(":")[0]), "neoforge:value": v} for i, v in ASPECTOS.items()}})
 
 # Gaps: world ores some machines did not accept
+# (JAOPCA, when loaded, gives these ores its own crushed ore and Oritech chain, so ours turn off)
 def triturar(nome, minerio, bruto, mod):
-    receita(f"triturar/{nome}", "create:crushing", ["create", mod], ingredients=[{"tag": minerio}], processing_time=400,
+    receita(f"triturar/{nome}", "create:crushing", ["create", mod], ("jaopca",), ingredients=[{"tag": minerio}], processing_time=400,
             results=[{"id": bruto}, {"id": bruto, "chance": 0.75}, {"id": "create:experience_nugget", "chance": 0.75}])
 def pulverizar(nome, minerio, bruto, mod):
-    receita(f"pulverizar/{nome}", "oritech:pulverizer", ["oritech", mod], ingredients=[{"tag": minerio}],
+    receita(f"pulverizar/{nome}", "oritech:pulverizer", ["oritech", mod], ("jaopca",), ingredients=[{"tag": minerio}],
             results=[{"id": bruto, "count": 2}], time=100)
 triturar("mithril", "c:ores/mithril", "irons_spellbooks:raw_mithril", "irons_spellbooks")
 triturar("cobalto", "c:ores/cobalt", "modernfoundry:raw_cobalt", "modernfoundry")
@@ -630,29 +632,31 @@ for idioma, extra in (("en_us", {**LANG_MOD_EN, "block.caminhos.electric_heater"
     atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)
 
 # Oritech: ores and raw ores of other mods that its pulverizer and grinder did not take. Same yields as Oritech's own
-# (ore -> 2 raw; raw -> 1 crushed + 3 nuggets = 1.33 ingots); the grinder adds a byproduct on top.
+# (ore -> 2 raw; raw -> 1 crushed + 3 nuggets = 1.33 ingots); the grinder adds a byproduct on top. The metals JAOPCA
+# knows get its full Oritech chain (clump -> gem -> dust) instead, so those recipes turn off when it is loaded.
 def it(i, n=1): return {"id": i, "count": n}
-def oritech(nome, entrada, mods, pulv, extra):
+def oritech(nome, entrada, mods, pulv, extra, ausentes=()):
     for maquina, tempo, saidas in (("pulverizer", 100, pulv), ("grinder", 40, pulv + extra)):
         if saidas:
-            receita(f"oritech_{maquina}/{nome}", f"oritech:{maquina}", ["oritech", *mods], ingredients=[entrada], results=saidas, time=tempo)
+            receita(f"oritech_{maquina}/{nome}", f"oritech:{maquina}", ["oritech", *mods], ausentes, ingredients=[entrada], results=saidas, time=tempo)
+J = ("jaopca",)
 T = lambda t: {"tag": t}
 oritech("titanio_bruto", T("c:raw_materials/titanium"), ["rocketnautics"],
-        [it("rocketnautics:crushed_raw_titanium"), it("rocketnautics:titanium_nugget", 3)], [it("minecraft:iron_nugget", 2)])
+        [it("rocketnautics:crushed_raw_titanium"), it("rocketnautics:titanium_nugget", 3)], [it("minecraft:iron_nugget", 2)], J)
 receita("oritech_grinder/titanio", "oritech:grinder", ["oritech", "rocketnautics"], ingredients=[T("c:ores/titanium")],
-        results=[it("rocketnautics:raw_titanium", 2), it("minecraft:raw_iron")], time=40)
+        results=[it("rocketnautics:raw_titanium", 2), it("minecraft:raw_iron")], time=40, ausentes=J)
 receita("oritech_grinder/cobalto", "oritech:grinder", ["oritech", "modernfoundry"], ingredients=[T("c:ores/cobalt")],
-        results=[it("modernfoundry:raw_cobalt", 2), it("minecraft:gold_nugget", 3)], time=40)
-oritech("litio", T("c:ores/lithium"), ["tfmg"], [it("tfmg:raw_lithium", 2)], [it("tfmg:crushed_raw_lithium")])
+        results=[it("modernfoundry:raw_cobalt", 2), it("minecraft:gold_nugget", 3)], time=40, ausentes=J)
+oritech("litio", T("c:ores/lithium"), ["tfmg"], [it("tfmg:raw_lithium", 2)], [it("tfmg:crushed_raw_lithium")], J)
 oritech("litio_bruto", T("c:raw_materials/lithium"), ["tfmg"],
-        [it("tfmg:crushed_raw_lithium"), it("tfmg:lithium_nugget", 3)], [it("tfmg:nitrate_dust")])
-oritech("torio", T("c:ores/thorium"), ["createnuclear"], [it("createnuclear:raw_thorium", 2)], [it("createnuclear:raw_uranium")])
+        [it("tfmg:crushed_raw_lithium"), it("tfmg:lithium_nugget", 3)], [it("tfmg:nitrate_dust")], J)
+oritech("torio", T("c:ores/thorium"), ["createnuclear"], [it("createnuclear:raw_thorium", 2)], [it("createnuclear:raw_uranium")], J)
 oritech("torio_bruto", T("c:raw_materials/thorium"), ["createnuclear"],
-        [it("createnuclear:thorium_dust"), it("createnuclear:thorium_nugget", 3)], [it("createnuclear:lead_nugget", 2)])
+        [it("createnuclear:thorium_dust"), it("createnuclear:thorium_nugget", 3)], [it("createnuclear:lead_nugget", 2)], J)
 oritech("nitrato", T("c:ores/nitrate"), ["createnuclear"], [it("createnuclear:nitrate", 3)], [it("createnuclear:nitrate"), it("createnuclear:lead_nugget", 2)])
 oritech("cinabrio_bruto", T("c:raw_materials/cinnabar"), ["thaumaturge"],
         [it("thaumaturge:quicksilver"), it("thaumaturge:nugget_quicksilver", 3)], [it("minecraft:redstone")])
-oritech("zinco_bruto", T("c:raw_materials/zinc"), ["create"], [it("create:crushed_raw_zinc"), it("create:zinc_nugget", 3)], [])
+oritech("zinco_bruto", T("c:raw_materials/zinc"), ["create"], [it("create:crushed_raw_zinc"), it("create:zinc_nugget", 3)], [], J)
 for minerio, n in (("cerulean_crystal_ore", 3), ("deep_cerulean_crystal_ore", 4), ("velo_crystal_ore", 3)):
     oritech(f"cristal_{minerio}", {"item": f"planetary_expansion:{minerio}"}, ["planetary_expansion"],
             [it("planetary_expansion:cerulean_crystal", n + 1)], [it("planetary_expansion:cerulean_crystal")])
@@ -854,3 +858,152 @@ for gema, temperatura, tempo, en, pt in (("diamond", 1450, 26, "Diamond Nugget",
     for idioma, nome in (("en_us", en), ("pt_br", pt)):
         arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
         atual = json.load(open(arquivo)); atual[f"item.caminhos.{gema}_nugget"] = nome; grava(f"assets/caminhos/lang/{idioma}.json", atual)
+
+# ---------------- Ore processing across mods (1.1.0). JAOPCA gives every metal of the pack Oritech's full chain (grinder:
+# raw ore -> 1 clump + 3 small clumps; centrifuge: clump -> 1 gem dry, 2 with water, 3 with sulfuric acid; atomic forge:
+# gem -> 2 dusts) and Create's crushed ores. Nothing is a dead end: every step smelts or melts, and each machine added
+# multiplies what the player already gets. Per raw ore: furnace 1; grinder 1.33; Thaumaturge cluster 2; centrifuge with
+# acid 4; atomic forge 8; Create's crushing wheels before the grinder x1.25 (crushed ore -> 1 clump + 6 small clumps);
+# refinery (sheol fire) 2 clumps -> 12; a cluster crushes into 2.5 crushed ores -> 2.5 x 1.67 x 3 x 2 = 25 at the top.
+# Oritech already counts Create's crushed ores as clumps in the centrifuge.
+# JAOPCA's refinery gives 3 clumps per raw ore where Oritech's own gives 2: the pack's config/jaopca/main.toml turns it off
+# and here it comes back with Oritech's numbers.
+GRINDER = {"iron": [("oritech:iron_clump", 1), ("oritech:small_iron_clump", 3), ("oritech:small_nickel_clump", 3)],
+           "copper": [("oritech:copper_clump", 1), ("oritech:small_copper_clump", 3), ("oritech:small_gold_clump", 3)],
+           "gold": [("oritech:gold_clump", 1), ("oritech:small_gold_clump", 3), ("oritech:small_copper_clump", 3)],
+           "nickel": [("oritech:nickel_clump", 1), ("oritech:small_nickel_clump", 3), ("oritech:small_platinum_clump", 2)],
+           "platinum": [("oritech:platinum_clump", 1), ("oritech:small_platinum_clump", 3), ("oritech:fluxite", 1)]}
+JAOPCA_GRINDER = {"zinc": [], "lead": [], "lithium": [], "mithril": [], "thorium": [],
+                  "titanium": [("oritech:small_iron_clump", 3)], "cobalt": [("oritech:small_gold_clump", 3)]}
+for metal, extra in JAOPCA_GRINDER.items():
+    GRINDER[metal] = [(f"jaopca:oritech_clumps.{metal}", 1), (f"jaopca:oritech_small_clumps.{metal}", 3)] + extra
+for metal, saidas in GRINDER.items():
+    mods = ["oritech", "create"] + (["jaopca"] if metal in JAOPCA_GRINDER else [])
+    if metal != "thorium":  # thorium has no crushed ore (Create Nuclear crushes it into dust)
+        triturado = [(i, 6 if k == 1 else n) for k, (i, n) in enumerate(saidas)]  # 1 clump + 6 small: Create first is worth +25%
+        receita(f"oritech_grinder/crushed_{metal}", "oritech:grinder", mods,
+                ingredients=[{"tag": f"create:crushed_raw_materials/{metal}"}], results=[it(i, n) for i, n in triturado], time=40)
+    if metal in JAOPCA_GRINDER:
+        receita(f"oritech_refinery/raw_{metal}", "oritech:refinery", ["oritech", "jaopca"],
+                fluidInput={"amount": 250, "fluid": "oritech:still_sheol_fire"}, fluidOutputs=[{"amount": 100, "fluid": "minecraft:lava"}],
+                ingredients=[{"tag": f"c:raw_materials/{metal}"}], results=[it(saidas[0][0], 2)], time=80)
+# Cosmonautics and TFMG have crushed titanium and lithium but leave them out of Create's tag, so JAOPCA made copies of
+# its own (turned off in the pack's config/jaopca/modules/create.toml): the tag makes theirs the crushed ore of the metal.
+for metal, item in (("titanium", "rocketnautics:crushed_raw_titanium"), ("lithium", "tfmg:crushed_raw_lithium")):
+    grava(f"data/create/tags/item/crushed_raw_materials/{metal}.json", {"replace": False, "values": [{"id": item, "required": False}]})
+# Modern Foundry melts each step of the chain at what it holds before the machines multiply it: a clump or crushed ore
+# like a raw ore (ore rate), a gem or a dust like an ingot. (temperature, ingot melting time) of each metal.
+FUSAO = {"iron": (800, 60), "copper": (500, 50), "gold": (700, 57), "nickel": (950, 65), "platinum": (970, 65), "zinc": (420, 47),
+         "lead": (330, 43), "cobalt": (950, 65), "titanium": (1000, 54), "lithium": (400, 54), "mithril": (950, 54)}
+for metal, (temp, tempo) in FUSAO.items():
+    partes = [("oritech_clump", "modernfoundry:ore_melting", f"oritech:clumps/{metal}", 90, tempo * 3 // 2),
+              ("oritech_small_clump", "modernfoundry:ore_melting", f"oritech:small_clumps/{metal}", 10, tempo // 3),
+              ("oritech_gem", "modernfoundry:melting", f"oritech:gems/{metal}", 90, tempo)]
+    if metal in ("titanium", "lithium", "mithril"):  # Modern Foundry melts the dusts of its own metals already
+        partes.append(("dust", "modernfoundry:melting", f"c:dusts/{metal}", 90, tempo * 3 // 4))
+    if metal in ("cobalt", "mithril"):  # crushed ores JAOPCA adds (Modern Foundry only knows Create's own by item)
+        partes.append(("crushed_jaopca", "modernfoundry:ore_melting", f"create:crushed_raw_materials/{metal}", 90, tempo * 3 // 2))
+    for parte, tipo, tag, qtd, t in partes:
+        r = {"type": tipo, "id": f"modernfoundry:smeltery/melting/metal/{metal}/{parte}",
+             "neoforge:conditions": [{"type": "hilt:tag_filled", "tag": tag}],  # (hilt:tag_filled only reads item tags)
+             "ingredient": {"tag": tag}, "result": {"amount": qtd, "tag": f"c:molten_{metal}"}, "temperature": temp, "time": t}
+        if tipo == "modernfoundry:ore_melting":
+            r["rate"] = "metal"
+        grava(f"data/modernfoundry/recipe/smeltery/melting/metal/{metal}/{parte}.json", r)
+
+# Resource nodes for the metals Oritech has none of (blocks: caminhos.Nodes), placed by Oritech's own resource_node feature
+# like its nodes: a node patch on the bedrock with a boulder of the ores above it. The Deep Drill mines the raw ore
+# Almost Unified keeps for each metal.
+NOS = {"zinc": ("create:raw_zinc", "create:deepslate_zinc_ore", "Zinc", "Zinco"),
+       "lead": ("createnuclear:raw_lead", "createnuclear:deepslate_lead_ore", "Lead", "Chumbo"),
+       "titanium": ("rocketnautics:raw_titanium", "rocketnautics:deepslate_titanium_ore", "Titanium", "Titânio"),
+       "lithium": ("tfmg:raw_lithium", "tfmg:deepslate_lithium_ore", "Lithium", "Lítio"),
+       "thorium": ("createnuclear:raw_thorium", "createnuclear:deepslate_thorium_ore", "Thorium", "Tório"),
+       "mithril": ("irons_spellbooks:raw_mithril", "irons_spellbooks:deepslate_mithril_ore", "Mithril", "Mithril"),
+       "cobalt": ("modernfoundry:raw_cobalt", "modernfoundry:cobalt_ore", "Cobalt", "Cobalto")}
+grava("data/oritech/tags/block/resource_nodes.json", {"replace": False, "values": [f"caminhos:resource_node_{m}" for m in NOS]})
+LANG_NOS = {"en_us": {}, "pt_br": {}}
+for metal, (bruto, minerio, en, pt) in NOS.items():
+    receita(f"deep_drill/{metal}", "oritech:deep_drill", ["oritech", bruto.split(":")[0]],
+            ingredients=[{"item": f"caminhos:resource_node_{metal}"}], results=[it(bruto)], time=1)
+    grava(f"assets/caminhos/blockstates/resource_node_{metal}.json", {"variants": {"": {"model": f"caminhos:block/resource_node_{metal}"}}})
+    grava(f"assets/caminhos/models/block/resource_node_{metal}.json", {"parent": "minecraft:block/cube_all",
+          "textures": {"all": f"caminhos:block/resource_node_{metal}"}})
+    grava(f"assets/caminhos/models/item/resource_node_{metal}.json", {"parent": f"caminhos:block/resource_node_{metal}"})
+    LANG_NOS["en_us"][f"block.caminhos.resource_node_{metal}"] = f"{en} Resource Node"
+    LANG_NOS["pt_br"][f"block.caminhos.resource_node_{metal}"] = f"Nó de Recurso de {pt}"
+for idioma, extra in LANG_NOS.items():
+    arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
+    atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)
+def no(nome, nos, rochas, recheio, chance_no, sobreposto, colocacao, biomas):
+    grava(f"data/caminhos/worldgen/configured_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "type": "oritech:resource_node", "config": {
+        "nodeSize": 6, "nodeOreChance": chance_no, "boulderRadius": 3, "nodeOres": [f"caminhos:resource_node_{m}" for m in nos],
+        "boulderOres": [NOS[m][1] for m in rochas] + [recheio] * 3 * len(rochas), "overlayBlock": sobreposto, "overlayHeight": 5}})
+    grava(f"data/caminhos/worldgen/placed_feature/{nome}.json", {"neoforge:conditions": cond("oritech"), "feature": f"caminhos:{nome}", "placement": colocacao})
+    grava(f"data/caminhos/neoforge/biome_modifier/{nome}.json", {"neoforge:conditions": cond("oritech"),
+          "type": "neoforge:add_features", "biomes": biomas, "features": f"caminhos:{nome}", "step": "top_layer_modification"})
+SUPERFICIE = [{"type": "minecraft:in_square"}, {"type": "minecraft:heightmap", "heightmap": "WORLD_SURFACE_WG"}]
+# overworld, as often as Oritech's "other" (1 in 380 chunks) and rare (1 in 500) groups; oil over the node, like Oritech's
+no("resource_node_metals", ["zinc"] * 3 + ["lead"] * 3 + ["lithium"] * 2, ["zinc", "lead", "lithium"], "minecraft:deepslate", 0.3,
+   "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 380}] + SUPERFICIE, "#minecraft:is_overworld")
+no("resource_node_rare_metals", ["titanium"] * 2 + ["thorium", "mithril"], ["titanium", "thorium", "mithril"], "minecraft:deepslate", 0.2,
+   "oritech:still_oil_block", [{"type": "minecraft:rarity_filter", "chance": 500}] + SUPERFICIE, "#minecraft:is_overworld")
+# Nether: the feature walks down from its start to the first bedrock, so it starts inside the Nether (y 40 to 100), not on
+# top of the bedrock roof; the node lies on the bedrock floor under magma blocks. The Nether is smaller to explore: 1 in 200.
+no("resource_node_cobalt", ["cobalt"], ["cobalt"], "minecraft:netherrack", 0.3, "minecraft:magma_block",
+   [{"type": "minecraft:rarity_filter", "chance": 200}, {"type": "minecraft:in_square"},
+    {"type": "minecraft:height_range", "height": {"type": "minecraft:uniform", "min_inclusive": {"absolute": 40}, "max_inclusive": {"absolute": 100}}}],
+   "#minecraft:is_nether")
+
+# Thaumaturge's clusters as a step of their own (crucible: a raw ore and 10 essentia -> 1 cluster, which smelts into 2
+# ingots). A cluster crushes into 2.5 crushed ores on average (a raw ore: 1) and goes in the grinder as 2 raw ores, so
+# exploring Thaumaturge pays in any setup: crucible -> crushing -> grinder -> acid centrifuge -> atomic forge is
+# 2.5 x 1.67 x 3 x 2 = 25 ingots per raw ore. Create: Thaumaturgy's own cluster crushing (2 crushed, 7 metals) is turned
+# off in the pack's config; JAOPCA makes the clusters Thaumaturge lacks (not lead and zinc, which have theirs).
+# metal: (native cluster or None, crushed ore it crushes into, ingot)
+CLUSTERS = {"iron": ("thaumaturge:cluster_iron", "create:crushed_raw_iron", "minecraft:iron_ingot"),
+            "copper": ("thaumaturge:cluster_copper", "create:crushed_raw_copper", "minecraft:copper_ingot"),
+            "gold": ("thaumaturge:cluster_gold", "create:crushed_raw_gold", "minecraft:gold_ingot"),
+            "lead": ("thaumaturge:cluster_lead", "create:crushed_raw_lead", "createnuclear:lead_ingot"),
+            "zinc": ("create_thaumaturgy:cluster_zinc", "create:crushed_raw_zinc", "create:zinc_ingot"),
+            "nickel": (None, "create:crushed_raw_nickel", "oritech:nickel_ingot"),
+            "platinum": (None, "create:crushed_raw_platinum", "oritech:platinum_ingot"),
+            "titanium": (None, "rocketnautics:crushed_raw_titanium", "rocketnautics:titanium_ingot"),
+            "lithium": (None, "tfmg:crushed_raw_lithium", "tfmg:lithium_ingot"),
+            "cobalt": (None, "jaopca:create_crushed.cobalt", "modernfoundry:cobalt_ingot"),
+            "thorium": (None, "createnuclear:thorium_dust", "createnuclear:thorium_ingot"),  # no crushed thorium: its dust
+            "mithril": (None, "jaopca:create_crushed.mithril", "irons_spellbooks:mithril_ingot")}
+for metal, (nativo, triturado, lingote) in CLUSTERS.items():
+    tag = f"thaumaturge:clusters/{metal}"
+    if nativo:
+        grava(f"data/thaumaturge/tags/item/clusters/{metal}.json", {"replace": False, "values": [{"id": nativo, "required": False}]})
+    cond_cluster = [{"type": "hilt:tag_filled", "tag": tag}]
+    grava(f"data/caminhos/recipe/cluster/crushing_{metal}.json", {"neoforge:conditions": cond("create", "thaumaturge") + cond_cluster,
+          "type": "create:crushing", "ingredients": [{"tag": tag}], "processing_time": 400,
+          "results": [{"id": triturado, "count": 2}, {"id": triturado, "chance": 0.5}]})
+    clump, pequeno = GRINDER[metal][0][0], GRINDER[metal][1][0]
+    grava(f"data/caminhos/recipe/cluster/grinder_{metal}.json", {"neoforge:conditions": cond("oritech", "thaumaturge") + cond_cluster,
+          "type": "oritech:grinder", "ingredients": [{"tag": tag}], "results": [it(clump, 2), it(pequeno, 6)], "time": 60})
+    if metal in FUSAO:  # Modern Foundry: a cluster is 2 ingots, as in the furnace
+        temp, tempo = FUSAO[metal]
+        grava(f"data/modernfoundry/recipe/smeltery/melting/metal/{metal}/thaumaturge_cluster.json", {
+            "type": "modernfoundry:melting", "id": f"modernfoundry:smeltery/melting/metal/{metal}/thaumaturge_cluster",
+            "neoforge:conditions": cond_cluster, "ingredient": {"tag": tag}, "result": {"amount": 180, "tag": f"c:molten_{metal}"},
+            "temperature": temp, "time": tempo * 2})
+    if metal in JAOPCA_GRINDER:  # Create's heated mixer: 2 gems -> 3 ingots, as Oritech has for its own metals
+        receita(f"oritech_mixing/{metal}_gem", "create:mixing", ["create", "oritech", "jaopca", lingote.split(":")[0]], heat_requirement="heated",
+                ingredients=[{"tag": f"oritech:gems/{metal}"}, {"tag": f"oritech:gems/{metal}"}], results=[it(lingote, 3)])
+# Thaumaturge's lead cluster only comes from the ore and never smelts: from a raw ore too, and 2 ingots in a furnace
+receita("cluster/crucible_lead", "thaumaturge:crucible", ["thaumaturge"], catalyst={"tag": "c:raw_materials/lead"},
+        aspects=[{"amount": 5, "aspect": "thaumaturge:metallum"}, {"amount": 5, "aspect": "thaumaturge:ordo"}],
+        research={"entry": "thaumaturge:metal_purification"}, result=it("thaumaturge:cluster_lead"))
+for forno, tipo, tempo in (("smelting", "minecraft:smelting", 200), ("blasting", "minecraft:blasting", 100)):
+    receita(f"cluster/lead_{forno}", tipo, ["thaumaturge", "createnuclear"], category="misc", cookingtime=tempo, experience=1.0,
+            ingredient={"item": "thaumaturge:cluster_lead"}, result=it("createnuclear:lead_ingot", 2))
+# Each step of the chain can be the last one: a clump smelts into an ingot (Oritech's only went to the centrifuge), so a
+# player with just a grinder already gets 1.33 ingots per raw ore, and every machine added later multiplies that.
+for metal, (_, _, lingote) in CLUSTERS.items():
+    tag = f"oritech:clumps/{metal}"
+    for forno, tipo, tempo in (("smelting", "minecraft:smelting", 200), ("blasting", "minecraft:blasting", 100)):
+        grava(f"data/caminhos/recipe/clump/{metal}_{forno}.json", {"neoforge:conditions": cond("oritech", lingote.split(":")[0]) + [{"type": "hilt:tag_filled", "tag": tag}],
+              "type": tipo, "category": "misc", "cookingtime": tempo, "experience": 0.7, "ingredient": {"tag": tag}, "result": it(lingote)})

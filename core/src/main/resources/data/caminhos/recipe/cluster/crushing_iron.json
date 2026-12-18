@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/iron"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/iron"
+  }
+ ],
+ "processing_time": 400,
+ "results": [
+  {
+   "id": "create:crushed_raw_iron",
+   "count": 2
+  },
+  {
+   "id": "create:crushed_raw_iron",
+   "chance": 0.5
+  }
+ ]
+}

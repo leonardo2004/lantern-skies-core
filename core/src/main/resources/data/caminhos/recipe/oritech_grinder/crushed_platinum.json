@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "create:crushed_raw_materials/platinum"
+  }
+ ],
+ "results": [
+  {
+   "id": "oritech:platinum_clump",
+   "count": 1
+  },
+  {
+   "id": "oritech:small_platinum_clump",
+   "count": 6
+  },
+  {
+   "id": "oritech:fluxite",
+   "count": 1
+  }
+ ],
+ "time": 40
+}

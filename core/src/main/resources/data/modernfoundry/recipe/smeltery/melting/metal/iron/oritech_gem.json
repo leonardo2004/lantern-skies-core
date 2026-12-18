@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/iron/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/iron"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/iron"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_iron"
+ },
+ "temperature": 800,
+ "time": 60
+}

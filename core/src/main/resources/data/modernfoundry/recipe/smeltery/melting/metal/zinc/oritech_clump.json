@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/zinc/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/zinc"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/zinc"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_zinc"
+ },
+ "temperature": 420,
+ "time": 70,
+ "rate": "metal"
+}

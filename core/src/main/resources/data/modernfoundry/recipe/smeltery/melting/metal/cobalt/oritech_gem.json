@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/cobalt/oritech_gem",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:gems/cobalt"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:gems/cobalt"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_cobalt"
+ },
+ "temperature": 950,
+ "time": 65
+}

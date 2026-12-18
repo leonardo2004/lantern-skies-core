@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/platinum"
+  }
+ ],
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "cookingtime": 200,
+ "experience": 0.7,
+ "ingredient": {
+  "tag": "oritech:clumps/platinum"
+ },
+ "result": {
+  "id": "oritech:platinum_ingot",
+  "count": 1
+ }
+}

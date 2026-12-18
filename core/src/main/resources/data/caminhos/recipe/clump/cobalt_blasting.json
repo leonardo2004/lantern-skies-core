@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modernfoundry"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/cobalt"
+  }
+ ],
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.7,
+ "ingredient": {
+  "tag": "oritech:clumps/cobalt"
+ },
+ "result": {
+  "id": "modernfoundry:cobalt_ingot",
+  "count": 1
+ }
+}

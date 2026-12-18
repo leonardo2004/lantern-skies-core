@@ -169,3 +169,24 @@ for gema, cor in (("diamond", "#4AEDD9"), ("emerald", "#17DD62")):
     destino = os.path.join(AQUI, f"src/main/resources/assets/caminhos/textures/item/{gema}_nugget.png")
     recolorir(png(TEX + "item/materials/cobalt_shard.png"), rampa_de_cor(cor)).save(destino)
 print("diamond and emerald nugget textures written")
+
+# Oritech resource nodes for other metals (caminhos:resource_node_<metal>): Oritech's iron node (CC0, from its jar in the
+# workspace's base/mods) with the ore specks, its saturated pixels, recolored with each metal's colors.
+import colorsys
+ORITECH = zipfile.ZipFile(glob.glob(os.path.join(AQUI, "../../base/mods/oritech-neoforge-*.jar"))[0])
+no_ferro = Image.open(io.BytesIO(ORITECH.read("assets/oritech/textures/block/resource_node_iron.png"))).convert("RGBA")
+def saturado(p):
+    return colorsys.rgb_to_hsv(*(c / 255 for c in p[:3]))[1] > 0.12
+mascara = Image.new("RGBA", no_ferro.size)
+for i, p in enumerate(no_ferro.get_flattened_data()):
+    if saturado(p):
+        mascara.putpixel((i % no_ferro.width, i // no_ferro.width), p)
+for metal, cor in (("zinc", "#A9C9B4"), ("lead", "#6A7499"), ("titanium", "#C8C0DA"), ("lithium", "#E8D3D8"),
+                   ("thorium", "#5E7A4E"), ("mithril", "#8FD3EE"), ("cobalt", "#2F6FE0")):
+    pintado = recolorir(mascara, rampa_de_cor(cor))
+    no = no_ferro.copy()
+    no.alpha_composite(pintado)
+    destino = os.path.join(AQUI, f"src/main/resources/assets/caminhos/textures/block/resource_node_{metal}.png")
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    no.save(destino)
+print("resource node textures written")

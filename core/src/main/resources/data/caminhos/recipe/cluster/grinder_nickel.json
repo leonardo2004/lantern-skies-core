@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "thaumaturge"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/nickel"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "thaumaturge:clusters/nickel"
+  }
+ ],
+ "results": [
+  {
+   "id": "oritech:nickel_clump",
+   "count": 2
+  },
+  {
+   "id": "oritech:small_nickel_clump",
+   "count": 6
+  }
+ ],
+ "time": 60
+}

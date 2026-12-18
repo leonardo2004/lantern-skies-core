@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "jaopca"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "createnuclear"
+  }
+ ],
+ "type": "create:mixing",
+ "heat_requirement": "heated",
+ "ingredients": [
+  {
+   "tag": "oritech:gems/thorium"
+  },
+  {
+   "tag": "oritech:gems/thorium"
+  }
+ ],
+ "results": [
+  {
+   "id": "createnuclear:thorium_ingot",
+   "count": 3
+  }
+ ]
+}

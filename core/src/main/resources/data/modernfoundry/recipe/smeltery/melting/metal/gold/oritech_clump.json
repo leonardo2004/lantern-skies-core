@@ -1,0 +1,20 @@
+{
+ "type": "modernfoundry:ore_melting",
+ "id": "modernfoundry:smeltery/melting/metal/gold/oritech_clump",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/gold"
+  }
+ ],
+ "ingredient": {
+  "tag": "oritech:clumps/gold"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_gold"
+ },
+ "temperature": 700,
+ "time": 85,
+ "rate": "metal"
+}

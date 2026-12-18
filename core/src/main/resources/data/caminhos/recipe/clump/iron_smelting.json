@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecraft"
+  },
+  {
+   "type": "hilt:tag_filled",
+   "tag": "oritech:clumps/iron"
+  }
+ ],
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "cookingtime": 200,
+ "experience": 0.7,
+ "ingredient": {
+  "tag": "oritech:clumps/iron"
+ },
+ "result": {
+  "id": "minecraft:iron_ingot",
+  "count": 1
+ }
+}

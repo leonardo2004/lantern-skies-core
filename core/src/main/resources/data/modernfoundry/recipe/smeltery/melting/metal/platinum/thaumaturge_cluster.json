@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/platinum/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/platinum"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/platinum"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_platinum"
+ },
+ "temperature": 970,
+ "time": 130
+}

@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/mithril/dust",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "c:dusts/mithril"
+  }
+ ],
+ "ingredient": {
+  "tag": "c:dusts/mithril"
+ },
+ "result": {
+  "amount": 90,
+  "tag": "c:molten_mithril"
+ },
+ "temperature": 950,
+ "time": 40
+}

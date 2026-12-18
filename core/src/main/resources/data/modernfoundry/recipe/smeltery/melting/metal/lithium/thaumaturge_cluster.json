@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/lithium/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/lithium"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/lithium"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_lithium"
+ },
+ "temperature": 400,
+ "time": 108
+}

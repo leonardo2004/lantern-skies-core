@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/gold/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/gold"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/gold"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_gold"
+ },
+ "temperature": 700,
+ "time": 114
+}

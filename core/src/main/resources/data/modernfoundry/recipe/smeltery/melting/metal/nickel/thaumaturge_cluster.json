@@ -1,0 +1,19 @@
+{
+ "type": "modernfoundry:melting",
+ "id": "modernfoundry:smeltery/melting/metal/nickel/thaumaturge_cluster",
+ "neoforge:conditions": [
+  {
+   "type": "hilt:tag_filled",
+   "tag": "thaumaturge:clusters/nickel"
+  }
+ ],
+ "ingredient": {
+  "tag": "thaumaturge:clusters/nickel"
+ },
+ "result": {
+  "amount": 180,
+  "tag": "c:molten_nickel"
+ },
+ "temperature": 950,
+ "time": 130
+}
