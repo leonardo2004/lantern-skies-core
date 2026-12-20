@@ -1,5 +1,7 @@
 # Lantern Skies Core
 
+[![Discord](https://img.shields.io/badge/Discord-LeoTL-5865F2?logo=discord&logoColor=white)](https://discord.gg/GMufGMhBe9)
+
 Companion NeoForge 1.21.1 mod of the Create: Lantern Skies (on CurseForge) modpack.
 Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lantern-skies-core).
 
@@ -25,6 +27,10 @@ The texture step reads `art/` (from the create-lantern-skies repo) and `thirdpar
 generator, not the output.
 
 Full setup (workspace links, Prism instance, environment variables) and the release steps: [WORKSPACE.md](https://github.com/leonardo2004/create-lantern-skies/blob/main/docs/WORKSPACE.md) in the modpack repository.
+
+## Community and support
+
+Questions, bug reports, suggestions and news: join the [LeoTL Discord](https://discord.gg/GMufGMhBe9).
 
 ## Changes
 
