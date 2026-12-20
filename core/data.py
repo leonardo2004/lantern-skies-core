@@ -1091,3 +1091,18 @@ for i, (veio, (en, pt, saidas, ticks, stress, espaco, separacao, biomas)) in enu
 for idioma, extra in LANG_VEIOS.items():
     arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
     atual = json.load(open(arquivo)); atual.update(extra); grava(f"assets/caminhos/lang/{idioma}.json", atual)
+
+# ---------------- Skybound Core: Create's precision mechanism meets Oritech's flux gate (the pack's rockets ask for it)
+MEIO = "caminhos:incomplete_skybound_core"
+def passo(peca): return {"type": "create:deploying", "ingredients": [{"item": MEIO}, {"item": peca}], "results": [{"id": MEIO}]}
+receita("skybound_core", "create:sequenced_assembly", ["create", "oritech", "rocketnautics"],
+        ingredient={"tag": "c:plates/titanium"}, loops=1, transitional_item={"id": MEIO},
+        sequence=[passo("create:precision_mechanism"), passo("oritech:flux_gate"), passo("create:electron_tube"),
+                  {"type": "create:pressing", "ingredients": [{"item": MEIO}], "results": [{"id": MEIO}]}],
+        results=[{"id": "caminhos:skybound_core"}])
+for nome, en, pt in (("skybound_core", "Skybound Core", "Núcleo Celeste"),
+                     ("incomplete_skybound_core", "Incomplete Skybound Core", "Núcleo Celeste Incompleto")):
+    grava(f"assets/caminhos/models/item/{nome}.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"caminhos:item/{nome}"}})
+    for idioma, texto in (("en_us", en), ("pt_br", pt)):
+        arquivo = os.path.join(R, f"assets/caminhos/lang/{idioma}.json")
+        atual = json.load(open(arquivo)); atual[f"item.caminhos.{nome}"] = texto; grava(f"assets/caminhos/lang/{idioma}.json", atual)

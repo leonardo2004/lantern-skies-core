@@ -53,6 +53,10 @@ def classpath():
     if not emi:
         sys.exit("EMI jar not found in a Prism instance")
     jars.append(emi[-1])
+    sable = sorted(PRISM.glob("instances/*/minecraft/mods/sable-neoforge-*.jar"))  # ship positions, optional at runtime
+    if not sable:
+        sys.exit("Sable jar not found in a Prism instance")
+    jars.append(sable[-1])
     missing = [str(j) for j in jars if not j.exists()]
     if missing:
         sys.exit("missing: " + ", ".join(missing))
@@ -71,6 +75,10 @@ def tinkers(build):
         name = next(n for n in z.namelist() if n.startswith("META-INF/jarjar/mixinextras-"))
         (build / "libs" / Path(name).name).write_bytes(z.read(name))
         extras = str(build / "libs" / Path(name).name)
+    with zipfile.ZipFile(next(j for j in classpath() if Path(j).name.startswith("sable-neoforge-"))) as z:
+        name = next(n for n in z.namelist() if "sable-companion" in n)
+        (build / "libs" / Path(name).name).write_bytes(z.read(name))
+        extras += os.pathsep + str(build / "libs" / Path(name).name)
     with zipfile.ZipFile(jar) as z:
         for name in z.namelist():
             if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):

@@ -20,9 +20,12 @@ config="caminhos.irons.mixins.json"
 [[mixins]]
 config="caminhos.oritech.mixins.json"
 
+[[mixins]]
+config="caminhos.propulsion.mixins.json"
+
 [[mods]]
 modId="caminhos"
-version="2.7.2"
+version="2.8.0"
 displayName="Lantern Skies Core"
 logoFile="lantern_skies.png"
 logoBlur=false

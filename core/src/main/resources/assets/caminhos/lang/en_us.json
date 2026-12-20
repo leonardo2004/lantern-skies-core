@@ -198,5 +198,7 @@
  "vein.caminhos.lithium": "Lithium and Titanium",
  "vein.caminhos.thorium": "Thorium and Uranium",
  "vein.caminhos.cinnabar": "Cinnabar and Mithril",
- "vein.caminhos.cobalt": "Cobalt and Quartz"
+ "vein.caminhos.cobalt": "Cobalt and Quartz",
+ "item.caminhos.skybound_core": "Skybound Core",
+ "item.caminhos.incomplete_skybound_core": "Incomplete Skybound Core"
 }

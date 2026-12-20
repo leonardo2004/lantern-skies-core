@@ -15,6 +15,7 @@ public final class LanternSkiesCore {
         Metals.registrar(bus);
         Heater.registrar(bus);
         Drops.registrar(bus);
+        Parts.registrar(bus);
         Nodes.registrar(bus);
         StartingTome.registrar();
         // Optional "Lantern Skies: Create Style" resource packs (AE2, Tinkers, Oritech): plain files in resourcepacks/, switched on once

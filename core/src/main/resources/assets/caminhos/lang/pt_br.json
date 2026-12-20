@@ -198,5 +198,7 @@
  "vein.caminhos.lithium": "Lítio e Titânio",
  "vein.caminhos.thorium": "Tório e Urânio",
  "vein.caminhos.cinnabar": "Cinábrio e Mithril",
- "vein.caminhos.cobalt": "Cobalto e Quartzo"
+ "vein.caminhos.cobalt": "Cobalto e Quartzo",
+ "item.caminhos.skybound_core": "Núcleo Celeste",
+ "item.caminhos.incomplete_skybound_core": "Núcleo Celeste Incompleto"
 }
