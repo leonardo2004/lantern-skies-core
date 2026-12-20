@@ -66,13 +66,18 @@ def tinkers(build):
         sys.exit("build the Tinkers port first: dist/mods/TinkersConstruct-*.jar is missing")
     jars = [jar]
     (build / "libs").mkdir()
+    # MixinExtras ships inside NeoForge (compile only)
+    with zipfile.ZipFile(PRISM / "libraries/net/neoforged/neoforge" / NEO / f"neoforge-{NEO}-universal.jar") as z:
+        name = next(n for n in z.namelist() if n.startswith("META-INF/jarjar/mixinextras-"))
+        (build / "libs" / Path(name).name).write_bytes(z.read(name))
+        extras = str(build / "libs" / Path(name).name)
     with zipfile.ZipFile(jar) as z:
         for name in z.namelist():
             if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):
                 target = build / "libs" / Path(name).name
                 target.write_bytes(z.read(name))
                 jars.append(target)
-    return [str(j) for j in jars]
+    return [str(j) for j in jars] + [extras]
 
 
 def main():

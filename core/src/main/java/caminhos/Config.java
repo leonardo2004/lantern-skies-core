@@ -11,6 +11,19 @@ public final class Config {
 
     static final ModConfigSpec.BooleanValue LANTERNAS_LIVRES;
 
+    static final ModConfigSpec.DoubleValue VOO_ELYTRA;
+    static final ModConfigSpec.DoubleValue VOO_JETPACK;
+
+    /** Blocks a second. */
+    public static double vooElytra() {
+        return SPEC.isLoaded() ? VOO_ELYTRA.get() : VOO_ELYTRA.getDefault();
+    }
+
+    /** Blocks a second. */
+    public static double vooJetpack() {
+        return SPEC.isLoaded() ? VOO_JETPACK.get() : VOO_JETPACK.getDefault();
+    }
+
     public static boolean recargaLivre() {
         return !SPEC.isLoaded() || LANTERNAS_LIVRES.get();
     }
@@ -29,6 +42,14 @@ public final class Config {
         b.push("bateria_central");
         LANTERNAS_LIVRES = b.comment("Lets the Central Battery recharge lanterns in any dimension, even with planet mods installed.")
                 .define("recargaDeLanternasEmQualquerLugar", true);
+        b.pop();
+        b.push("voo");
+        VOO_ELYTRA = b.comment("Speed a firework rocket carries an elytra to, in blocks a second. Vanilla is 33.5.",
+                        "The default keeps personal flight slower than Create Aeronautics planes.")
+                .defineInRange("fogueteElytra", 25.0, 5.0, 100.0);
+        VOO_JETPACK = b.comment("Fastest the Oritech and Cosmonautics jetpacks push a player sideways, in blocks a second, gliding or not.",
+                        "Diving still goes faster, and nothing changes where there is no gravity.")
+                .defineInRange("jetpack", 25.0, 5.0, 200.0);
         b.pop();
         SPEC = b.build();
     }

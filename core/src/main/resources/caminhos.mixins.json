@@ -3,6 +3,6 @@
  "minVersion": "0.8",
  "package": "caminhos.mixin",
  "compatibilityLevel": "JAVA_21",
- "mixins": ["LanternRechargeMixin", "ImprovableBuiltInMixin", "SplitModifierRecipeMixin"],
+ "mixins": ["LanternRechargeMixin", "ImprovableBuiltInMixin", "SplitModifierRecipeMixin", "ElytraRocketMixin"],
  "injectors": {"defaultRequire": 1}
 }
